@@ -45,6 +45,10 @@ In Android Studio press the green Run button with a phone plugged in (USB debugg
 
 Any time you edit files in `www/`, run `npm run sync` (or `npm run ios` / `npm run android`) so the native apps get the new version.
 
+## Web version
+
+The web app is hosted free on GitHub Pages at https://maddadj.github.io/scratch-kitchen/ from the `gh-pages` branch, which holds a copy of `www/`. After changing anything in `www/`, run `npm run deploy` to update it. To use your own domain, enter it under Settings > Pages > Custom domain and add the DNS records GitHub shows. The same `www/` folder can be hosted anywhere else (Cloudflare Pages, Netlify, Vercel) without changes.
+
 ## Publish
 
 **Google Play:** in Android Studio, Build > Generate Signed App Bundle. Keep the keystore file and password somewhere safe; you need them for every update. Upload the `.aab` in Play Console, fill in the store listing, content rating, data safety form (the app collects no data) and privacy policy link.

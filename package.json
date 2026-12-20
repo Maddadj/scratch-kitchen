@@ -9,7 +9,8 @@
     "ios": "npm run sync && npx cap open ios",
     "android": "npm run sync && npx cap open android",
     "icons": "npx @capacitor/assets generate --iconBackgroundColor '#ff7a45' --splashBackgroundColor '#14110e' --splashBackgroundColorDark '#14110e'",
-    "serve": "npx http-server www -p 8080 -c-1"
+    "serve": "npx http-server www -p 8080 -c-1",
+    "deploy": "npm run build && git add -A && git commit -m \"Update app\" && git push origin main && git push origin `git subtree split --prefix www main`:gh-pages --force"
   },
   "dependencies": {
     "@capacitor/android": "9.1.0",
