@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Scratch Kitchen</title>
-<meta name="claude:search" content="A bright, photo-led cooking school app with 79 classic recipes and 19 technique lessons across French, Italian, Mediterranean, Creole, Asian, Mexican and Indian cooking, including demi-glace and desserts. Browse photo cards, open a recipe with a finished-dish photo, follow a full-screen step-by-step cook mode, and track a five-week learning path. Recipe app, culinary course, cookbook.">
+<meta name="claude:search" content="Scratch Kitchen, a bright, photo-led cooking school app with 113 recipes and 19 technique lessons from 12 cuisines worldwide, including Latin American, African, Middle Eastern, European, Asian and American dishes. Filter by cuisine or type of food such as breakfast, seafood, vegetarian, street food or desserts, open step-by-step recipes with photos and nutrition, and follow a cook mode. Recipe app, cookbook, culinary course.">
 <meta name="theme-color" content="#ff5a3c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -96,6 +96,12 @@ main{padding:8px 0 28px}
 .rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 16px 8px;margin:0 -16px;scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
 .rail>*{scroll-snap-align:start;flex:none;min-width:0}
+.cat{width:160px;min-height:96px;text-align:left;border-radius:20px;padding:14px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:8px;background:linear-gradient(140deg,color-mix(in srgb,var(--c) 80%,#fff),var(--c));box-shadow:0 6px 18px color-mix(in srgb,var(--c) 35%,transparent);position:relative;overflow:hidden;transition:transform .2s var(--ease)}
+.cat::after{content:"";position:absolute;width:90px;height:90px;border-radius:50%;right:-30px;top:-30px;background:rgba(255,255,255,.18)}
+.cat:active{transform:scale(.96)}
+.cat b{font:italic 600 22px/1.05 var(--serif);position:relative}
+.cat span{font-size:12.5px;font-weight:700;opacity:.9}
+.cat-cu{min-height:80px}
 .ratio{width:150px;background:var(--surface);border-radius:18px;padding:14px;box-shadow:var(--shadow);font-size:13.5px;color:var(--muted)}
 .ratio b{display:block;font:800 22px var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
 </style>
@@ -142,7 +148,8 @@ main{padding:8px 0 28px}
 </style>
 <section class="view" id="v-cook" aria-label="Recipes">
   <div class="search"><label class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search dishes, ingredients, techniques" aria-label="Search dishes, ingredients, techniques" autocomplete="off"></label>
-  <div class="chips" id="chips" role="group" aria-label="Filter by cuisine"></div></div>
+  <div class="chips" id="chips" role="group" aria-label="Filter by cuisine"></div>
+  <div class="chips" id="types" role="group" aria-label="Filter by type of food" style="padding-top:0"></div></div>
   <div class="count" id="count"></div>
   <div class="grid" id="list"></div>
 </section>

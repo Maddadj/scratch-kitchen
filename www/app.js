@@ -3,6 +3,8 @@
   "use strict";
   const D = window.MISE_DATA, P = window.MISE_PHOTOS || {}, LP = window.MISE_LESSON_PHOTOS || {}, H = window.MISE_HERO || null;
   const { S, CU, GROUPS, T, R, WEEKS } = D;
+  const K = D.K || {};
+  const KC = { breakfast: "#f59f00", soups: "#c2410c", salads: "#2f9e44", pasta: "#e8590c", rice: "#a87b2f", seafood: "#1c7ed6", poultry: "#d9480f", meat: "#a61e4d", veg: "#37b24d", street: "#7048e8", sauces: "#5f3dc4", baking: "#b08968", dessert: "#e0457b" };
   const GROUP_SUB = [
     "Habits and hand skills every recipe assumes.",
     "Controlling browning, moisture and doneness.",
@@ -26,7 +28,7 @@
   const applyMotion = () => { document.documentElement.dataset.motion = prefs.motion === "off" ? "off" : "on"; };
   applyMotion();
 
-  const st = { tab: "learn", cu: "all", q: "", open: null, cookId: null, step: 0 };
+  const st = { tab: "learn", cu: "all", ty: "all", q: "", open: null, cookId: null, step: 0 };
 
   /* ---------- building blocks ---------- */
   const photo = (r, cls = "") => {
@@ -43,7 +45,7 @@
   const rCard = (r, i = 0) => `<button class="card" data-open="r:${r.id}" style="--i:${Math.min(i, 8)}"><div style="position:relative">${badge(r.id, "r")}${photo(r)}</div><div class="bd"><div class="meta"><span class="cu" style="--c:${CU[r.cu].c}">${CU[r.cu].n}</span>${r.d ? "<span>Dessert</span>" : ""}</div><h3>${esc(r.n)}</h3><p>${esc(r.b)}</p><div class="meta"><span>${r.t}</span><span>·</span><span>${r.nu ? r.nu[0] + " cal" : LV[r.lv]}</span></div></div></button>`;
   const tCard = (t) => { return `<button class="tcard" data-open="t:${t.id}">${lphoto(t)}<div><h3>${esc(t.n)} ${store.done[t.id] ? '<span class="done-dot" aria-label="learned">✓</span>' : ""}</h3><p>${esc(t.why)}</p><div class="meta" style="margin-top:4px"><span>${t.t}</span></div></div></button>`; };
   const hit = (txt) => !st.q || txt.toLowerCase().includes(st.q.toLowerCase());
-  const recipeText = (r) => [r.n, r.b, CU[r.cu].n, r.d ? "dessert sweet" : "", r.ing.join(" "), r.te.map((i) => byId(T, i).n).join(" ")].join(" ");
+  const recipeText = (r) => [r.n, r.b, CU[r.cu].n, (r.k || []).map((k) => K[k]).join(" "), r.d ? "dessert sweet" : "", r.ing.join(" "), r.te.map((i) => byId(T, i).n).join(" ")].join(" ");
   /* The first photo people see: rotate daily through a hand-picked set of the best-looking dishes. */
   const FEATURED = ["ratatouille", "paella", "shakshuka", "padthai", "cacio", "tiramisu", "tagine", "gambas", "baklava", "brulee", "carbonara", "greek", "basque", "coq", "hummus", "mapo", "souvlaki", "pannacotta"];
   const todayPick = () => { const n = Math.floor(Date.now() / 864e5); return byId(R, FEATURED[n % FEATURED.length]) || R[0]; };
@@ -57,7 +59,10 @@
       <div class="quick" style="--i:1"><a class="btn primary" href="#path">Start the 5-week path</a><a class="btn" href="#cook">Browse recipes</a><div class="stats"><div><b data-n="${R.length}">${R.length}</b>recipes</div><div><b data-n="${T.length}">${T.length}</b>lessons</div><div><b data-n="${cooked}">${cooked}</b>cooked</div></div></div>
       <div style="--i:2"><div class="sec-h"><div><h2>Today's pick</h2><p>A new dish every day.</p></div></div>
         <button class="card" data-open="r:${pick.id}" style="max-width:none"><div style="position:relative">${badge(pick.id, "r")}${photo(pick)}</div><div class="bd"><div class="meta"><span class="cu" style="--c:${CU[pick.cu].c}">${CU[pick.cu].n}</span><span>${pick.t}</span><span>·</span><span>${LV[pick.lv]}</span></div><h3 style="font-size:22px">${esc(pick.n)}</h3><p>${esc(pick.b)}</p></div></button></div>
-      <div style="--i:3"><div class="sec-h"><div><h2>Numbers worth memorizing</h2></div></div>
+      <div style="--i:3"><div class="sec-h"><div><h2>Browse by category</h2><p>${Object.keys(CU).length} cuisines, ${Object.keys(K).length} kinds of food.</p></div><a class="more" href="#cook">All recipes</a></div>
+        <div class="rail">${Object.entries(K).map(([k, n]) => `<button class="cat" data-ty="${k}" data-go="1" style="--c:${KC[k]}"><b>${n}</b><span>${R.filter((r) => (r.k || []).includes(k)).length} recipes</span></button>`).join("")}</div>
+        <div class="rail" style="margin-top:10px">${Object.entries(CU).map(([k, c]) => `<button class="cat cat-cu" data-cu="${k}" data-go="1" style="--c:${c.c}"><b>${c.n}</b><span>${R.filter((r) => r.cu === k).length} recipes</span></button>`).join("")}</div></div>
+      <div style="--i:4"><div class="sec-h"><div><h2>Numbers worth memorizing</h2></div></div>
         <div class="rail">${[["3 : 1", "oil to acid in a vinaigrette"], ["1 : 1", "fat to flour by weight in a roux"], ["165°F", "chicken, safe internal temp"], ["130°F", "beef, medium-rare"], ["325°F", "oven for a slow braise"], ["340°F", "sugar turns to amber caramel"]].map(([a, b]) => `<div class="ratio"><b>${a}</b>${b}</div>`).join("")}</div></div>`;
     heroFx(); countUp();
     const ts = T;
@@ -126,13 +131,16 @@
   }
 
   function renderCook() {
-    $("#chips").innerHTML = [["all", "All", "#191b26"], ["dessert", "Desserts", "#e0457b"], ...Object.entries(CU).map(([k, v]) => [k, v.n, v.c])]
+    if (st.cu === "dessert") { st.cu = "all"; st.ty = "dessert"; }
+    $("#chips").innerHTML = [["all", "All cuisines", "#191b26"], ...Object.entries(CU).map(([k, v]) => [k, v.n, v.c])]
       .map(([k, n, c]) => `<button class="chip" data-cu="${k}" aria-pressed="${st.cu === k}" style="--c:${c}">${k === "all" ? "" : "<i></i>"}${n}</button>`).join("");
-    const rs = R.filter((r) => (st.cu === "all" || (st.cu === "dessert" ? r.d : r.cu === st.cu)) && hit(recipeText(r)));
-    $("#count").textContent = `${rs.length} recipe${rs.length === 1 ? "" : "s"}${st.q ? ` matching “${st.q}”` : ""}`;
+    $("#types").innerHTML = [["all", "All types"], ...Object.entries(K)]
+      .map(([k, n]) => `<button class="chip" data-ty="${k}" aria-pressed="${st.ty === k}" style="--c:${KC[k] || "#191b26"}">${k === "all" ? "" : "<i></i>"}${n}</button>`).join("");
+    const rs = R.filter((r) => (st.cu === "all" || r.cu === st.cu) && (st.ty === "all" || (r.k || []).includes(st.ty)) && hit(recipeText(r)));
+    $("#count").textContent = `${rs.length} recipe${rs.length === 1 ? "" : "s"}${st.ty !== "all" ? " · " + K[st.ty] : ""}${st.cu !== "all" ? " · " + CU[st.cu].n : ""}${st.q ? ` matching “${st.q}”` : ""}`;
     const list = $("#list");
     list.classList.remove("enter"); void list.offsetWidth; list.classList.add("enter");
-    list.innerHTML = rs.map(rCard).join("") || '<p class="empty">No recipes match. Clear the search or pick another cuisine.</p>';
+    list.innerHTML = rs.map(rCard).join("") || '<p class="empty">No recipes match. Clear the search or choose All cuisines and All types.</p>';
   }
 
   function renderCuisines() {
@@ -261,7 +269,7 @@
 
   /* ---------- events ---------- */
   document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-open],[data-cu],[data-done],[data-cookmode],[data-motion],#resetBtn,#shFav,#shBack,#searchBtn");
+    const b = e.target.closest("[data-open],[data-cu],[data-ty],[data-done],[data-cookmode],[data-motion],#resetBtn,#shFav,#shBack,#searchBtn");
     if (!b) return;
     if (b.id === "shBack") return closeSheet();
     if (b.id === "searchBtn") { if (st.open) closeSheet(); location.hash = "cook"; setTimeout(() => $("#q").focus(), 60); return; }
@@ -270,7 +278,12 @@
     if (b.dataset.motion) { prefs.motion = b.dataset.motion; save(); applyMotion(); if (fxStop) fxStop(); renderPath(); return; }
     if (b.dataset.open) return openSheet(b.dataset.open);
     if (b.dataset.cookmode) return openCook(b.dataset.cookmode);
-    if (b.dataset.cu) { st.cu = b.dataset.cu; if (b.dataset.go) { location.hash = "cook"; } else renderCook(); wireImages(document); snap(); return; }
+    if (b.dataset.cu || b.dataset.ty) {
+      if (b.dataset.go) { st.cu = b.dataset.cu || "all"; st.ty = b.dataset.ty || "all"; st.q = ""; $("#q").value = ""; }
+      else { if (b.dataset.cu) st.cu = b.dataset.cu; if (b.dataset.ty) st.ty = b.dataset.ty; }
+      if (b.dataset.go && st.tab !== "cook") location.hash = "cook"; else { renderCook(); wireImages(document); }
+      snap(); return;
+    }
     if (b.dataset.done) {
       const id = b.dataset.done, was = !!store.done[id];
       was ? delete store.done[id] : (store.done[id] = 1); save();
@@ -311,13 +324,14 @@
   }
 
   /* Markdown export of the full recipe list */
-  addEventListener("claude:export", (e) => e.detail.setRows("#list", R.map((r) => ({ Recipe: r.n, Cuisine: CU[r.cu].n, Dessert: r.d ? "yes" : "no", Time: r.t, Serves: r.sv, Ingredients: r.ing.join("; "), Method: r.st.join(" "), Videos: yt(r.q), Calories: r.nu?.[0] ?? "", "Protein (g)": r.nu?.[1] ?? "", "Carbs (g)": r.nu?.[2] ?? "", "Fat (g)": r.nu?.[3] ?? "", Photo: P[r.id]?.page || "", Cooked: store.done[r.id] ? "yes" : "no" }))));
+  addEventListener("claude:export", (e) => e.detail.setRows("#list", R.map((r) => ({ Recipe: r.n, Cuisine: CU[r.cu].n, Dessert: r.d ? "yes" : "no", Time: r.t, Serves: r.sv, Ingredients: r.ing.join("; "), Method: r.st.join(" "), Videos: yt(r.q), Calories: r.nu?.[0] ?? "", "Protein (g)": r.nu?.[1] ?? "", "Carbs (g)": r.nu?.[2] ?? "", "Fat (g)": r.nu?.[3] ?? "", Type: (r.k || []).map((k) => K[k]).join(", "), Photo: P[r.id]?.page || "", Cooked: store.done[r.id] ? "yes" : "no" }))));
 
   /* Keep the open recipe, cook-mode step, filter and search across reloads */
-  function snap() { window.claude?.hot?.snapshot?.(() => ({ cu: st.cu, q: st.q, open: st.open, cookId: st.cookId, step: st.step })); }
+  function snap() { window.claude?.hot?.snapshot?.(() => ({ cu: st.cu, ty: st.ty, q: st.q, open: st.open, cookId: st.cookId, step: st.step })); }
   function start(d) {
     d = d || {};
     if (d.cu) st.cu = d.cu;
+    if (d.ty) st.ty = d.ty;
     if (d.q) { st.q = d.q; $("#q").value = d.q; }
     route();
     if (d.open) openSheet(d.open);

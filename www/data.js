@@ -495,6 +495,9 @@ window.MISE_DATA = {
 38,
 10,
 34
+],
+"k": [
+"poultry"
 ]
 },
 {
@@ -541,6 +544,10 @@ window.MISE_DATA = {
 50,
 14,
 40
+],
+"k": [
+"meat",
+"soups"
 ]
 },
 {
@@ -576,6 +583,10 @@ window.MISE_DATA = {
 19,
 1,
 26
+],
+"k": [
+"breakfast",
+"veg"
 ]
 },
 {
@@ -616,6 +627,9 @@ window.MISE_DATA = {
 25,
 50,
 28
+],
+"k": [
+"soups"
 ]
 },
 {
@@ -656,6 +670,10 @@ window.MISE_DATA = {
 4,
 19,
 12
+],
+"k": [
+"veg",
+"salads"
 ]
 },
 {
@@ -694,6 +712,9 @@ window.MISE_DATA = {
 32,
 16,
 36
+],
+"k": [
+"seafood"
 ]
 },
 {
@@ -734,6 +755,9 @@ window.MISE_DATA = {
 48,
 5,
 58
+],
+"k": [
+"meat"
 ]
 },
 {
@@ -771,6 +795,9 @@ window.MISE_DATA = {
 6,
 26,
 48
+],
+"k": [
+"dessert"
 ]
 },
 {
@@ -807,6 +834,10 @@ window.MISE_DATA = {
 25,
 86,
 15
+],
+"k": [
+"pasta",
+"veg"
 ]
 },
 {
@@ -846,6 +877,9 @@ window.MISE_DATA = {
 28,
 64,
 33
+],
+"k": [
+"pasta"
 ]
 },
 {
@@ -890,6 +924,10 @@ window.MISE_DATA = {
 30,
 62,
 25
+],
+"k": [
+"pasta",
+"meat"
 ]
 },
 {
@@ -931,6 +969,10 @@ window.MISE_DATA = {
 19,
 95,
 24
+],
+"k": [
+"pasta",
+"veg"
 ]
 },
 {
@@ -972,6 +1014,10 @@ window.MISE_DATA = {
 14,
 68,
 18
+],
+"k": [
+"rice",
+"veg"
 ]
 },
 {
@@ -1012,6 +1058,11 @@ window.MISE_DATA = {
 22,
 86,
 36
+],
+"k": [
+"pasta",
+"veg",
+"sauces"
 ]
 },
 {
@@ -1051,6 +1102,9 @@ window.MISE_DATA = {
 8,
 33,
 29
+],
+"k": [
+"dessert"
 ]
 },
 {
@@ -1090,6 +1144,10 @@ window.MISE_DATA = {
 8,
 14,
 23
+],
+"k": [
+"salads",
+"veg"
 ]
 },
 {
@@ -1128,6 +1186,10 @@ window.MISE_DATA = {
 7,
 16,
 14
+],
+"k": [
+"salads",
+"veg"
 ]
 },
 {
@@ -1167,6 +1229,10 @@ window.MISE_DATA = {
 13,
 18,
 18
+],
+"k": [
+"breakfast",
+"veg"
 ]
 },
 {
@@ -1208,6 +1274,10 @@ window.MISE_DATA = {
 36,
 27,
 "with pita and tzatziki"
+],
+"k": [
+"poultry",
+"street"
 ]
 },
 {
@@ -1251,6 +1321,10 @@ window.MISE_DATA = {
 28,
 56,
 15
+],
+"k": [
+"rice",
+"seafood"
 ]
 },
 {
@@ -1297,6 +1371,10 @@ window.MISE_DATA = {
 30,
 29,
 "with rice"
+],
+"k": [
+"soups",
+"poultry"
 ]
 },
 {
@@ -1340,6 +1418,9 @@ window.MISE_DATA = {
 38,
 14,
 "with rice"
+],
+"k": [
+"seafood"
 ]
 },
 {
@@ -1380,6 +1461,9 @@ window.MISE_DATA = {
 14,
 33,
 "with toast"
+],
+"k": [
+"seafood"
 ]
 },
 {
@@ -1419,6 +1503,9 @@ window.MISE_DATA = {
 62,
 18,
 "with ice cream"
+],
+"k": [
+"dessert"
 ]
 },
 {
@@ -1456,6 +1543,9 @@ window.MISE_DATA = {
 52,
 21,
 "with rice"
+],
+"k": [
+"poultry"
 ]
 },
 {
@@ -1494,6 +1584,10 @@ window.MISE_DATA = {
 10,
 47,
 15
+],
+"k": [
+"rice",
+"veg"
 ]
 },
 {
@@ -1532,6 +1626,9 @@ window.MISE_DATA = {
 50,
 28,
 "with rice"
+],
+"k": [
+"poultry"
 ]
 },
 {
@@ -1571,6 +1668,10 @@ window.MISE_DATA = {
 26,
 30,
 "about 3 tacos"
+],
+"k": [
+"meat",
+"street"
 ]
 },
 {
@@ -1612,6 +1713,9 @@ window.MISE_DATA = {
 48,
 33,
 "with rice"
+],
+"k": [
+"poultry"
 ]
 },
 {
@@ -1656,6 +1760,9 @@ window.MISE_DATA = {
 4,
 3,
 "about 1/3 cup"
+],
+"k": [
+"sauces"
 ]
 },
 {
@@ -1694,6 +1801,9 @@ window.MISE_DATA = {
 4,
 3,
 "about 3 tbsp"
+],
+"k": [
+"sauces"
 ]
 },
 {
@@ -1734,6 +1844,10 @@ window.MISE_DATA = {
 50,
 8,
 58
+],
+"k": [
+"meat",
+"sauces"
 ]
 },
 {
@@ -1772,6 +1886,9 @@ window.MISE_DATA = {
 6,
 22,
 27
+],
+"k": [
+"dessert"
 ]
 },
 {
@@ -1811,6 +1928,10 @@ window.MISE_DATA = {
 3,
 56,
 18
+],
+"k": [
+"dessert",
+"baking"
 ]
 },
 {
@@ -1850,6 +1971,9 @@ window.MISE_DATA = {
 9,
 56,
 23
+],
+"k": [
+"dessert"
 ]
 },
 {
@@ -1890,6 +2014,10 @@ window.MISE_DATA = {
 8,
 30,
 18
+],
+"k": [
+"dessert",
+"baking"
 ]
 },
 {
@@ -1927,6 +2055,9 @@ window.MISE_DATA = {
 4,
 17,
 30
+],
+"k": [
+"dessert"
 ]
 },
 {
@@ -1965,6 +2096,10 @@ window.MISE_DATA = {
 30,
 18,
 "one piece"
+],
+"k": [
+"dessert",
+"baking"
 ]
 },
 {
@@ -2002,6 +2137,10 @@ window.MISE_DATA = {
 9,
 32,
 40
+],
+"k": [
+"dessert",
+"baking"
 ]
 },
 {
@@ -2044,6 +2183,12 @@ window.MISE_DATA = {
 52,
 10,
 "about 3 beignets"
+],
+"k": [
+"dessert",
+"breakfast",
+"baking",
+"street"
 ]
 },
 {
@@ -2079,6 +2224,10 @@ window.MISE_DATA = {
 7,
 92,
 15
+],
+"k": [
+"dessert",
+"street"
 ]
 },
 {
@@ -2117,6 +2266,10 @@ window.MISE_DATA = {
 44,
 21,
 "with chocolate dip"
+],
+"k": [
+"dessert",
+"street"
 ]
 },
 {
@@ -2152,6 +2305,9 @@ window.MISE_DATA = {
 9,
 36,
 9
+],
+"k": [
+"dessert"
 ]
 },
 {
@@ -2189,6 +2345,10 @@ window.MISE_DATA = {
 13,
 19,
 34
+],
+"k": [
+"breakfast",
+"baking"
 ]
 },
 {
@@ -2226,6 +2386,10 @@ window.MISE_DATA = {
 7,
 38,
 32
+],
+"k": [
+"salads",
+"veg"
 ]
 },
 {
@@ -2267,6 +2431,9 @@ window.MISE_DATA = {
 12,
 14,
 "without bread"
+],
+"k": [
+"seafood"
 ]
 },
 {
@@ -2308,6 +2475,9 @@ window.MISE_DATA = {
 46,
 9,
 42
+],
+"k": [
+"poultry"
 ]
 },
 {
@@ -2345,6 +2515,9 @@ window.MISE_DATA = {
 22,
 70,
 24
+],
+"k": [
+"pasta"
 ]
 },
 {
@@ -2388,6 +2561,9 @@ window.MISE_DATA = {
 52,
 16,
 28
+],
+"k": [
+"meat"
 ]
 },
 {
@@ -2429,6 +2605,9 @@ window.MISE_DATA = {
 38,
 13,
 19
+],
+"k": [
+"poultry"
 ]
 },
 {
@@ -2467,6 +2646,9 @@ window.MISE_DATA = {
 19,
 20,
 30
+],
+"k": [
+"veg"
 ]
 },
 {
@@ -2505,6 +2687,10 @@ window.MISE_DATA = {
 15,
 86,
 29
+],
+"k": [
+"pasta",
+"veg"
 ]
 },
 {
@@ -2548,6 +2734,9 @@ window.MISE_DATA = {
 24,
 24,
 36
+],
+"k": [
+"meat"
 ]
 },
 {
@@ -2587,6 +2776,10 @@ window.MISE_DATA = {
 32,
 18,
 "falafel only, without pita"
+],
+"k": [
+"veg",
+"street"
 ]
 },
 {
@@ -2629,6 +2822,10 @@ window.MISE_DATA = {
 12,
 33,
 "without couscous"
+],
+"k": [
+"poultry",
+"soups"
 ]
 },
 {
@@ -2668,6 +2865,9 @@ window.MISE_DATA = {
 3,
 24,
 "without bread"
+],
+"k": [
+"seafood"
 ]
 },
 {
@@ -2708,6 +2908,10 @@ window.MISE_DATA = {
 24,
 18,
 "one square"
+],
+"k": [
+"veg",
+"baking"
 ]
 },
 {
@@ -2751,6 +2955,10 @@ window.MISE_DATA = {
 34,
 44,
 22
+],
+"k": [
+"rice",
+"poultry"
 ]
 },
 {
@@ -2792,6 +3000,9 @@ window.MISE_DATA = {
 62,
 21,
 "with rice"
+],
+"k": [
+"rice"
 ]
 },
 {
@@ -2833,6 +3044,9 @@ window.MISE_DATA = {
 38,
 36,
 28
+],
+"k": [
+"seafood"
 ]
 },
 {
@@ -2875,6 +3089,9 @@ window.MISE_DATA = {
 46,
 8,
 "with rice"
+],
+"k": [
+"seafood"
 ]
 },
 {
@@ -2916,6 +3133,10 @@ window.MISE_DATA = {
 68,
 19,
 "with bourbon sauce"
+],
+"k": [
+"dessert",
+"baking"
 ]
 },
 {
@@ -2956,6 +3177,10 @@ window.MISE_DATA = {
 36,
 92,
 24
+],
+"k": [
+"pasta",
+"seafood"
 ]
 },
 {
@@ -2995,6 +3220,9 @@ window.MISE_DATA = {
 8,
 18,
 "without rice"
+],
+"k": [
+"meat"
 ]
 },
 {
@@ -3033,6 +3261,9 @@ window.MISE_DATA = {
 16,
 25,
 "without rice"
+],
+"k": [
+"meat"
 ]
 },
 {
@@ -3070,6 +3301,11 @@ window.MISE_DATA = {
 34,
 62,
 9
+],
+"k": [
+"soups",
+"pasta",
+"poultry"
 ]
 },
 {
@@ -3110,6 +3346,9 @@ window.MISE_DATA = {
 14,
 30,
 "without rice"
+],
+"k": [
+"poultry"
 ]
 },
 {
@@ -3148,6 +3387,10 @@ window.MISE_DATA = {
 32,
 18,
 "2 tostadas with beans"
+],
+"k": [
+"poultry",
+"street"
 ]
 },
 {
@@ -3183,6 +3426,10 @@ window.MISE_DATA = {
 36,
 28,
 19
+],
+"k": [
+"soups",
+"meat"
 ]
 },
 {
@@ -3219,6 +3466,10 @@ window.MISE_DATA = {
 2,
 10,
 15
+],
+"k": [
+"salads",
+"veg"
 ]
 },
 {
@@ -3257,6 +3508,9 @@ window.MISE_DATA = {
 30,
 18,
 "2 enchiladas"
+],
+"k": [
+"poultry"
 ]
 },
 {
@@ -3293,6 +3547,10 @@ window.MISE_DATA = {
 34,
 25,
 "about 3 tacos"
+],
+"k": [
+"meat",
+"street"
 ]
 },
 {
@@ -3330,6 +3588,10 @@ window.MISE_DATA = {
 9,
 55,
 19
+],
+"k": [
+"dessert",
+"baking"
 ]
 },
 {
@@ -3371,6 +3633,9 @@ window.MISE_DATA = {
 44,
 15,
 "without rice"
+],
+"k": [
+"veg"
 ]
 },
 {
@@ -3408,6 +3673,10 @@ window.MISE_DATA = {
 34,
 8,
 "without rice"
+],
+"k": [
+"veg",
+"soups"
 ]
 },
 {
@@ -3447,6 +3716,9 @@ window.MISE_DATA = {
 14,
 25,
 "without rice"
+],
+"k": [
+"veg"
 ]
 },
 {
@@ -3486,6 +3758,10 @@ window.MISE_DATA = {
 38,
 56,
 28
+],
+"k": [
+"rice",
+"poultry"
 ]
 },
 {
@@ -3527,6 +3803,10 @@ window.MISE_DATA = {
 7,
 34,
 "without rice"
+],
+"k": [
+"meat",
+"soups"
 ]
 },
 {
@@ -3564,6 +3844,1408 @@ window.MISE_DATA = {
 55,
 11,
 "about 2 pieces"
+],
+"k": [
+"dessert"
+]
+},
+{
+"id": "ceviche",
+"cu": "latin",
+"n": "Peruvian ceviche",
+"t": "30 min",
+"sv": 4,
+"lv": 1,
+"b": "Raw white fish 'cooked' briefly in lime with chile and red onion, served with sweet potato and corn.",
+"ing": [
+"1 lb very fresh skinless white fish (sea bass, halibut or flounder) sold for raw eating, in 3/4-inch cubes",
+"1 cup fresh lime juice (about 10 limes)",
+"1/2 red onion, very thinly sliced and rinsed",
+"1 ají limo or habanero, seeded and minced (or 1 jalapeño)",
+"1 garlic clove, grated",
+"1/4 cup chopped cilantro",
+"Salt",
+"Boiled sweet potato slices and corn on the cob, to serve"
+],
+"st": [
+"Buy fish sold for raw eating (previously frozen or sushi-grade); lime juice does not kill parasites. Keep the fish and bowl very cold.",
+"Season the fish with salt, the garlic and the chile.",
+"Pour over lime juice to just cover and toss. Rest 5 to 10 minutes, until the outside turns opaque but the center is still translucent.",
+"Fold in the onion and cilantro and taste for salt.",
+"Serve at once with sweet potato and corn. The citrusy juice left in the bowl, leche de tigre, is meant to be sipped."
+],
+"te": [
+"knife",
+"mise"
+],
+"q": "Peruvian ceviche recipe",
+"src": [],
+"nu": [
+220,
+26,
+22,
+3,
+"with sweet potato and corn"
+],
+"k": [
+"seafood",
+"salads"
+]
+},
+{
+"id": "lomo",
+"cu": "latin",
+"n": "Lomo saltado",
+"t": "35 min",
+"sv": 4,
+"lv": 2,
+"b": "Peru's Chinese-influenced stir-fry of beef, onion and tomato with soy and vinegar, served with fries and rice.",
+"ing": [
+"1.5 lb sirloin, in 1/2-inch strips",
+"1 tsp cumin, 3 garlic cloves, minced",
+"2 tbsp soy sauce",
+"2 tbsp red wine vinegar",
+"1 red onion, in thick wedges",
+"2 firm tomatoes, in wedges",
+"1 ají amarillo or jalapeño, in strips",
+"1/4 cup chopped cilantro",
+"3 tbsp neutral oil",
+"French fries and white rice, to serve"
+],
+"st": [
+"Season the beef with salt, pepper, cumin and garlic.",
+"Heat a wok or large skillet until smoking. Sear the beef in small batches, 1 to 2 minutes, and set aside.",
+"Add the onion and chile and toss over high heat 1 minute. Add the tomatoes for 30 seconds; they should hold their shape.",
+"Return the beef, pour the soy sauce and vinegar around the edge of the pan and toss 30 seconds.",
+"Off the heat, toss in the cilantro and fries. Serve right away with rice."
+],
+"te": [
+"wok",
+"sear"
+],
+"q": "lomo saltado recipe",
+"src": [],
+"nu": [
+650,
+40,
+58,
+28,
+"with fries and rice"
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "feijoada",
+"cu": "latin",
+"n": "Feijoada",
+"t": "3 hr plus soaking",
+"sv": 8,
+"lv": 2,
+"b": "Brazil's national dish: black beans slowly stewed with smoked sausage and pork.",
+"ing": [
+"1 lb dried black beans, soaked overnight",
+"1 lb smoked sausage (linguiça), sliced",
+"1 lb pork shoulder or ribs, in chunks",
+"8 oz bacon, diced",
+"1 onion, chopped",
+"6 garlic cloves, minced",
+"2 bay leaves",
+"8 cups water",
+"Rice, sautéed collard greens, orange slices and farofa, to serve"
+],
+"st": [
+"Brown the bacon, sausage and pork in batches in a heavy pot. Set aside.",
+"Cook the onion in the fat until soft, then add the garlic.",
+"Add the drained beans, the meats, bay leaves and water. Bring to a boil, then cover and simmer 2 to 2.5 hours until the beans are creamy and the pork is tender.",
+"Mash a cup of beans against the pot to thicken the broth. Season with salt and pepper.",
+"Serve with rice, collard greens and orange slices to cut the richness."
+],
+"te": [
+"braise",
+"sear"
+],
+"q": "feijoada recipe Brazilian",
+"src": [],
+"nu": [
+620,
+40,
+42,
+32,
+"with rice"
+],
+"k": [
+"meat",
+"soups"
+]
+},
+{
+"id": "jerk",
+"cu": "latin",
+"n": "Jamaican jerk chicken",
+"t": "1 hr plus marinating",
+"sv": 4,
+"lv": 2,
+"b": "Chicken marinated in scotch bonnet, allspice and thyme, then grilled slowly until smoky and charred.",
+"ing": [
+"3 lb bone-in chicken thighs and drumsticks",
+"6 scallions",
+"2 to 3 scotch bonnet chiles (seed them for less heat)",
+"4 garlic cloves, 1 tbsp ginger",
+"1 tbsp ground allspice, 1 tsp dried thyme, 1/2 tsp cinnamon, pinch of nutmeg",
+"3 tbsp soy sauce, 2 tbsp brown sugar",
+"Juice of 2 limes, 2 tbsp oil",
+"Rice and peas, lime wedges, to serve"
+],
+"st": [
+"Blend everything except the chicken into a paste. Wear gloves when handling scotch bonnets.",
+"Cut slashes in the chicken, rub in the marinade and refrigerate 4 to 24 hours.",
+"Grill over medium indirect heat with the lid closed, 35 to 45 minutes, turning occasionally, until 165°F at the bone.",
+"Move to direct heat for the last few minutes to char the edges.",
+"Serve with rice and peas and lime."
+],
+"te": [
+"roast",
+"sear"
+],
+"q": "authentic Jamaican jerk chicken",
+"src": [],
+"nu": [
+520,
+42,
+10,
+34,
+"without sides"
+],
+"k": [
+"poultry",
+"street"
+]
+},
+{
+"id": "ropavieja",
+"cu": "latin",
+"n": "Ropa vieja",
+"t": "3 hr",
+"sv": 6,
+"lv": 1,
+"b": "Cuba's shredded flank steak simmered with peppers, tomato, olives and capers.",
+"ing": [
+"2.5 lb flank steak, in 3 pieces",
+"1 onion, 1 red and 1 green bell pepper, sliced",
+"4 garlic cloves",
+"2 tsp cumin, 1 tsp oregano",
+"1/2 cup dry white wine",
+"15 oz can tomato sauce",
+"1 cup beef stock, 2 bay leaves",
+"1/2 cup green olives, 2 tbsp capers",
+"Rice, black beans and fried plantains, to serve"
+],
+"st": [
+"Season and sear the beef in oil until browned. Set aside.",
+"Cook the onion and peppers until soft, then add the garlic, cumin and oregano.",
+"Add the wine and let it bubble, then the tomato sauce, stock and bay. Return the beef, cover and simmer 2 to 2.5 hours until it falls apart.",
+"Shred the beef in the pot with two forks. Add the olives and capers and simmer uncovered 15 minutes.",
+"Serve with rice, black beans and plantains."
+],
+"te": [
+"sear",
+"braise"
+],
+"q": "ropa vieja Cuban recipe",
+"src": [],
+"nu": [
+430,
+44,
+12,
+22,
+"without rice"
+],
+"k": [
+"meat",
+"soups"
+]
+},
+{
+"id": "arepas",
+"cu": "latin",
+"n": "Arepas reina pepiada",
+"t": "45 min",
+"sv": 4,
+"lv": 2,
+"b": "Venezuela's crisp corn cakes split open and stuffed with a creamy chicken and avocado salad. Makes 8.",
+"ing": [
+"2 cups precooked white cornmeal (masarepa, such as P.A.N.)",
+"2.5 cups warm water, 1 tsp salt",
+"2 cups shredded cooked chicken",
+"2 ripe avocados",
+"3 tbsp mayonnaise, 1 tbsp lime juice",
+"2 tbsp chopped cilantro, 1/4 onion, minced"
+],
+"st": [
+"Stir the masarepa and salt into the water. Rest 5 minutes, then knead into a smooth, soft dough.",
+"Shape 8 balls and flatten into 1/2-inch disks, smoothing any cracks at the edges.",
+"Cook in a lightly oiled skillet over medium heat 5 to 6 minutes per side until crusty and they sound hollow when tapped. Finish in a 350°F oven 10 minutes if thick.",
+"Mash the avocado with the mayonnaise and lime, then fold in the chicken, onion and cilantro. Season.",
+"Split the arepas with a knife and stuff generously."
+],
+"te": [
+"mise"
+],
+"q": "arepas reina pepiada recipe",
+"src": [],
+"nu": [
+480,
+24,
+46,
+23,
+"2 arepas"
+],
+"k": [
+"street",
+"poultry"
+]
+},
+{
+"id": "flan",
+"cu": "latin",
+"d": 1,
+"n": "Flan de leche",
+"t": "1 hr 15 min plus chilling",
+"sv": 8,
+"lv": 2,
+"b": "Silky caramel custard loved from Mexico to Argentina, made with condensed and evaporated milk.",
+"ing": [
+"3/4 cup sugar, for the caramel",
+"14 oz can sweetened condensed milk",
+"12 oz can evaporated milk",
+"4 eggs",
+"1 tsp vanilla"
+],
+"st": [
+"Heat the oven to 350°F. Melt the sugar in a pan to a deep amber caramel and pour it into a 9-inch round pan, tilting to coat the bottom.",
+"Blend the milks, eggs and vanilla until smooth. Strain onto the caramel.",
+"Set the pan in a larger dish and pour hot water halfway up the sides.",
+"Bake 50 to 60 minutes until set with a slight wobble in the center.",
+"Cool, then chill at least 6 hours. Run a knife around the edge and invert onto a plate with a rim."
+],
+"te": [
+"caramel",
+"custard"
+],
+"q": "flan de leche recipe",
+"src": [],
+"nu": [
+340,
+9,
+52,
+10
+],
+"k": [
+"dessert"
+]
+},
+{
+"id": "jollof",
+"cu": "african",
+"n": "Jollof rice",
+"t": "1 hr 15 min",
+"sv": 6,
+"lv": 2,
+"b": "West Africa's beloved tomato and pepper rice, cooked slowly so the bottom turns smoky.",
+"ing": [
+"2 cups long-grain parboiled rice, rinsed",
+"2 red bell peppers, 3 plum tomatoes, 1 onion, 1 to 2 scotch bonnets, for blending",
+"1/3 cup neutral oil",
+"1 onion, thinly sliced",
+"3 tbsp tomato paste",
+"1 tsp curry powder, 1 tsp dried thyme, 2 bay leaves",
+"2 cups chicken or vegetable stock",
+"Fried plantains, to serve"
+],
+"st": [
+"Blend the peppers, tomatoes, onion and scotch bonnet until smooth.",
+"Fry the sliced onion in the oil until soft, then add the tomato paste and fry 3 to 5 minutes until it darkens.",
+"Add the blended sauce, curry powder, thyme and bay. Cook 20 to 25 minutes, stirring, until thick and the oil rises to the top.",
+"Stir in the rice and enough stock to just cover. Season with salt.",
+"Cover tightly with foil and the lid and cook on low 25 to 30 minutes without stirring, until tender. A little crust on the bottom is prized. Fluff and serve."
+],
+"te": [
+"saute",
+"risotto"
+],
+"q": "Nigerian jollof rice recipe",
+"src": [],
+"nu": [
+420,
+7,
+68,
+13
+],
+"k": [
+"rice",
+"veg"
+]
+},
+{
+"id": "dorowat",
+"cu": "african",
+"n": "Doro wat",
+"t": "2 hr",
+"sv": 6,
+"lv": 2,
+"b": "Ethiopia's celebration chicken stew, rich with slow-cooked onions, berbere spice and spiced butter.",
+"ing": [
+"3 lb bone-in chicken legs, skin removed",
+"Juice of 1 lemon",
+"3 large red onions, very finely chopped",
+"1/2 cup niter kibbeh (Ethiopian spiced butter) or ghee",
+"4 garlic cloves, 1 tbsp ginger, minced",
+"3 to 4 tbsp berbere",
+"2 tbsp tomato paste",
+"1.5 cups chicken stock",
+"6 hard-boiled eggs, peeled",
+"Injera, to serve"
+],
+"st": [
+"Toss the chicken with the lemon juice and salt and rest 20 minutes.",
+"Cook the onions in a dry pot over medium-low heat 20 to 30 minutes, stirring often, until deeply soft and jammy.",
+"Add the kibbeh, garlic, ginger, berbere and tomato paste and cook 10 minutes.",
+"Add the chicken and stock. Cover and simmer 40 to 50 minutes until tender and 165°F.",
+"Score the eggs lightly, add them to the stew for the last 10 minutes, and serve with injera."
+],
+"te": [
+"braise",
+"saute"
+],
+"q": "doro wat Ethiopian recipe",
+"src": [],
+"nu": [
+560,
+46,
+20,
+33,
+"with 1 egg, without injera"
+],
+"k": [
+"poultry",
+"soups"
+]
+},
+{
+"id": "bobotie",
+"cu": "african",
+"n": "Bobotie",
+"t": "1 hr 15 min",
+"sv": 6,
+"lv": 1,
+"b": "South Africa's curried, sweet-and-sour spiced mince baked under a golden egg custard.",
+"ing": [
+"2 slices bread, soaked in 1 cup milk",
+"2 lb ground beef or lamb",
+"2 onions, chopped; 2 garlic cloves",
+"2 tbsp curry powder, 1 tsp turmeric",
+"3 tbsp apricot jam or chutney",
+"2 tbsp lemon juice",
+"1/3 cup raisins",
+"2 eggs",
+"4 bay leaves",
+"Yellow rice and chutney, to serve"
+],
+"st": [
+"Heat the oven to 350°F. Soften the onions in oil, then add the garlic and spices for 1 minute.",
+"Add the meat and brown it, breaking it up.",
+"Squeeze the bread, keeping the milk. Stir the bread, jam, lemon, raisins and salt into the meat. Spread in a baking dish.",
+"Whisk the eggs with the reserved milk, pour over the top and tuck in the bay leaves.",
+"Bake 35 to 40 minutes until the custard is set and golden. Serve with yellow rice."
+],
+"te": [
+"custard",
+"saute"
+],
+"q": "bobotie South African recipe",
+"src": [],
+"nu": [
+520,
+34,
+26,
+31,
+"without rice"
+],
+"k": [
+"meat",
+"baking"
+]
+},
+{
+"id": "periperi",
+"cu": "african",
+"n": "Peri-peri chicken",
+"t": "1 hr plus marinating",
+"sv": 4,
+"lv": 1,
+"b": "Mozambican-Portuguese roast chicken in a fiery bird's-eye chile, garlic and lemon marinade.",
+"ing": [
+"1 whole chicken, about 4 lb, spatchcocked",
+"6 to 10 red bird's-eye chiles",
+"1/2 red bell pepper",
+"4 garlic cloves",
+"Zest and juice of 1 lemon",
+"2 tbsp red wine vinegar",
+"1 tsp smoked paprika, 1 tsp dried oregano",
+"1/3 cup olive oil, 1 tsp salt"
+],
+"st": [
+"Blend everything except the chicken. Set a quarter aside in a clean jar for serving before it touches the raw chicken.",
+"Rub the rest under and over the skin. Marinate 4 to 24 hours in the fridge.",
+"Roast skin side up at 425°F for 45 to 55 minutes, or grill over indirect heat, until the thigh reads 165°F.",
+"Rest 10 minutes, then carve.",
+"Serve with the reserved sauce and fries, rice or salad."
+],
+"te": [
+"roast"
+],
+"q": "peri peri chicken recipe",
+"src": [],
+"nu": [
+560,
+48,
+4,
+38
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "maafe",
+"cu": "african",
+"n": "Maafe (peanut stew)",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 1,
+"b": "West African chicken in a rich peanut and tomato sauce with sweet potato. Loved across Senegal and Mali.",
+"ing": [
+"2 lb bone-in chicken thighs",
+"1 onion, 3 garlic cloves, 1 tbsp ginger",
+"3 tbsp tomato paste",
+"2/3 cup natural unsweetened peanut butter",
+"4 cups chicken stock",
+"1 whole scotch bonnet",
+"2 carrots and 1 sweet potato, in chunks",
+"Rice, to serve"
+],
+"st": [
+"Brown the chicken in oil and set aside.",
+"Cook the onion, garlic and ginger until soft. Add the tomato paste and fry 3 minutes.",
+"Whisk the peanut butter into the stock until smooth and pour it in. Add the chicken and the whole scotch bonnet; leave it unbroken for gentle heat.",
+"Simmer 30 minutes, then add the vegetables and cook 25 to 30 minutes more until tender and the chicken reaches 165°F.",
+"Remove the chile, season and serve over rice."
+],
+"te": [
+"braise",
+"sear"
+],
+"q": "maafe peanut stew recipe",
+"src": [],
+"nu": [
+620,
+38,
+36,
+37,
+"without rice"
+],
+"k": [
+"poultry",
+"soups"
+]
+},
+{
+"id": "friedchicken",
+"cu": "american",
+"n": "Southern buttermilk fried chicken",
+"t": "1 hr plus soaking",
+"sv": 6,
+"lv": 2,
+"b": "Buttermilk-soaked chicken in a craggy, well-seasoned crust, fried until deep golden.",
+"ing": [
+"4 lb bone-in chicken pieces",
+"2 cups buttermilk, 1 tbsp hot sauce, 2 tsp salt",
+"2 cups flour",
+"1 tbsp paprika, 2 tsp garlic powder, 1 tsp cayenne, 2 tsp salt, 1 tsp black pepper",
+"1 tsp baking powder",
+"Peanut or vegetable oil, for frying"
+],
+"st": [
+"Soak the chicken in the seasoned buttermilk 4 to 24 hours in the fridge.",
+"Whisk the flour, spices and baking powder. Drizzle in 3 tbsp of the buttermilk and rub it in for craggy bits.",
+"Dredge each piece, pressing the flour on. Rest on a rack 15 minutes so the coating sets.",
+"Heat 1.5 inches of oil in a heavy pot to 350°F. Fry in batches 12 to 15 minutes, turning, keeping the oil around 325°F, until deep golden and 165°F inside. Never leave hot oil unattended.",
+"Drain on a rack and sprinkle with salt."
+],
+"te": [
+"sear"
+],
+"q": "southern buttermilk fried chicken",
+"src": [],
+"nu": [
+640,
+44,
+26,
+39
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "pulledpork",
+"cu": "american",
+"n": "Pulled pork",
+"t": "8 hr mostly unattended",
+"sv": 10,
+"lv": 1,
+"b": "Pork shoulder rubbed and roasted low and slow, shredded and tossed with tangy Carolina vinegar sauce.",
+"ing": [
+"5 to 6 lb bone-in pork shoulder (Boston butt)",
+"Rub: 3 tbsp brown sugar, 2 tbsp smoked paprika, 1 tbsp salt, 1 tbsp black pepper, 2 tsp garlic powder, 1 tsp cayenne",
+"Sauce: 1 cup cider vinegar, 1 tbsp brown sugar, 1 tsp red pepper flakes, 1 tsp salt",
+"Soft buns and coleslaw, to serve"
+],
+"st": [
+"Rub the pork all over, ideally the night before.",
+"Roast fat side up at 275°F (or smoke at 225 to 250°F) for 6 to 8 hours, until 195 to 203°F inside and the bone wiggles free.",
+"Wrap and rest 30 to 60 minutes.",
+"Shred, discarding the large pieces of fat, and toss with the pan juices and vinegar sauce.",
+"Pile onto buns with coleslaw."
+],
+"te": [
+"roast",
+"braise"
+],
+"q": "oven pulled pork recipe",
+"src": [],
+"nu": [
+520,
+38,
+40,
+22,
+"on a bun"
+],
+"k": [
+"meat",
+"street"
+]
+},
+{
+"id": "chowder",
+"cu": "american",
+"n": "New England clam chowder",
+"t": "1 hr",
+"sv": 6,
+"lv": 1,
+"b": "Creamy clam and potato soup built on bacon and a light roux.",
+"ing": [
+"3 lb littleneck clams, scrubbed (or 2 cans chopped clams plus 2 bottles clam juice)",
+"4 slices bacon, diced",
+"1 onion and 2 celery stalks, diced",
+"2 tbsp flour",
+"1.5 lb Yukon Gold potatoes, diced",
+"Thyme sprigs, 1 bay leaf",
+"1 cup heavy cream, 1 cup whole milk",
+"Chives and oyster crackers, to serve"
+],
+"st": [
+"Steam the clams in 2 cups water, covered, 6 to 8 minutes until open. Discard any that stay closed. Chop the meat and strain the liquid.",
+"Render the bacon, then soften the onion and celery in the fat. Stir in the flour for 2 minutes.",
+"Whisk in the clam liquid. Add the potatoes, thyme and bay and simmer 15 minutes until tender.",
+"Add the cream, milk and clams and heat gently without boiling.",
+"Season, rest 10 minutes to thicken, and serve with crackers."
+],
+"te": [
+"roux",
+"stock"
+],
+"q": "New England clam chowder",
+"src": [],
+"nu": [
+420,
+20,
+28,
+25
+],
+"k": [
+"seafood",
+"soups"
+]
+},
+{
+"id": "macncheese",
+"cu": "american",
+"n": "Baked macaroni and cheese",
+"t": "50 min",
+"sv": 8,
+"lv": 1,
+"b": "Elbows in a sharp cheddar and Gruyère sauce under a crisp buttered crumb top.",
+"ing": [
+"1 lb elbow macaroni",
+"4 tbsp butter, 1/4 cup flour",
+"3 cups whole milk, warmed",
+"1 tsp dry mustard, pinch of cayenne",
+"12 oz sharp cheddar, grated",
+"4 oz Gruyère, grated",
+"1 cup panko tossed with 2 tbsp melted butter"
+],
+"st": [
+"Heat the oven to 375°F. Cook the pasta 2 minutes less than the package says and drain.",
+"Cook the butter and flour 2 minutes, whisk in the milk and simmer until thick, about 5 minutes.",
+"Off the heat stir in the mustard, cayenne and cheeses until smooth. Season with salt.",
+"Fold in the pasta and spread in a buttered 9 by 13 inch dish. Top with the crumbs.",
+"Bake 20 to 25 minutes until bubbling and golden. Rest 10 minutes."
+],
+"te": [
+"mother",
+"roux",
+"pasta"
+],
+"q": "baked macaroni and cheese",
+"src": [],
+"nu": [
+620,
+26,
+58,
+32
+],
+"k": [
+"pasta",
+"veg",
+"baking"
+]
+},
+{
+"id": "pancakes",
+"cu": "american",
+"n": "Buttermilk pancakes",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Tall, fluffy diner-style pancakes. Makes about 12.",
+"ing": [
+"2 cups flour",
+"2 tbsp sugar, 2 tsp baking powder, 1/2 tsp baking soda, 1/2 tsp salt",
+"2 cups buttermilk",
+"2 eggs",
+"3 tbsp melted butter",
+"Butter and maple syrup, to serve"
+],
+"st": [
+"Whisk the dry ingredients in one bowl and the wet in another.",
+"Combine, stirring just until no dry flour remains. Lumps are fine; overmixing makes them tough. Rest 10 minutes.",
+"Heat a griddle over medium until a drop of water dances, and butter it lightly.",
+"Pour 1/4 cup batter per pancake. Flip when bubbles pop on top and the edges look dry, about 2 minutes, then cook 1 minute more.",
+"Keep warm in a 200°F oven and serve with butter and syrup."
+],
+"te": [
+"mise"
+],
+"q": "fluffy buttermilk pancakes",
+"src": [],
+"nu": [
+420,
+13,
+58,
+15,
+"3 pancakes, without syrup"
+],
+"k": [
+"breakfast",
+"baking",
+"veg"
+]
+},
+{
+"id": "applepie",
+"cu": "american",
+"d": 1,
+"n": "Apple pie",
+"t": "2 hr 30 min plus cooling",
+"sv": 8,
+"lv": 2,
+"b": "A flaky all-butter double crust filled with spiced, thickly bubbling apples.",
+"ing": [
+"Crust: 2.5 cups flour, 1 tsp salt, 1 tbsp sugar",
+"1 cup (2 sticks) cold butter, cubed",
+"6 to 8 tbsp ice water",
+"Filling: 3 lb mixed apples (Granny Smith and Honeycrisp), peeled and sliced",
+"3/4 cup sugar, 3 tbsp flour",
+"1 tsp cinnamon, pinch of nutmeg, 1 tbsp lemon juice",
+"1 egg, beaten"
+],
+"st": [
+"Pulse the flour, salt, sugar and butter until the butter is pea-sized. Add ice water until the dough holds together. Shape 2 disks and chill 1 hour.",
+"Toss the apples with the sugar, flour, spices and lemon.",
+"Roll one disk into a 9-inch pie plate, pile in the filling, top with the second crust, crimp the edge, cut vents and brush with egg.",
+"Bake at 425°F for 20 minutes, then 375°F for 40 to 50 minutes until the juices bubble thickly through the vents. Cover the edges with foil if they darken.",
+"Cool at least 3 hours so the filling sets before slicing."
+],
+"te": [],
+"q": "classic apple pie from scratch",
+"src": [],
+"nu": [
+420,
+4,
+58,
+20
+],
+"k": [
+"dessert",
+"baking"
+]
+},
+{
+"id": "shawarma",
+"cu": "mideast",
+"n": "Chicken shawarma",
+"t": "45 min plus marinating",
+"sv": 4,
+"lv": 1,
+"b": "Spiced, lemony chicken roasted until charred, sliced into warm pita with garlic sauce and pickles.",
+"ing": [
+"2 lb boneless chicken thighs",
+"3 tbsp olive oil, juice of 1 lemon, 4 garlic cloves",
+"2 tsp cumin, 2 tsp paprika, 1 tsp turmeric, 1/2 tsp cinnamon, 1/2 tsp allspice, 1 tsp salt",
+"Sauce: 1/2 cup Greek yogurt, 2 tbsp tahini, 1 garlic clove, squeeze of lemon",
+"Pita, tomato, cucumber, onion and pickled turnips"
+],
+"st": [
+"Mix the oil, lemon, garlic and spices and coat the chicken. Marinate 2 to 24 hours.",
+"Spread on a sheet pan and roast at 425°F for 20 to 25 minutes.",
+"Broil 2 to 3 minutes until the edges char and the chicken is 165°F.",
+"Rest 5 minutes and slice thinly. Stir the sauce together.",
+"Wrap in warm pita with the vegetables, pickles and sauce."
+],
+"te": [
+"roast"
+],
+"q": "chicken shawarma at home",
+"src": [],
+"nu": [
+560,
+48,
+38,
+24,
+"in pita with sauce"
+],
+"k": [
+"poultry",
+"street"
+]
+},
+{
+"id": "tabbouleh",
+"cu": "mideast",
+"n": "Tabbouleh",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Lebanon's bright parsley salad with a little bulgur, tomato, mint and plenty of lemon.",
+"ing": [
+"1/3 cup fine bulgur",
+"3 bunches flat-leaf parsley (about 3 cups finely chopped)",
+"1/2 cup mint leaves, finely chopped",
+"3 ripe tomatoes, finely diced",
+"4 scallions, thinly sliced",
+"Juice of 2 lemons",
+"1/3 cup olive oil, salt"
+],
+"st": [
+"Soak the bulgur in the lemon juice for 15 minutes.",
+"Wash the parsley and dry it completely; wet herbs turn mushy.",
+"Chop the parsley finely with a very sharp knife, slicing rather than bruising it.",
+"Combine everything with the bulgur, dress with olive oil and salt.",
+"Serve soon, with romaine leaves for scooping."
+],
+"te": [
+"knife",
+"emulsion"
+],
+"q": "Lebanese tabbouleh recipe",
+"src": [],
+"nu": [
+200,
+4,
+18,
+14
+],
+"k": [
+"salads",
+"veg"
+]
+},
+{
+"id": "joojeh",
+"cu": "mideast",
+"n": "Joojeh kabab",
+"t": "40 min plus marinating",
+"sv": 4,
+"lv": 1,
+"b": "Persian saffron and lemon chicken skewers, grilled and served with rice and charred tomatoes.",
+"ing": [
+"2 lb boneless chicken, in 1.5-inch pieces",
+"1 large onion, grated",
+"1/2 tsp ground saffron, bloomed in 3 tbsp hot water",
+"1/2 cup plain yogurt, juice of 2 lemons",
+"3 tbsp olive oil, salt and pepper",
+"2 tbsp melted butter",
+"Rice, grilled tomatoes and sumac, to serve"
+],
+"st": [
+"Steep the saffron 10 minutes. Set 1 tbsp aside for basting.",
+"Mix the rest with the onion, yogurt, lemon, oil and salt, and marinate the chicken 4 to 24 hours.",
+"Thread onto skewers.",
+"Grill over high heat 10 to 12 minutes, turning and basting with the reserved saffron mixed into the butter, until charred and 165°F.",
+"Serve with rice, grilled tomatoes and a sprinkle of sumac."
+],
+"te": [
+"sear"
+],
+"q": "joojeh kabab Persian saffron chicken",
+"src": [],
+"nu": [
+480,
+50,
+8,
+26,
+"without rice"
+],
+"k": [
+"poultry",
+"street"
+]
+},
+{
+"id": "mujaddara",
+"cu": "mideast",
+"n": "Mujaddara",
+"t": "1 hr",
+"sv": 4,
+"lv": 1,
+"b": "Lentils and rice crowned with a heap of deeply browned, crisp onions. Simple and deeply satisfying.",
+"ing": [
+"1 cup brown or green lentils",
+"1 cup long-grain rice, rinsed",
+"3 large onions, thinly sliced",
+"1/2 cup olive oil",
+"1 tsp cumin, 1/2 tsp cinnamon, 1/2 tsp allspice",
+"Salt",
+"Plain yogurt and cucumber salad, to serve"
+],
+"st": [
+"Simmer the lentils in salted water 15 minutes until almost tender. Drain.",
+"Fry the onions in the oil over medium-high 25 to 30 minutes, stirring, until deep brown and crisp. Lift out half.",
+"Add the spices and rice to the pot with the remaining onions and oil and stir 2 minutes.",
+"Add the lentils, 2 cups water and salt. Cover and simmer gently 18 to 20 minutes.",
+"Rest 10 minutes, fluff, and top with the crisp onions. Serve with yogurt."
+],
+"te": [
+"saute",
+"risotto"
+],
+"q": "mujaddara lentils and rice",
+"src": [],
+"nu": [
+520,
+16,
+70,
+20
+],
+"k": [
+"rice",
+"veg"
+]
+},
+{
+"id": "knafeh",
+"cu": "mideast",
+"d": 1,
+"n": "Knafeh",
+"t": "1 hr",
+"sv": 8,
+"lv": 2,
+"b": "The Levant's warm, stretchy cheese pastry under crisp shredded phyllo, soaked in orange-blossom syrup.",
+"ing": [
+"1 lb kataifi (shredded phyllo), thawed",
+"1 cup ghee or melted butter",
+"1 lb fresh mozzarella, shredded",
+"1 cup ricotta",
+"Syrup: 1 cup sugar, 3/4 cup water, 1 tsp lemon juice, 1 tbsp orange blossom water",
+"Chopped pistachios"
+],
+"st": [
+"Simmer the sugar, water and lemon 10 minutes, stir in the orange blossom water and let cool.",
+"Heat the oven to 375°F. Chop the kataifi into 1-inch pieces and toss with the ghee.",
+"Press two thirds firmly into a 10-inch pan. Spread the mixed cheeses on top, then cover with the rest and press.",
+"Bake 35 to 45 minutes until deep golden.",
+"Pour the cool syrup over at once, rest 5 minutes, top with pistachios and serve warm while the cheese stretches."
+],
+"te": [],
+"q": "knafeh recipe",
+"src": [],
+"nu": [
+520,
+14,
+58,
+27
+],
+"k": [
+"dessert",
+"baking"
+]
+},
+{
+"id": "tonkatsu",
+"cu": "asian",
+"n": "Tonkatsu",
+"t": "40 min",
+"sv": 4,
+"lv": 2,
+"b": "Japan's panko-crusted pork cutlet, fried crisp and served with shredded cabbage and tangy sauce.",
+"ing": [
+"4 boneless pork loin chops, 3/4 inch thick",
+"1/2 cup flour, 2 eggs, beaten",
+"2 cups panko",
+"Oil, for frying",
+"Sauce: 1/4 cup ketchup, 2 tbsp Worcestershire, 1 tbsp soy sauce, 1 tbsp sugar (or bottled tonkatsu sauce)",
+"Finely shredded cabbage, rice and lemon, to serve"
+],
+"st": [
+"Snip the fat edge every inch so the chops stay flat, pound lightly and season.",
+"Coat in flour, then egg, then panko, pressing it on.",
+"Fry in 1 inch of oil at 340 to 350°F for 3 to 4 minutes per side until deep golden and 145°F inside.",
+"Drain on a rack and rest 3 minutes, then slice into strips.",
+"Serve with cabbage, rice, lemon and the sauce."
+],
+"te": [
+"mise"
+],
+"q": "tonkatsu recipe Japanese",
+"src": [],
+"nu": [
+620,
+40,
+40,
+32,
+"with rice"
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "gyoza",
+"cu": "asian",
+"n": "Pan-fried gyoza",
+"t": "1 hr",
+"sv": 4,
+"lv": 2,
+"b": "Pork and cabbage dumplings with crisp bottoms and tender steamed tops. Makes about 40.",
+"ing": [
+"8 oz ground pork",
+"2 cups napa cabbage, finely chopped",
+"3 scallions, 1 tbsp ginger, 2 garlic cloves, minced",
+"1 tbsp soy sauce, 1 tsp sesame oil",
+"40 round gyoza wrappers",
+"Neutral oil",
+"Dip: soy sauce, rice vinegar and chili oil"
+],
+"st": [
+"Salt the cabbage, wait 10 minutes and squeeze it very dry.",
+"Mix with the pork, aromatics, soy and sesame oil until sticky.",
+"Put a heaping teaspoon on each wrapper, wet the edge, pleat one side and press to seal.",
+"Fry flat side down in 1 tbsp oil in a nonstick pan 2 minutes until golden.",
+"Add 1/3 cup water, cover at once and steam 4 to 5 minutes until the water is gone and the filling is cooked through. Uncover and crisp 1 minute. Serve with dip."
+],
+"te": [
+"mise",
+"wok"
+],
+"q": "pan fried gyoza recipe",
+"src": [],
+"nu": [
+420,
+20,
+40,
+19,
+"about 10 dumplings"
+],
+"k": [
+"pasta",
+"street",
+"meat"
+]
+},
+{
+"id": "bibimbap",
+"cu": "asian",
+"n": "Bibimbap",
+"t": "1 hr",
+"sv": 4,
+"lv": 2,
+"b": "Korea's rice bowl topped with seasoned vegetables, beef, a fried egg and spicy gochujang sauce.",
+"ing": [
+"4 cups cooked short-grain rice",
+"8 oz ribeye, thinly sliced, in 2 tbsp soy sauce, 1 tbsp sugar, 1 tsp sesame oil and 1 garlic clove",
+"2 cups spinach, 2 cups bean sprouts",
+"2 carrots and 1 zucchini, cut in matchsticks",
+"6 shiitake mushrooms, sliced",
+"4 eggs",
+"Sauce: 3 tbsp gochujang, 1 tbsp sesame oil, 1 tbsp sugar, 1 tbsp water, 1 tsp rice vinegar",
+"Sesame seeds"
+],
+"st": [
+"Blanch the spinach and sprouts separately, then season each with sesame oil, salt and a little garlic.",
+"Sauté the carrots, zucchini and mushrooms separately for a minute or two each, salting lightly.",
+"Sear the beef in a hot pan, then fry the eggs sunny side up.",
+"Divide the rice among bowls (a hot stone bowl or oiled skillet gives a crisp bottom) and arrange the toppings in sections with the egg in the middle.",
+"Stir the sauce together. Add it at the table and mix everything before eating."
+],
+"te": [
+"mise",
+"wok",
+"knife"
+],
+"q": "bibimbap recipe",
+"src": [],
+"nu": [
+580,
+26,
+78,
+18
+],
+"k": [
+"rice",
+"meat"
+]
+},
+{
+"id": "ramen",
+"cu": "asian",
+"n": "Shoyu ramen",
+"t": "2 hr 30 min",
+"sv": 4,
+"lv": 3,
+"b": "Clear chicken broth seasoned with soy tare, springy noodles and a jammy marinated egg.",
+"ing": [
+"Broth: 3 lb chicken backs and wings, 1 onion, a 3-inch piece of ginger, 6 garlic cloves, 4 scallions, 10 cups water",
+"1 piece kombu and 1/2 oz dried shiitake",
+"Tare: 1/2 cup soy sauce, 1/4 cup mirin, 2 tbsp sake",
+"4 portions fresh ramen noodles",
+"4 eggs",
+"Sliced roast pork or chicken, scallions, nori and bamboo shoots, to top"
+],
+"st": [
+"Simmer the chicken, onion, ginger, garlic and scallions very gently 2 hours, skimming. A hard boil clouds the broth.",
+"Off the heat add the kombu and shiitake, steep 20 minutes and strain.",
+"Simmer the tare ingredients 2 minutes.",
+"Boil the eggs 6.5 minutes, chill in ice water, peel and marinate in a little tare thinned with water for at least 2 hours.",
+"Put 2 to 3 tbsp tare in each bowl, add 1.5 cups boiling broth and the cooked noodles, then top with halved eggs, meat and garnishes."
+],
+"te": [
+"stock",
+"eggs"
+],
+"q": "shoyu ramen from scratch",
+"src": [],
+"nu": [
+620,
+38,
+70,
+20
+],
+"k": [
+"soups",
+"pasta"
+]
+},
+{
+"id": "schnitzel",
+"cu": "european",
+"n": "Wiener schnitzel",
+"t": "30 min",
+"sv": 4,
+"lv": 2,
+"b": "Vienna's thin veal cutlet in a light, puffed golden crust, served with lemon.",
+"ing": [
+"4 veal cutlets (or pork), 4 to 5 oz each",
+"1/2 cup flour",
+"2 eggs beaten with 1 tbsp cream",
+"1.5 cups fine dry breadcrumbs",
+"1 cup lard, clarified butter or oil",
+"Lemon wedges and parsley",
+"Potato salad or lingonberry jam, to serve"
+],
+"st": [
+"Pound the cutlets between plastic wrap to 1/8 inch and salt them.",
+"Coat in flour, then egg, then breadcrumbs. Do not press the crumbs on; a loose coat puffs away from the meat.",
+"Heat 1/2 inch of fat to 330 to 340°F in a wide pan.",
+"Fry 2 to 3 minutes per side, swirling the pan so hot fat washes over the top, until the crust ripples and turns golden.",
+"Drain briefly and serve right away with lemon."
+],
+"te": [
+"saute"
+],
+"q": "Wiener schnitzel recipe",
+"src": [],
+"nu": [
+520,
+34,
+30,
+28
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "goulash",
+"cu": "european",
+"n": "Hungarian goulash",
+"t": "2 hr 30 min",
+"sv": 6,
+"lv": 1,
+"b": "A brothy beef and potato stew colored and flavored with plenty of sweet paprika.",
+"ing": [
+"2.5 lb beef chuck, in 1.5-inch cubes",
+"3 tbsp lard or oil",
+"3 onions, chopped",
+"3 tbsp sweet Hungarian paprika",
+"1 tsp caraway seeds, 3 garlic cloves, 1 tbsp tomato paste",
+"1 bell pepper, 2 potatoes and 2 carrots, cubed",
+"6 cups beef stock or water",
+"Sour cream and crusty bread, to serve"
+],
+"st": [
+"Cook the onions in the lard until golden, 12 to 15 minutes.",
+"Take the pot off the heat and stir in the paprika; it burns quickly.",
+"Add the beef, caraway, garlic, tomato paste and salt and stir to coat, then add the stock. Cover and simmer 1.5 hours.",
+"Add the pepper, potatoes and carrots and cook 30 to 40 minutes more until tender.",
+"Season and serve in bowls with sour cream and bread."
+],
+"te": [
+"braise",
+"saute"
+],
+"q": "Hungarian goulash recipe",
+"src": [],
+"nu": [
+480,
+40,
+24,
+24
+],
+"k": [
+"soups",
+"meat"
+]
+},
+{
+"id": "fishchips",
+"cu": "european",
+"n": "Fish and chips",
+"t": "1 hr",
+"sv": 4,
+"lv": 2,
+"b": "Britain's beer-battered cod with double-fried chips, malt vinegar and lemon.",
+"ing": [
+"1.5 lb cod or haddock, in 4 portions",
+"2 lb russet potatoes, cut in 1/2-inch chips",
+"Batter: 1 cup flour, 1/2 cup rice flour or cornstarch, 1 tsp baking powder, 1 tsp salt, 1.25 cups cold beer",
+"Flour, for dusting",
+"Oil, for frying",
+"Malt vinegar, lemon and tartar sauce"
+],
+"st": [
+"Soak the chips in cold water 30 minutes, then dry them thoroughly.",
+"Fry the chips at 300°F for 6 to 8 minutes until soft but pale. Drain.",
+"Whisk the batter just before using. Raise the oil to 375°F, dust the fish in flour, dip in batter and lower it in away from you. Fry 5 to 7 minutes until golden and the fish flakes.",
+"Drain on a rack. Fry the chips again at 375°F for 2 to 3 minutes until crisp. Salt them.",
+"Serve with malt vinegar, lemon and tartar sauce. Never leave hot oil unattended."
+],
+"te": [
+"mise"
+],
+"q": "beer battered fish and chips",
+"src": [],
+"nu": [
+780,
+40,
+82,
+32
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "shepherds",
+"cu": "european",
+"n": "Shepherd's pie",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 1,
+"b": "British lamb and vegetable filling under a fluffy, browned mashed-potato crust.",
+"ing": [
+"2 lb ground lamb (beef makes it a cottage pie)",
+"1 onion, 2 carrots, 1 celery stalk, diced",
+"2 garlic cloves, 2 tbsp tomato paste, 2 tbsp flour",
+"1 cup beef or lamb stock, 2 tbsp Worcestershire",
+"Thyme and rosemary, 1 cup frozen peas",
+"2.5 lb russet potatoes",
+"4 tbsp butter, 1/2 cup warm milk, 1 egg yolk"
+],
+"st": [
+"Boil the potatoes until tender, drain, dry and mash with the butter, milk and yolk. Season.",
+"Brown the lamb and pour off excess fat. Add the vegetables and cook 8 minutes, then the garlic, tomato paste and flour for 1 minute.",
+"Add the stock, Worcestershire and herbs and simmer 15 minutes until thick. Stir in the peas.",
+"Spread in a baking dish, cover with the mash and rough up the top with a fork.",
+"Bake at 400°F for 25 to 30 minutes until bubbling and browned."
+],
+"te": [
+"sear",
+"braise"
+],
+"q": "shepherd's pie recipe",
+"src": [],
+"nu": [
+560,
+30,
+38,
+32
+],
+"k": [
+"meat",
+"baking"
+]
+},
+{
+"id": "meatballs",
+"cu": "european",
+"n": "Swedish meatballs",
+"t": "1 hr",
+"sv": 6,
+"lv": 1,
+"b": "Small, tender allspice-scented meatballs in a creamy gravy, with mash and lingonberry jam.",
+"ing": [
+"1 lb ground beef and 1/2 lb ground pork",
+"1/2 cup breadcrumbs soaked in 1/3 cup milk",
+"1 small onion, grated; 1 egg",
+"1/2 tsp allspice, pinch of nutmeg",
+"Gravy: 3 tbsp butter, 3 tbsp flour, 2 cups beef stock, 1/2 cup heavy cream, 1 tsp soy sauce, 1 tsp Dijon",
+"Mashed potatoes and lingonberry jam, to serve"
+],
+"st": [
+"Mix the meats, soaked crumbs, onion, egg, spices and salt until tacky. Roll into 1-inch balls with wet hands.",
+"Brown in butter in batches, shaking the pan, until cooked through (160°F). Set aside.",
+"In the same pan cook the butter and flour 2 minutes, then whisk in the stock, cream, soy and mustard and simmer until it coats a spoon.",
+"Return the meatballs to the gravy for 5 minutes.",
+"Serve with mashed potatoes and lingonberry jam."
+],
+"te": [
+"roux",
+"pansauce",
+"sear"
+],
+"q": "Swedish meatballs recipe",
+"src": [],
+"nu": [
+560,
+30,
+18,
+40,
+"without mashed potatoes"
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "pierogi",
+"cu": "european",
+"n": "Potato and cheese pierogi",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 2,
+"b": "Poland's tender boiled dumplings, pan-fried in butter with onions and served with sour cream. Makes about 36.",
+"ing": [
+"Dough: 3 cups flour, 1 tsp salt, 1 egg, 1/2 cup sour cream, 1/2 cup warm water, 2 tbsp melted butter",
+"Filling: 1.5 lb russet potatoes",
+"1 cup farmer's cheese or sharp cheddar",
+"2 onions, chopped and fried in butter",
+"Butter and sour cream, to serve"
+],
+"st": [
+"Mix the dough and knead 5 minutes until smooth. Cover and rest 30 minutes.",
+"Boil and mash the potatoes with the cheese, half the fried onion, salt and pepper. Cool.",
+"Roll the dough 1/8 inch thick, cut 3-inch rounds, fill each with 1 tbsp filling, fold and pinch firmly to seal.",
+"Boil in salted water in batches until they float, plus 2 minutes.",
+"Pan-fry in butter with the remaining onions until golden. Serve with sour cream."
+],
+"te": [
+"saute"
+],
+"q": "potato cheese pierogi recipe",
+"src": [],
+"nu": [
+460,
+13,
+60,
+18,
+"about 6 pierogi"
+],
+"k": [
+"pasta",
+"veg"
+]
+},
+{
+"id": "strudel",
+"cu": "european",
+"d": 1,
+"n": "Apple strudel",
+"t": "1 hr 30 min",
+"sv": 8,
+"lv": 2,
+"b": "Austria's spiced apple, raisin and walnut filling rolled in paper-thin buttered pastry.",
+"ing": [
+"8 sheets phyllo dough, thawed",
+"1/2 cup butter, melted",
+"1/2 cup breadcrumbs toasted in 2 tbsp butter",
+"2 lb tart apples, peeled and thinly sliced",
+"1/3 cup sugar, 1 tsp cinnamon",
+"1/3 cup raisins soaked in rum or water, 1/4 cup chopped walnuts",
+"Zest and juice of 1/2 lemon",
+"Powdered sugar and whipped cream"
+],
+"st": [
+"Toss the apples, sugar, cinnamon, drained raisins, walnuts and lemon.",
+"Heat the oven to 375°F. Layer the phyllo on a clean towel, brushing each sheet with butter.",
+"Scatter the crumbs along one long side and pile the filling on top of them.",
+"Using the towel, roll it up, tuck in the ends and set seam down on a lined sheet. Brush with butter and cut a few slits.",
+"Bake 35 to 40 minutes until golden. Cool 20 minutes and dust with powdered sugar."
+],
+"te": [],
+"q": "apple strudel recipe",
+"src": [],
+"nu": [
+330,
+4,
+46,
+15
+],
+"k": [
+"dessert",
+"baking"
 ]
 }
 ],
@@ -3635,6 +5317,46 @@ window.MISE_DATA = {
 "idea": "Bloom whole and ground spices in fat, build a base of onion, ginger and garlic, then simmer.",
 "pantry": "Garam masala, cumin, turmeric, Kashmiri chili, ginger, garlic, yogurt, ghee",
 "start": "butterchicken",
+"src": []
+},
+"latin": {
+"n": "Latin American & Caribbean",
+"c": "#e03131",
+"idea": "Bright acid, slow-cooked meats and chiles, from Peruvian ceviche to Brazilian feijoada and Jamaican jerk.",
+"pantry": "Limes, ají amarillo or other chiles, cumin, oregano, garlic, black beans, rice, allspice, scotch bonnets",
+"start": "lomo",
+"src": []
+},
+"african": {
+"n": "African",
+"c": "#b5651d",
+"idea": "One-pot rice dishes and stews built on deeply cooked onion, tomato, chile and warm spice, from West African jollof to Ethiopian doro wat.",
+"pantry": "Tomato paste, scotch bonnets, berbere, niter kibbeh or ghee, peanut butter, curry powder, ginger, garlic",
+"start": "jollof",
+"src": []
+},
+"american": {
+"n": "American classics",
+"c": "#364fc7",
+"idea": "Comfort food done properly: crisp frying, low-and-slow barbecue, creamy chowder and flaky pie.",
+"pantry": "Buttermilk, flour, butter, sharp cheddar, smoked paprika, brown sugar, cider vinegar, potatoes",
+"start": "macncheese",
+"src": []
+},
+"mideast": {
+"n": "Middle Eastern",
+"c": "#c2255c",
+"idea": "Spice-rubbed grilled meats, herb-heavy salads, lentils and rice, finished with lemon, sumac and yogurt.",
+"pantry": "Sumac, za'atar, saffron, cumin, allspice, tahini, bulgur, lemons, yogurt, flat-leaf parsley",
+"start": "shawarma",
+"src": []
+},
+"european": {
+"n": "European",
+"c": "#087f5b",
+"idea": "Hearty cooking from central and northern Europe and Britain: crisp cutlets, paprika stews, dumplings and pies.",
+"pantry": "Butter, flour, potatoes, sweet paprika, caraway, dill, lingonberry jam, malt vinegar",
+"start": "schnitzel",
 "src": []
 }
 },
@@ -3788,5 +5510,20 @@ window.MISE_DATA = {
 "Sauces",
 "Starch and spice",
 "Pastry and desserts"
-]
+],
+"K": {
+"breakfast": "Breakfast & brunch",
+"soups": "Soups & stews",
+"salads": "Salads & sides",
+"pasta": "Pasta, noodles & dumplings",
+"rice": "Rice & grains",
+"seafood": "Seafood",
+"poultry": "Chicken & poultry",
+"meat": "Beef, pork & lamb",
+"veg": "Vegetarian",
+"street": "Street food & snacks",
+"sauces": "Sauces & basics",
+"baking": "Baking & pastry",
+"dessert": "Desserts"
+}
 };
