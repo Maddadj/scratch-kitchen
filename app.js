@@ -40,7 +40,7 @@
     return `<div class="ph" style="--c:${c}"><span class="ini" aria-hidden="true">${esc(ini)}</span>${p ? `<img src="${p.f}" alt="${esc(t.n)}" loading="lazy" decoding="async">` : ""}</div>`;
   };
   const badge = (id, kind) => store.done[id] ? `<span class="badge ok">${kind === "t" ? "Learned" : "Cooked"} ✓</span>` : store.fav[id] ? `<span class="badge">Saved</span>` : "";
-  const rCard = (r, i = 0) => `<button class="card" data-open="r:${r.id}" style="--i:${Math.min(i, 8)}"><div style="position:relative">${badge(r.id, "r")}${photo(r)}</div><div class="bd"><div class="meta"><span class="cu" style="--c:${CU[r.cu].c}">${CU[r.cu].n}</span>${r.d ? "<span>Dessert</span>" : ""}</div><h3>${esc(r.n)}</h3><p>${esc(r.b)}</p><div class="meta"><span>${r.t}</span><span>·</span><span>${LV[r.lv]}</span></div></div></button>`;
+  const rCard = (r, i = 0) => `<button class="card" data-open="r:${r.id}" style="--i:${Math.min(i, 8)}"><div style="position:relative">${badge(r.id, "r")}${photo(r)}</div><div class="bd"><div class="meta"><span class="cu" style="--c:${CU[r.cu].c}">${CU[r.cu].n}</span>${r.d ? "<span>Dessert</span>" : ""}</div><h3>${esc(r.n)}</h3><p>${esc(r.b)}</p><div class="meta"><span>${r.t}</span><span>·</span><span>${r.nu ? r.nu[0] + " cal" : LV[r.lv]}</span></div></div></button>`;
   const tCard = (t) => { return `<button class="tcard" data-open="t:${t.id}">${lphoto(t)}<div><h3>${esc(t.n)} ${store.done[t.id] ? '<span class="done-dot" aria-label="learned">✓</span>' : ""}</h3><p>${esc(t.why)}</p><div class="meta" style="margin-top:4px"><span>${t.t}</span></div></div></button>`; };
   const hit = (txt) => !st.q || txt.toLowerCase().includes(st.q.toLowerCase());
   const recipeText = (r) => [r.n, r.b, CU[r.cu].n, r.d ? "dessert sweet" : "", r.ing.join(" "), r.te.map((i) => byId(T, i).n).join(" ")].join(" ");
@@ -196,6 +196,7 @@
           <p class="lead" style="margin-top:12px">${esc(x.b)}</p>${links}
           <h3>Ingredients</h3><ul class="ing">${x.ing.map((s, i) => `<li><label><input type="checkbox" id="ing-${id}-${i}"><span>${esc(s)}</span></label></li>`).join("")}</ul>
           <h3>Method</h3><ol class="steps">${x.st.map((s) => `<li><span>${esc(s)}</span></li>`).join("")}</ol>
+          ${x.nu ? `<h3>Nutrition per serving</h3><div class="nutri"><div><b>${x.nu[0]}</b>calories</div><div><b>${x.nu[1]} g</b>protein</div><div><b>${x.nu[2]} g</b>carbs</div><div><b>${x.nu[3]} g</b>fat</div></div><div class="credit">Estimate for 1 of ${x.sv} servings${x.nu[4] ? ", " + esc(x.nu[4]) : ""}. Actual values vary with ingredients and portion size.</div>` : ""}
           ${x.te.length ? `<h3>Techniques in this dish</h3><div class="links" style="margin-top:0">${x.te.map((t) => `<button class="btn" data-open="t:${t}">${esc(byId(T, t).n)}</button>`).join("")}</div>` : ""}</div>`;
       $("#shDock").innerHTML = `<button class="btn primary" data-cookmode="${id}">Start cooking</button><button class="btn ${done ? "on" : ""}" data-done="${id}">${done ? "Cooked ✓" : "Mark cooked"}</button>`;
     } else {
@@ -310,7 +311,7 @@
   }
 
   /* Markdown export of the full recipe list */
-  addEventListener("claude:export", (e) => e.detail.setRows("#list", R.map((r) => ({ Recipe: r.n, Cuisine: CU[r.cu].n, Dessert: r.d ? "yes" : "no", Time: r.t, Serves: r.sv, Ingredients: r.ing.join("; "), Method: r.st.join(" "), Videos: yt(r.q), Photo: P[r.id]?.page || "", Cooked: store.done[r.id] ? "yes" : "no" }))));
+  addEventListener("claude:export", (e) => e.detail.setRows("#list", R.map((r) => ({ Recipe: r.n, Cuisine: CU[r.cu].n, Dessert: r.d ? "yes" : "no", Time: r.t, Serves: r.sv, Ingredients: r.ing.join("; "), Method: r.st.join(" "), Videos: yt(r.q), Calories: r.nu?.[0] ?? "", "Protein (g)": r.nu?.[1] ?? "", "Carbs (g)": r.nu?.[2] ?? "", "Fat (g)": r.nu?.[3] ?? "", Photo: P[r.id]?.page || "", Cooked: store.done[r.id] ? "yes" : "no" }))));
 
   /* Keep the open recipe, cook-mode step, filter and search across reloads */
   function snap() { window.claude?.hot?.snapshot?.(() => ({ cu: st.cu, q: st.q, open: st.open, cookId: st.cookId, step: st.step })); }

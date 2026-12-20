@@ -489,6 +489,12 @@ window.MISE_DATA = {
 "src": [
 "rte",
 "sav"
+],
+"nu": [
+560,
+38,
+10,
+34
 ]
 },
 {
@@ -529,6 +535,12 @@ window.MISE_DATA = {
 "src": [
 "tt",
 "gt"
+],
+"nu": [
+690,
+50,
+14,
+40
 ]
 },
 {
@@ -558,6 +570,12 @@ window.MISE_DATA = {
 "q": "Jacques Pepin French omelette",
 "src": [
 "pbs"
+],
+"nu": [
+320,
+19,
+1,
+26
 ]
 },
 {
@@ -592,6 +610,12 @@ window.MISE_DATA = {
 "q": "French onion soup recipe caramelized onions",
 "src": [
 "gt"
+],
+"nu": [
+560,
+25,
+50,
+28
 ]
 },
 {
@@ -626,6 +650,12 @@ window.MISE_DATA = {
 "q": "classic ratatouille recipe Provencal",
 "src": [
 "gt"
+],
+"nu": [
+190,
+4,
+19,
+12
 ]
 },
 {
@@ -658,6 +688,12 @@ window.MISE_DATA = {
 "q": "sole meuniere brown butter technique",
 "src": [
 "gt"
+],
+"nu": [
+520,
+32,
+16,
+36
 ]
 },
 {
@@ -692,6 +728,12 @@ window.MISE_DATA = {
 "q": "steak au poivre recipe pan sauce",
 "src": [
 "gt"
+],
+"nu": [
+780,
+48,
+5,
+58
 ]
 },
 {
@@ -723,6 +765,12 @@ window.MISE_DATA = {
 "q": "creme brulee recipe technique",
 "src": [
 "gt"
+],
+"nu": [
+560,
+6,
+26,
+48
 ]
 },
 {
@@ -753,6 +801,12 @@ window.MISE_DATA = {
 "src": [
 "se",
 "rome"
+],
+"nu": [
+600,
+25,
+86,
+15
 ]
 },
 {
@@ -786,6 +840,12 @@ window.MISE_DATA = {
 "src": [
 "rome",
 "savit"
+],
+"nu": [
+680,
+28,
+64,
+33
 ]
 },
 {
@@ -824,6 +884,12 @@ window.MISE_DATA = {
 "q": "ragu bolognese authentic recipe",
 "src": [
 "savit"
+],
+"nu": [
+620,
+30,
+62,
+25
 ]
 },
 {
@@ -859,6 +925,12 @@ window.MISE_DATA = {
 "q": "penne alla vodka recipe",
 "src": [
 "se"
+],
+"nu": [
+680,
+19,
+95,
+24
 ]
 },
 {
@@ -894,6 +966,12 @@ window.MISE_DATA = {
 "q": "mushroom risotto recipe technique",
 "src": [
 "savit"
+],
+"nu": [
+500,
+14,
+68,
+18
 ]
 },
 {
@@ -928,6 +1006,12 @@ window.MISE_DATA = {
 "q": "pesto genovese mortar and pestle authentic",
 "src": [
 "savit"
+],
+"nu": [
+760,
+22,
+86,
+36
 ]
 },
 {
@@ -961,6 +1045,12 @@ window.MISE_DATA = {
 "q": "authentic tiramisu recipe",
 "src": [
 "savit"
+],
+"nu": [
+420,
+8,
+33,
+29
 ]
 },
 {
@@ -994,6 +1084,12 @@ window.MISE_DATA = {
 "q": "traditional Greek salad horiatiki",
 "src": [
 "med"
+],
+"nu": [
+290,
+8,
+14,
+23
 ]
 },
 {
@@ -1026,6 +1122,12 @@ window.MISE_DATA = {
 "q": "smooth hummus recipe from scratch",
 "src": [
 "med"
+],
+"nu": [
+210,
+7,
+16,
+14
 ]
 },
 {
@@ -1059,6 +1161,12 @@ window.MISE_DATA = {
 "q": "shakshuka recipe",
 "src": [
 "med"
+],
+"nu": [
+280,
+13,
+18,
+18
 ]
 },
 {
@@ -1093,6 +1201,13 @@ window.MISE_DATA = {
 "src": [
 "med",
 "semed"
+],
+"nu": [
+620,
+55,
+36,
+27,
+"with pita and tzatziki"
 ]
 },
 {
@@ -1130,6 +1245,12 @@ window.MISE_DATA = {
 "q": "authentic paella recipe socarrat",
 "src": [
 "semed"
+],
+"nu": [
+480,
+28,
+56,
+15
 ]
 },
 {
@@ -1169,6 +1290,13 @@ window.MISE_DATA = {
 "src": [
 "nola",
 "fw"
+],
+"nu": [
+520,
+34,
+30,
+29,
+"with rice"
 ]
 },
 {
@@ -1205,6 +1333,13 @@ window.MISE_DATA = {
 "src": [
 "nola",
 "fw"
+],
+"nu": [
+430,
+38,
+38,
+14,
+"with rice"
 ]
 },
 {
@@ -1238,6 +1373,13 @@ window.MISE_DATA = {
 "q": "lobster Newberg classic recipe",
 "src": [
 "nola"
+],
+"nu": [
+460,
+26,
+14,
+33,
+"with toast"
 ]
 },
 {
@@ -1270,6 +1412,13 @@ window.MISE_DATA = {
 "q": "bananas foster recipe flambe",
 "src": [
 "nola"
+],
+"nu": [
+430,
+3,
+62,
+18,
+"with ice cream"
 ]
 },
 {
@@ -1300,7 +1449,14 @@ window.MISE_DATA = {
 "pansauce"
 ],
 "q": "authentic chicken teriyaki recipe Japanese",
-"src": []
+"src": [],
+"nu": [
+560,
+34,
+52,
+21,
+"with rice"
+]
 },
 {
 "id": "friedrice",
@@ -1332,7 +1488,13 @@ window.MISE_DATA = {
 "wok"
 ],
 "q": "egg fried rice technique",
-"src": []
+"src": [],
+"nu": [
+370,
+10,
+47,
+15
+]
 },
 {
 "id": "greencurry",
@@ -1363,7 +1525,14 @@ window.MISE_DATA = {
 "wok"
 ],
 "q": "Thai green curry recipe authentic",
-"src": []
+"src": [],
+"nu": [
+560,
+28,
+50,
+28,
+"with rice"
+]
 },
 {
 "id": "carnitas",
@@ -1395,7 +1564,14 @@ window.MISE_DATA = {
 "sear"
 ],
 "q": "carnitas recipe authentic crispy",
-"src": []
+"src": [],
+"nu": [
+520,
+36,
+26,
+30,
+"about 3 tacos"
+]
 },
 {
 "id": "butterchicken",
@@ -1429,7 +1605,14 @@ window.MISE_DATA = {
 "sear"
 ],
 "q": "butter chicken murgh makhani recipe",
-"src": []
+"src": [],
+"nu": [
+640,
+38,
+48,
+33,
+"with rice"
+]
 },
 {
 "id": "demiglace",
@@ -1466,6 +1649,13 @@ window.MISE_DATA = {
 "q": "classic demi-glace recipe from scratch veal stock",
 "src": [
 "cjp"
+],
+"nu": [
+70,
+6,
+4,
+3,
+"about 1/3 cup"
 ]
 },
 {
@@ -1497,7 +1687,14 @@ window.MISE_DATA = {
 "pansauce"
 ],
 "q": "quick demi-glace with store bought stock and gelatin",
-"src": []
+"src": [],
+"nu": [
+60,
+5,
+4,
+3,
+"about 3 tbsp"
+]
 },
 {
 "id": "bordelaise",
@@ -1531,6 +1728,12 @@ window.MISE_DATA = {
 "q": "sauce bordelaise recipe with demi-glace",
 "src": [
 "cjp"
+],
+"nu": [
+820,
+50,
+8,
+58
 ]
 },
 {
@@ -1563,6 +1766,12 @@ window.MISE_DATA = {
 "q": "classic French chocolate mousse recipe",
 "src": [
 "gt"
+],
+"nu": [
+340,
+6,
+22,
+27
 ]
 },
 {
@@ -1596,6 +1805,12 @@ window.MISE_DATA = {
 "q": "tarte tatin recipe technique",
 "src": [
 "gt"
+],
+"nu": [
+390,
+3,
+56,
+18
 ]
 },
 {
@@ -1629,6 +1844,12 @@ window.MISE_DATA = {
 "q": "crepes suzette recipe flambe",
 "src": [
 "gt"
+],
+"nu": [
+480,
+9,
+56,
+23
 ]
 },
 {
@@ -1663,6 +1884,12 @@ window.MISE_DATA = {
 "q": "chocolate souffle recipe technique",
 "src": [
 "gt"
+],
+"nu": [
+300,
+8,
+30,
+18
 ]
 },
 {
@@ -1694,6 +1921,12 @@ window.MISE_DATA = {
 "q": "panna cotta recipe perfect wobble",
 "src": [
 "savit"
+],
+"nu": [
+350,
+4,
+17,
+30
 ]
 },
 {
@@ -1725,6 +1958,13 @@ window.MISE_DATA = {
 "q": "baklava recipe step by step",
 "src": [
 "med"
+],
+"nu": [
+290,
+4,
+30,
+18,
+"one piece"
 ]
 },
 {
@@ -1756,7 +1996,13 @@ window.MISE_DATA = {
 "custard"
 ],
 "q": "Basque burnt cheesecake recipe",
-"src": []
+"src": [],
+"nu": [
+520,
+9,
+32,
+40
+]
 },
 {
 "id": "beignets",
@@ -1791,6 +2037,13 @@ window.MISE_DATA = {
 "src": [
 "nola",
 "fw"
+],
+"nu": [
+330,
+7,
+52,
+10,
+"about 3 beignets"
 ]
 },
 {
@@ -1820,7 +2073,13 @@ window.MISE_DATA = {
 ],
 "te": [],
 "q": "Thai mango sticky rice recipe authentic",
-"src": []
+"src": [],
+"nu": [
+520,
+7,
+92,
+15
+]
 },
 {
 "id": "churros",
@@ -1851,7 +2110,14 @@ window.MISE_DATA = {
 ],
 "te": [],
 "q": "churros recipe with chocolate sauce",
-"src": []
+"src": [],
+"nu": [
+380,
+5,
+44,
+21,
+"with chocolate dip"
+]
 },
 {
 "id": "kheer",
@@ -1880,7 +2146,13 @@ window.MISE_DATA = {
 ],
 "te": [],
 "q": "kheer recipe Indian rice pudding",
-"src": []
+"src": [],
+"nu": [
+260,
+9,
+36,
+9
+]
 },
 {
 "id": "quiche",
@@ -1911,6 +2183,12 @@ window.MISE_DATA = {
 "q": "quiche lorraine recipe blind bake",
 "src": [
 "gt"
+],
+"nu": [
+430,
+13,
+19,
+34
 ]
 },
 {
@@ -1942,6 +2220,12 @@ window.MISE_DATA = {
 "q": "gratin dauphinois recipe",
 "src": [
 "gt"
+],
+"nu": [
+470,
+7,
+38,
+32
 ]
 },
 {
@@ -1976,6 +2260,13 @@ window.MISE_DATA = {
 "q": "moules marinieres recipe",
 "src": [
 "gt"
+],
+"nu": [
+330,
+28,
+12,
+14,
+"without bread"
 ]
 },
 {
@@ -2011,6 +2302,12 @@ window.MISE_DATA = {
 "q": "chicken fricassee French recipe",
 "src": [
 "gt"
+],
+"nu": [
+620,
+46,
+9,
+42
 ]
 },
 {
@@ -2042,6 +2339,12 @@ window.MISE_DATA = {
 "q": "amatriciana recipe authentic Roman",
 "src": [
 "rome"
+],
+"nu": [
+600,
+22,
+70,
+24
 ]
 },
 {
@@ -2079,6 +2382,12 @@ window.MISE_DATA = {
 "q": "osso buco recipe milanese",
 "src": [
 "savit"
+],
+"nu": [
+560,
+52,
+16,
+28
 ]
 },
 {
@@ -2114,6 +2423,12 @@ window.MISE_DATA = {
 "q": "chicken piccata recipe",
 "src": [
 "savit"
+],
+"nu": [
+390,
+38,
+13,
+19
 ]
 },
 {
@@ -2146,6 +2461,12 @@ window.MISE_DATA = {
 "q": "eggplant parmigiana authentic Italian recipe",
 "src": [
 "savit"
+],
+"nu": [
+420,
+19,
+20,
+30
 ]
 },
 {
@@ -2178,6 +2499,12 @@ window.MISE_DATA = {
 "q": "spaghetti aglio e olio technique",
 "src": [
 "rome"
+],
+"nu": [
+670,
+15,
+86,
+29
 ]
 },
 {
@@ -2215,6 +2542,12 @@ window.MISE_DATA = {
 "q": "Greek moussaka recipe",
 "src": [
 "med"
+],
+"nu": [
+520,
+24,
+24,
+36
 ]
 },
 {
@@ -2247,6 +2580,13 @@ window.MISE_DATA = {
 "q": "crispy falafel recipe from dried chickpeas",
 "src": [
 "med"
+],
+"nu": [
+330,
+11,
+32,
+18,
+"falafel only, without pita"
 ]
 },
 {
@@ -2282,6 +2622,13 @@ window.MISE_DATA = {
 "q": "Moroccan chicken tagine preserved lemon olives",
 "src": [
 "semed"
+],
+"nu": [
+520,
+42,
+12,
+33,
+"without couscous"
 ]
 },
 {
@@ -2314,6 +2661,13 @@ window.MISE_DATA = {
 "q": "gambas al ajillo recipe Spanish",
 "src": [
 "semed"
+],
+"nu": [
+330,
+24,
+3,
+24,
+"without bread"
 ]
 },
 {
@@ -2347,6 +2701,13 @@ window.MISE_DATA = {
 "q": "spanakopita recipe phyllo",
 "src": [
 "med"
+],
+"nu": [
+290,
+8,
+24,
+18,
+"one square"
 ]
 },
 {
@@ -2384,6 +2745,12 @@ window.MISE_DATA = {
 "src": [
 "nola",
 "fw"
+],
+"nu": [
+520,
+34,
+44,
+22
 ]
 },
 {
@@ -2418,6 +2785,13 @@ window.MISE_DATA = {
 "src": [
 "nola",
 "fw"
+],
+"nu": [
+560,
+28,
+62,
+21,
+"with rice"
 ]
 },
 {
@@ -2453,6 +2827,12 @@ window.MISE_DATA = {
 "q": "shrimp and grits recipe",
 "src": [
 "fw"
+],
+"nu": [
+560,
+38,
+36,
+28
 ]
 },
 {
@@ -2488,6 +2868,13 @@ window.MISE_DATA = {
 "q": "shrimp creole recipe",
 "src": [
 "nola"
+],
+"nu": [
+400,
+34,
+46,
+8,
+"with rice"
 ]
 },
 {
@@ -2522,6 +2909,13 @@ window.MISE_DATA = {
 "q": "New Orleans bread pudding bourbon sauce",
 "src": [
 "nola"
+],
+"nu": [
+480,
+8,
+68,
+19,
+"with bourbon sauce"
 ]
 },
 {
@@ -2556,7 +2950,13 @@ window.MISE_DATA = {
 "mise"
 ],
 "q": "authentic pad thai recipe",
-"src": []
+"src": [],
+"nu": [
+720,
+36,
+92,
+24
+]
 },
 {
 "id": "mapo",
@@ -2588,7 +2988,14 @@ window.MISE_DATA = {
 "wok"
 ],
 "q": "mapo tofu authentic Sichuan recipe",
-"src": []
+"src": [],
+"nu": [
+260,
+17,
+8,
+18,
+"without rice"
+]
 },
 {
 "id": "bulgogi",
@@ -2619,7 +3026,14 @@ window.MISE_DATA = {
 "wok"
 ],
 "q": "beef bulgogi recipe Korean",
-"src": []
+"src": [],
+"nu": [
+430,
+34,
+16,
+25,
+"without rice"
+]
 },
 {
 "id": "pho",
@@ -2650,7 +3064,13 @@ window.MISE_DATA = {
 "stock"
 ],
 "q": "pho ga chicken pho recipe",
-"src": []
+"src": [],
+"nu": [
+470,
+34,
+62,
+9
+]
 },
 {
 "id": "kungpao",
@@ -2683,7 +3103,14 @@ window.MISE_DATA = {
 "mise"
 ],
 "q": "kung pao chicken authentic recipe",
-"src": []
+"src": [],
+"nu": [
+470,
+37,
+14,
+30,
+"without rice"
+]
 },
 {
 "id": "tinga",
@@ -2714,7 +3141,14 @@ window.MISE_DATA = {
 "saute"
 ],
 "q": "chicken tinga recipe chipotle",
-"src": []
+"src": [],
+"nu": [
+420,
+32,
+32,
+18,
+"2 tostadas with beans"
+]
 },
 {
 "id": "pozole",
@@ -2743,7 +3177,13 @@ window.MISE_DATA = {
 "braise"
 ],
 "q": "pozole rojo recipe",
-"src": []
+"src": [],
+"nu": [
+430,
+36,
+28,
+19
+]
 },
 {
 "id": "guac",
@@ -2773,7 +3213,13 @@ window.MISE_DATA = {
 "knife"
 ],
 "q": "authentic guacamole molcajete",
-"src": []
+"src": [],
+"nu": [
+170,
+2,
+10,
+15
+]
 },
 {
 "id": "enchiladas",
@@ -2804,7 +3250,14 @@ window.MISE_DATA = {
 "saute"
 ],
 "q": "enchiladas verdes recipe tomatillo",
-"src": []
+"src": [],
+"nu": [
+390,
+27,
+30,
+18,
+"2 enchiladas"
+]
 },
 {
 "id": "asada",
@@ -2833,7 +3286,14 @@ window.MISE_DATA = {
 "sear"
 ],
 "q": "carne asada tacos recipe",
-"src": []
+"src": [],
+"nu": [
+520,
+38,
+34,
+25,
+"about 3 tacos"
+]
 },
 {
 "id": "tresleches",
@@ -2864,7 +3324,13 @@ window.MISE_DATA = {
 "fold"
 ],
 "q": "tres leches cake recipe",
-"src": []
+"src": [],
+"nu": [
+420,
+9,
+55,
+19
+]
 },
 {
 "id": "chana",
@@ -2898,7 +3364,14 @@ window.MISE_DATA = {
 "wok"
 ],
 "q": "chana masala recipe",
-"src": []
+"src": [],
+"nu": [
+360,
+13,
+44,
+15,
+"without rice"
+]
 },
 {
 "id": "dal",
@@ -2928,7 +3401,14 @@ window.MISE_DATA = {
 "wok"
 ],
 "q": "dal tadka recipe",
-"src": []
+"src": [],
+"nu": [
+260,
+13,
+34,
+8,
+"without rice"
+]
 },
 {
 "id": "palak",
@@ -2960,7 +3440,14 @@ window.MISE_DATA = {
 "wok"
 ],
 "q": "palak paneer recipe",
-"src": []
+"src": [],
+"nu": [
+340,
+17,
+14,
+25,
+"without rice"
+]
 },
 {
 "id": "biryani",
@@ -2993,7 +3480,13 @@ window.MISE_DATA = {
 "wok"
 ],
 "q": "chicken dum biryani recipe",
-"src": []
+"src": [],
+"nu": [
+640,
+38,
+56,
+28
+]
 },
 {
 "id": "roganjosh",
@@ -3027,7 +3520,14 @@ window.MISE_DATA = {
 "braise"
 ],
 "q": "Kashmiri rogan josh recipe",
-"src": []
+"src": [],
+"nu": [
+470,
+34,
+7,
+34,
+"without rice"
+]
 },
 {
 "id": "gulab",
@@ -3057,7 +3557,14 @@ window.MISE_DATA = {
 ],
 "te": [],
 "q": "gulab jamun recipe milk powder",
-"src": []
+"src": [],
+"nu": [
+330,
+5,
+55,
+11,
+"about 2 pieces"
+]
 }
 ],
 "CU": {
