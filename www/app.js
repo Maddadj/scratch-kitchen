@@ -55,7 +55,7 @@
     const pick = todayPick(), cooked = R.filter((r) => store.done[r.id]).length;
     $("#learnTop").innerHTML = `
       <div class="hero" style="--i:0"><canvas id="heroFx" aria-hidden="true"></canvas><div class="mark"><span class="rule"></span><div class="word">Scratch<br>Kitchen</div><div class="sub">Recipes &amp; technique</div><div class="est">${R.length} classic dishes · ${T.length} techniques</div><span class="rule"></span></div></div>
-      <div class="ticker" style="--i:1" aria-hidden="true"><div style="--dur:${Math.round(R.length * 2.5)}s">${[...R, ...R].map((r) => `<span>${esc(r.n)}</span>`).join("")}</div></div>
+      <div class="ticker" style="--i:1" aria-hidden="true"><div>${[...R, ...R].map((r) => `<span>${esc(r.n)}</span>`).join("")}</div></div>
       <div class="quick" style="--i:1"><a class="btn primary" href="#path">Start the 5-week path</a><a class="btn" href="#cook">Browse recipes</a><div class="stats"><div><b data-n="${R.length}">${R.length}</b>recipes</div><div><b data-n="${T.length}">${T.length}</b>lessons</div><div><b data-n="${cooked}">${cooked}</b>cooked</div></div></div>
       <div style="--i:2"><div class="sec-h"><div><h2>Today's pick</h2><p>A new dish every day.</p></div></div>
         <button class="card" data-open="r:${pick.id}" style="max-width:none"><div style="position:relative">${badge(pick.id, "r")}${photo(pick)}</div><div class="bd"><div class="meta"><span class="cu" style="--c:${CU[pick.cu].c}">${CU[pick.cu].n}</span><span>${pick.t}</span><span>·</span><span>${LV[pick.lv]}</span></div><h3 style="font-size:22px">${esc(pick.n)}</h3><p>${esc(pick.b)}</p></div></button></div>
@@ -65,6 +65,8 @@
       <div style="--i:4"><div class="sec-h"><div><h2>Numbers worth memorizing</h2></div></div>
         <div class="rail">${[["3 : 1", "oil to acid in a vinaigrette"], ["1 : 1", "fat to flour by weight in a roux"], ["165°F", "chicken, safe internal temp"], ["130°F", "beef, medium-rare"], ["325°F", "oven for a slow braise"], ["340°F", "sugar turns to amber caramel"]].map(([a, b]) => `<div class="ratio"><b>${a}</b>${b}</div>`).join("")}</div></div>`;
     heroFx(); countUp();
+    /* Dish-name strip: a steady, slow 35 pixels per second however many recipes there are. */
+    requestAnimationFrame(() => { const tk = document.querySelector(".ticker div"); if (tk) tk.style.setProperty("--dur", Math.max(60, Math.round(tk.scrollWidth / 2 / 35)) + "s"); });
     const ts = T;
     $("#learnList").innerHTML = GROUPS.map((g, i) => {
       const l = ts.filter((t) => t.g === i);
@@ -320,7 +322,7 @@
     Cap.SplashScreen?.hide();
   } catch (e) {}
   if ("serviceWorker" in navigator && !window.Capacitor && location.protocol === "https:" && !/claude|claudeusercontent/.test(location.hostname)) {
-    try { navigator.serviceWorker.register("sw.js").catch(() => {}); } catch (e) {}
+    try { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => r.update()).catch(() => {}); } catch (e) {}
   }
 
   /* Markdown export of the full recipe list */
