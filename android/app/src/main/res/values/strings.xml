@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Scratch Kitchen</string>
+    <string name="title_activity_main">Scratch Kitchen</string>
+    <string name="package_name">com.maddadj.scratchkitchen</string>
+    <string name="custom_url_scheme">com.maddadj.scratchkitchen</string>
+</resources>

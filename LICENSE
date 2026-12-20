@@ -1,0 +1,11 @@
+Copyright (c) 2026 J Seven Industries LLC. All rights reserved.
+
+This applies to the Scratch Kitchen app: its source code, design, name treatment,
+app icon and recipe and lesson text. No part of it may be copied, modified or
+distributed without the owner's written permission.
+
+Not covered by this notice, and owned by others:
+- Photos in www/img: by their photographers, under the Creative Commons, GFDL or
+  public-domain terms listed in CREDITS.md. Keep those credits with the app.
+- Fonts in www/fonts: SIL Open Font License 1.1 (license files alongside).
+- Capacitor and its plugins: MIT License.

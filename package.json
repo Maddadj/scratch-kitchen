@@ -1,0 +1,28 @@
+{
+  "name": "scratch-kitchen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scratch Kitchen: a recipe and technique app for iOS and Android, built with Capacitor.",
+  "scripts": {
+    "build": "node scripts/build-sw.mjs",
+    "sync": "npm run build && npx cap sync",
+    "ios": "npm run sync && npx cap open ios",
+    "android": "npm run sync && npx cap open android",
+    "icons": "npx @capacitor/assets generate --iconBackgroundColor '#ff7a45' --splashBackgroundColor '#14110e' --splashBackgroundColorDark '#14110e'",
+    "serve": "npx http-server www -p 8080 -c-1"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.1.0",
+    "@capacitor/app": "9.0.2",
+    "@capacitor/core": "9.1.0",
+    "@capacitor/haptics": "9.0.0",
+    "@capacitor/ios": "9.1.0",
+    "@capacitor/splash-screen": "9.0.2",
+    "@capacitor/status-bar": "9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.1.0"
+  },
+  "author": "J Seven Industries LLC",
+  "license": "UNLICENSED"
+}

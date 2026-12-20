@@ -1,0 +1,12 @@
+{
+  "appId": "com.maddadj.scratchkitchen",
+  "appName": "Scratch Kitchen",
+  "webDir": "www",
+  "backgroundColor": "#f6f7fb",
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": false, "backgroundColor": "#14110e", "showSpinner": false },
+    "StatusBar": { "overlaysWebView": true, "style": "LIGHT" }
+  },
+  "ios": { "contentInset": "never" },
+  "android": { "allowMixedContent": false }
+}
