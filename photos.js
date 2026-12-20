@@ -624,6 +624,270 @@ window.MISE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
 "file": "Gulab-jamun-wallpaper-1.jpg"
 },
+"ceviche": {
+"f": "img/ceviche.jpg",
+"by": "Picanteria karol",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cebiche_de_corvina.JPG",
+"file": "Cebiche_de_corvina.JPG"
+},
+"lomo": {
+"f": "img/lomo.jpg",
+"by": "Chasqui (Luis Tamayo)",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lomo_Saltado_-_Lima%2C_Peru_Miraflores_%28Tiendecita_Blanca%29.jpg",
+"file": "Lomo_Saltado_-_Lima,_Peru_Miraflores_(Tiendecita_Blanca).jpg"
+},
+"feijoada": {
+"f": "img/feijoada.jpg",
+"by": "Adrião",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_transmontada.jpg",
+"file": "Feijoada_à_transmontada.jpg"
+},
+"jerk": {
+"f": "img/jerk.jpg",
+"by": "OUTography.com from Gilbert, AZ, USA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:BBQJerk_Chicken.jpg",
+"file": "BBQJerk_Chicken.jpg"
+},
+"ropavieja": {
+"f": "img/ropavieja.jpg",
+"by": "TGrey89",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:RealRopaVieja.jpg",
+"file": "RealRopaVieja.jpg"
+},
+"arepas": {
+"f": "img/arepas.jpg",
+"by": "Steven Depolo from Grand Rapids, MI, USA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Arepitas_Food_Macro.jpg",
+"file": "Arepitas_Food_Macro.jpg"
+},
+"flan": {
+"f": "img/flan.jpg",
+"by": "Popo le Chien",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cremecaramel.jpg",
+"file": "Cremecaramel.jpg"
+},
+"jollof": {
+"f": "img/jollof.jpg",
+"by": "Noahalorwu",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Jollof_Rice_with_Stew.jpg",
+"file": "Jollof_Rice_with_Stew.jpg"
+},
+"dorowat": {
+"f": "img/dorowat.jpg",
+"by": "stu_spivack",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ethiopian_wat.jpg",
+"file": "Ethiopian_wat.jpg"
+},
+"bobotie": {
+"f": "img/bobotie.jpg",
+"by": "Olga Ernst",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bobotie%2C_South_African_dish.jpg",
+"file": "Bobotie,_South_African_dish.jpg"
+},
+"periperi": {
+"f": "img/periperi.jpg",
+"by": "Valeva1010",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:African_Piri_Piri_Chicken.jpg",
+"file": "African_Piri_Piri_Chicken.jpg"
+},
+"maafe": {
+"f": "img/maafe.jpg",
+"by": "Marshiayers",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Mafe.malien.jpg",
+"file": "Mafe.malien.jpg"
+},
+"friedchicken": {
+"f": "img/friedchicken.jpg",
+"by": "Evan-Amos",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg",
+"file": "Fried-Chicken-Set.jpg"
+},
+"pulledpork": {
+"f": "img/pulledpork.jpg",
+"by": "Thogru",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pulled_pork_while_pulling.JPG",
+"file": "Pulled_pork_while_pulling.JPG"
+},
+"chowder": {
+"f": "img/chowder.jpg",
+"by": "Jon Sullivan The original uploader was Y6y6y6 at English Wikipedia .",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Quail_07_bg_041506.jpg",
+"file": "Quail_07_bg_041506.jpg"
+},
+"macncheese": {
+"f": "img/macncheese.jpg",
+"by": "Texasfoodgawker",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Original_Mac_n_Cheese_.jpg",
+"file": "Original_Mac_n_Cheese_.jpg"
+},
+"pancakes": {
+"f": "img/pancakes.jpg",
+"by": "Mae Mu",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
+"file": "Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg"
+},
+"applepie": {
+"f": "img/applepie.jpg",
+"by": "Shisma",
+"lic": "CC BY 4.0",
+"licurl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Apple_pie_14.jpg",
+"file": "Apple_pie_14.jpg"
+},
+"shawarma": {
+"f": "img/shawarma.jpg",
+"by": "Vis M",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shawarma_2.jpg",
+"file": "Shawarma_2.jpg"
+},
+"tabbouleh": {
+"f": "img/tabbouleh.jpg",
+"by": "cyclonebill",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg",
+"file": "Flickr_-_cyclonebill_-_Tabbouleh.jpg"
+},
+"mujaddara": {
+"f": "img/mujaddara.jpg",
+"by": "Bazel",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Mujaddara.jpg",
+"file": "Mujaddara.jpg"
+},
+"knafeh": {
+"f": "img/knafeh.jpg",
+"by": "elif ayse",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:K%C3%BCnefe.jpg",
+"file": "Künefe.jpg"
+},
+"tonkatsu": {
+"f": "img/tonkatsu.jpg",
+"by": "円周率３パーセント",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Nagoya_20210305-04.jpg",
+"file": "Nagoya_20210305-04.jpg"
+},
+"gyoza": {
+"f": "img/gyoza.jpg",
+"by": "Yeepunchmen",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou%2C_Taiwan_Caotun_dumplings.jpg",
+"file": "台灣南投草屯水餃Nantou,_Taiwan_Caotun_dumplings.jpg"
+},
+"bibimbap": {
+"f": "img/bibimbap.jpg",
+"by": "Sous Chef",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Dolsot-bibimbap.jpg",
+"file": "Dolsot-bibimbap.jpg"
+},
+"ramen": {
+"f": "img/ramen.jpg",
+"by": "Quercus acuta",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg",
+"file": "Shoyu_Ramen（Tokyo_Ramen）_-_01.jpg"
+},
+"schnitzel": {
+"f": "img/schnitzel.jpg",
+"by": "Kobako",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Wiener-Schnitzel02.jpg",
+"file": "Wiener-Schnitzel02.jpg"
+},
+"goulash": {
+"f": "img/goulash.jpg",
+"by": "Lily15",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Gulyas080.jpg",
+"file": "Gulyas080.jpg"
+},
+"fishchips": {
+"f": "img/fishchips.jpg",
+"by": "Matthias Meckel",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg",
+"file": "Fish_and_chips_blackpool.jpg"
+},
+"shepherds": {
+"f": "img/shepherds.jpg",
+"by": "Oxfordian Kissuth",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg",
+"file": "Homerton_College_-_Shepherd's_pie_(cropped).jpg"
+},
+"meatballs": {
+"f": "img/meatballs.jpg",
+"by": "Øyvind Holmstad",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:DSC00045-swedish_meatballs.jpg",
+"file": "DSC00045-swedish_meatballs.jpg"
+},
+"pierogi": {
+"f": "img/pierogi.jpg",
+"by": "Aw58",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pierogi_z_mas%C5%82em_-_2023.03.31.jpg",
+"file": "Pierogi_z_masłem_-_2023.03.31.jpg"
+},
+"strudel": {
+"f": "img/strudel.jpg",
+"by": "che",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Strudel.jpg",
+"file": "Strudel.jpg"
+},
 "butterchicken": {
 "f": "img/butterchicken.jpg",
 "by": "Famartin",
@@ -631,5 +895,13 @@ window.MISE_PHOTOS = {
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2020-02-22_20_57_16_Butter_chicken_in_tomato_sauce_with_fenugreek_at_Karma_Modern_Indian_in_Washington%2C_D.C.jpg",
 "file": "2020-02-22_20_57_16_Butter_chicken_in_tomato_sauce_with_fenugreek_at_Karma_Modern_Indian_in_Washington,_D.C.jpg"
+},
+"joojeh": {
+"f": "img/joojeh.jpg",
+"by": "Ser Amantio di Nicolao",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_and_beef_kebabs_with_tomatos_and_rice%2C_Moby_Dick%27s_House_of_Kebabs.jpg",
+"file": "Chicken_and_beef_kebabs_with_tomatos_and_rice,_Moby_Dick's_House_of_Kebabs.jpg"
 }
 };
