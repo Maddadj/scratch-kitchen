@@ -55,7 +55,7 @@
     const pick = todayPick(), cooked = R.filter((r) => store.done[r.id]).length;
     $("#learnTop").innerHTML = `
       <div class="hero" style="--i:0"><canvas id="heroFx" aria-hidden="true"></canvas><div class="mark"><span class="rule"></span><div class="word">Scratch<br>Kitchen</div><div class="sub">Recipes &amp; technique</div><div class="est">${R.length} classic dishes · ${T.length} techniques</div><span class="rule"></span></div></div>
-      <div class="ticker" style="--i:1" aria-hidden="true"><div>${[...R, ...R].map((r) => `<span>${esc(r.n)}</span>`).join("")}</div></div>
+      <div class="ticker" style="--i:1" aria-hidden="true"><div style="--dur:${Math.round(R.length * 2.5)}s">${[...R, ...R].map((r) => `<span>${esc(r.n)}</span>`).join("")}</div></div>
       <div class="quick" style="--i:1"><a class="btn primary" href="#path">Start the 5-week path</a><a class="btn" href="#cook">Browse recipes</a><div class="stats"><div><b data-n="${R.length}">${R.length}</b>recipes</div><div><b data-n="${T.length}">${T.length}</b>lessons</div><div><b data-n="${cooked}">${cooked}</b>cooked</div></div></div>
       <div style="--i:2"><div class="sec-h"><div><h2>Today's pick</h2><p>A new dish every day.</p></div></div>
         <button class="card" data-open="r:${pick.id}" style="max-width:none"><div style="position:relative">${badge(pick.id, "r")}${photo(pick)}</div><div class="bd"><div class="meta"><span class="cu" style="--c:${CU[pick.cu].c}">${CU[pick.cu].n}</span><span>${pick.t}</span><span>·</span><span>${LV[pick.lv]}</span></div><h3 style="font-size:22px">${esc(pick.n)}</h3><p>${esc(pick.b)}</p></div></button></div>
