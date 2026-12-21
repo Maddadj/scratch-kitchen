@@ -212,7 +212,7 @@
     } else {
       const lp = LP[id];
       $("#shInner").innerHTML = (lp ? `<div class="shero">${lphoto(x)}<div class="tt"><h2 id="shTitle">${esc(x.n)}</h2><div class="meta"><span class="pill">${GROUPS[x.g]}</span><span class="pill">${x.t}</span></div></div></div>` : `<div class="theader"><div class="meta"><span class="pill">${GROUPS[x.g]}</span><span class="pill">${x.t}</span></div><h2 id="shTitle" style="margin-top:10px">${esc(x.n)}</h2></div>`) + `
-        <div class="sbody">${lp ? `<div class="credit">Photo: <a href="${lp.page}" target="_blank" rel="noopener">${esc(lp.by)}</a>, ${esc(lp.lic)}.</div>` : ""}<p class="lead" style="margin-top:12px">${esc(x.why)}</p>${links}
+        <div class="sbody">${lp ? `<div class="credit">Photo: <a href="${lp.page}" target="_blank" rel="noopener">${esc(lp.by)}</a>, ${esc(lp.lic)}.</div>` : ""}<p class="lead" style="margin-top:12px">${esc(x.why)}</p><h3>Lesson video</h3><video class="lvid" controls playsinline preload="none" poster="video/${id}.jpg" src="video/${id}.mp4" aria-label="${esc(x.n)} lesson video, silent with on-screen text"></video>${links.replace("▶ Watch how-to videos", "More how-to videos").replace('class="btn primary"', 'class="btn"')}
           <h3>How to do it</h3><ol class="steps">${x.steps.map((s) => `<li><span>${esc(s)}</span></li>`).join("")}</ol>
           <h3>Most common mistake</h3><p class="callout">${esc(x.miss)}</p>
           <h3>Practice with</h3><div class="tgrid">${x.pr.map((r) => { const rr = byId(R, r); return `<button class="tcard" data-open="r:${r}">${photo(rr)}<div><h3>${esc(rr.n)}</h3><p>${esc(rr.b)}</p></div></button>`; }).join("")}</div></div>`;
@@ -223,7 +223,7 @@
     if (!keepScroll) sheet.scrollTop = 0;
     setTimeout(() => $("#shBack").focus({ preventScroll: true }), 50);
   }
-  function closeSheet() { st.open = null; sheet.classList.remove("open"); document.body.style.overflow = ""; render(); snap(); }
+  function closeSheet() { document.querySelectorAll("video").forEach((v) => v.pause()); st.open = null; sheet.classList.remove("open"); document.body.style.overflow = ""; render(); snap(); }
 
   /* ---------- cook mode ---------- */
   const cm = $("#cook");
