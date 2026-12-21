@@ -992,6 +992,246 @@ window.MISE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Madeleines_pic.jpg",
 "file": "Madeleines_pic.jpg"
 },
+"baguette": {
+"f": "img/baguette.jpg",
+"by": "Nick Thweatt",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Baguettes%2C_Paris%2C_France_-_panoramio.jpg",
+"file": "Baguettes,_Paris,_France_-_panoramio.jpg"
+},
+"brioche": {
+"f": "img/brioche.jpg",
+"by": "Wikimedia Commons contributor",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Brioche.jpg",
+"file": "Brioche.jpg"
+},
+"croissants": {
+"f": "img/croissants.jpg",
+"by": "Petr Kratochvil",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg",
+"file": "Croissant-Petr_Kratochvil.jpg"
+},
+"gougeres": {
+"f": "img/gougeres.jpg",
+"by": "Luigi Anzivino",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gruy%C3%A8re_Cheese_Goug%C3%A8res.jpg",
+"file": "Gruyère_Cheese_Gougères.jpg"
+},
+"focaccia": {
+"f": "img/focaccia.jpg",
+"by": "Fred Benenson",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Focaccia_with_Crumb.jpg",
+"file": "Focaccia_with_Crumb.jpg"
+},
+"pizza": {
+"f": "img/pizza.jpg",
+"by": "Bex Walton from London, England",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg",
+"file": "Neapolitan_pizza_at_Trappica_(48701940197).jpg"
+},
+"pita": {
+"f": "img/pita.jpg",
+"by": "Azure Dragon of the East",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pita_Bread.jpg",
+"file": "Pita_Bread.jpg"
+},
+"manakish": {
+"f": "img/manakish.jpg",
+"by": "Elie.ghob",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Zaatar_Mankousheh.jpg",
+"file": "Zaatar_Mankousheh.jpg"
+},
+"naan": {
+"f": "img/naan.jpg",
+"by": "snowpea&bokchoi",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg",
+"file": "Annapurna_Naan.jpg"
+},
+"milkbread": {
+"f": "img/milkbread.jpg",
+"by": "午後紅茶",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Shokupan.jpg",
+"file": "Shokupan.jpg"
+},
+"conchas": {
+"f": "img/conchas.jpg",
+"by": "ProtoplasmaKid",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Concha_%28pan_dulce_mexicano%29_02.JPG",
+"file": "Concha_(pan_dulce_mexicano)_02.JPG"
+},
+"paodequeijo": {
+"f": "img/paodequeijo.jpg",
+"by": "Murilo manzini",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cheesebread.jpg",
+"file": "Cheesebread.jpg"
+},
+"empanadas": {
+"f": "img/empanadas.jpg",
+"by": "Tamorlan",
+"lic": "CC BY 3.0",
+"licurl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tapa_de_empanadillitas.JPG",
+"file": "Tapa_de_empanadillitas.JPG"
+},
+"biscuits": {
+"f": "img/biscuits.jpg",
+"by": "Dale Cruse",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Loveless_Cafe_Biscuits.jpg",
+"file": "Loveless_Cafe_Biscuits.jpg"
+},
+"cornbread": {
+"f": "img/cornbread.jpg",
+"by": "Zankopedia",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Skillet_cornbread_%28cropped%29.jpg",
+"file": "Skillet_cornbread_(cropped).jpg"
+},
+"bananabread": {
+"f": "img/bananabread.jpg",
+"by": "Shisma",
+"lic": "CC BY 4.0",
+"licurl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Banana_bread_slices.jpg",
+"file": "Banana_bread_slices.jpg"
+},
+"cinnamonrolls": {
+"f": "img/cinnamonrolls.jpg",
+"by": "Kritzolina",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg",
+"file": "Cinnamon_roll_in_Stockholm.jpg"
+},
+"bagels": {
+"f": "img/bagels.jpg",
+"by": "Shisma",
+"lic": "CC BY 4.0",
+"licurl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bagel_with_sesame_3.jpg",
+"file": "Bagel_with_sesame_3.jpg"
+},
+"muffins": {
+"f": "img/muffins.jpg",
+"by": "Unknown photographer/artist",
+"lic": "Public domain",
+"licurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Muffins.jpg",
+"file": "NCI_Visuals_Food_Muffins.jpg"
+},
+"dinnerrolls": {
+"f": "img/dinnerrolls.jpg",
+"by": "Davidwbaker",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Parker_House_Rolls_--_2026-05-31.jpg",
+"file": "Parker_House_Rolls_--_2026-05-31.jpg"
+},
+"noknead": {
+"f": "img/noknead.jpg",
+"by": "Kbedell",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Bread_baked_in_my_home_using_the_%27no-knead%27_baking_method.jpg",
+"file": "Bread_baked_in_my_home_using_the_'no-knead'_baking_method.jpg"
+},
+"sodabread": {
+"f": "img/sodabread.jpg",
+"by": "w:en:User:Canterbury Tail",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Ben_W_Bell_Soda_Bread_Farl_05_June_2007.jpg",
+"file": "Ben_W_Bell_Soda_Bread_Farl_05_June_2007.jpg"
+},
+"pretzels": {
+"f": "img/pretzels.jpg",
+"by": "Sundar1",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:BrezelnSalz02_%28cropped%29.JPG",
+"file": "BrezelnSalz02_(cropped).JPG"
+},
+"scones": {
+"f": "img/scones.jpg",
+"by": "User:Dave souza",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Scone_varieties.jpg",
+"file": "Scone_varieties.jpg"
+},
+"challah": {
+"f": "img/challah.jpg",
+"by": "Aviv Hod",
+"lic": "CC BY 3.0",
+"licurl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG",
+"file": "Challah_Bread_Six_Braid_1.JPG"
+},
+"brownies": {
+"f": "img/brownies.jpg",
+"by": "Ɱ",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG",
+"file": "Chocolatebrownie.JPG"
+},
+"cookies": {
+"f": "img/cookies.jpg",
+"by": "brainloc on sxc.hu (Bob Smith)",
+"lic": "CC BY 2.5",
+"licurl": "https://creativecommons.org/licenses/by/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Choco_chip_cookie.png",
+"file": "Choco_chip_cookie.png"
+},
+"nycheesecake": {
+"f": "img/nycheesecake.jpg",
+"by": "zingyyellow",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg",
+"file": "Baked_cheesecake_with_raspberries_and_blueberries.jpg"
+},
+"lemontart": {
+"f": "img/lemontart.jpg",
+"by": "John",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lemon_tart_-_star5112.jpg",
+"file": "Lemon_tart_-_star5112.jpg"
+},
+"profiteroles": {
+"f": "img/profiteroles.jpg",
+"by": "Romainbehar",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg",
+"file": "Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg"
+},
 "butterchicken": {
 "f": "img/butterchicken.jpg",
 "by": "Famartin",
