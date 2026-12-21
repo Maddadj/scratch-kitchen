@@ -1232,6 +1232,142 @@ window.MISE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg",
 "file": "Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg"
 },
+"mochi": {
+"f": "img/mochi.jpg",
+"by": "No machine-readable author provided. Lyzzy assumed (based on copyright claims).",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Daifuku_1.jpg",
+"file": "Daifuku_1.jpg"
+},
+"eggtarts": {
+"f": "img/eggtarts.jpg",
+"by": "LNAM Haoi",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:HK_SSP_%E9%95%B7%E6%B2%99%E7%81%A3_Cheung_Sha_Wan_%E6%B7%B1%E7%9B%9B%E8%B7%AF_Sham_Shing_Road_%E6%B3%93%E6%99%AF%E6%BB%99%E5%95%86%E5%A0%B4_Banyan_Mall_shop_%E8%9B%8B%E6%92%BB%E7%8E%8B_King_Bakery_Studio_December_2019_SS2_egg_tarts.jpg",
+"file": "HK_SSP_長沙灣_Cheung_Sha_Wan_深盛路_Sham_Shing_Road_泓景滙商場_Banyan_Mall_shop_蛋撻王_King_Bakery_Studio_December_2019_SS2_egg_tarts.jpg"
+},
+"pasteldenata": {
+"f": "img/pasteldenata.jpg",
+"by": "Mon Œil",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pasteis_de_Belem.jpg",
+"file": "Pasteis_de_Belem.jpg"
+},
+"sacher": {
+"f": "img/sacher.jpg",
+"by": "David Monniaux",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Sachertorte_DSC03027.JPG",
+"file": "Sachertorte_DSC03027.JPG"
+},
+"blackforest": {
+"f": "img/blackforest.jpg",
+"by": "Mikelo",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg",
+"file": "Black_Forest_gateau.jpg"
+},
+"stickytoffee": {
+"f": "img/stickytoffee.jpg",
+"by": "Sarah Stierch",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sticky_toffee_pudding_at_the_Black_Swan_-_Stierch.jpg",
+"file": "Sticky_toffee_pudding_at_the_Black_Swan_-_Stierch.jpg"
+},
+"cannoli": {
+"f": "img/cannoli.jpg",
+"by": "Ensahequ",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg",
+"file": "Cannoli_siciliani_al_Caffè_Impero,_ad_Alcamo.jpg"
+},
+"alfajores": {
+"f": "img/alfajores.jpg",
+"by": "Alex Lozupone",
+"lic": "CC BY 4.0",
+"licurl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:AlfajoresP1115215_02.jpg",
+"file": "AlfajoresP1115215_02.jpg"
+},
+"brigadeiros": {
+"f": "img/brigadeiros.jpg",
+"by": "User Mayra (Maych) on Flickr",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Brigadeiro.jpg",
+"file": "Brigadeiro.jpg"
+},
+"malva": {
+"f": "img/malva.jpg",
+"by": "Jon Mountjoy",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Malva_Pudding.jpg",
+"file": "Malva_Pudding.jpg"
+},
+"loukoumades": {
+"f": "img/loukoumades.jpg",
+"by": "elif ayse",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sam%27dan_lokma_tatlisi.jpg",
+"file": "Sam'dan_lokma_tatlisi.jpg"
+},
+"cremacatalana": {
+"f": "img/cremacatalana.jpg",
+"by": "Popo le Chien",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Creme_catalane.jpg",
+"file": "Creme_catalane.jpg"
+},
+"basbousa": {
+"f": "img/basbousa.jpg",
+"by": "stu_spivack",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Basboosa.jpg",
+"file": "Basboosa.jpg"
+},
+"gajarhalwa": {
+"f": "img/gajarhalwa.jpg",
+"by": "AmanAgrahari01",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cuisine_%28268%29_44.jpg",
+"file": "Cuisine_(268)_44.jpg"
+},
+"keylime": {
+"f": "img/keylime.jpg",
+"by": "Louiemantia",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Slice_of_Key_Lime_Pie.jpg",
+"file": "Slice_of_Key_Lime_Pie.jpg"
+},
+"pecanpie": {
+"f": "img/pecanpie.jpg",
+"by": "Librarygroover",
+"lic": "CC BY 4.0",
+"licurl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:My_first_pecan_pie%21.jpg",
+"file": "My_first_pecan_pie!.jpg"
+},
+"arrozconleche": {
+"f": "img/arrozconleche.jpg",
+"by": "Shivangisj",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG",
+"file": "Kheer_with_condensed_milk..JPG"
+},
 "butterchicken": {
 "f": "img/butterchicken.jpg",
 "by": "Famartin",
