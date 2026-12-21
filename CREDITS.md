@@ -9,7 +9,6 @@
 - **Searing**: [02021_0906_(3)_Entrecote_Steak.jpg](https://commons.wikimedia.org/wiki/File:02021_0906_%283%29_Entrecote_Steak.jpg) by Silar, CC BY-SA 4.0
 - **Deglazing and pan sauce**: [Gravy.JPG](https://commons.wikimedia.org/wiki/File:Gravy.JPG) by Wikimedia Commons contributor, Public domain
 - **Braising**: [Rostbraten_Giradi_während_des_Schmorens.jpg](https://commons.wikimedia.org/wiki/File:Rostbraten_Giradi_w%C3%A4hrend_des_Schmorens.jpg) by Alupus, CC BY-SA 3.0
-- **Roasting**: [Max's_Roasted_Chicken_-_Evan_Swigart.jpg](https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg) by Evan Swigart from Chicago, USA, CC BY 2.0
 - **Stock**: [Bouillon_de_volaille.jpg](https://commons.wikimedia.org/wiki/File:Bouillon_de_volaille.jpg) by Kui-Doraku, GFDL
 - **The five mother sauces**: [Béchamel_in_saucepan.jpg](https://commons.wikimedia.org/wiki/File:B%C3%A9chamel_in_saucepan.jpg) by Saintfevrier, CC BY-SA 3.0
 - **Emulsions**: [Zaanse_mayonaise.jpg](https://commons.wikimedia.org/wiki/File:Zaanse_mayonaise.jpg) by Kliek, GFDL
