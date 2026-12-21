@@ -11,7 +11,7 @@ Everything runs on the phone with no server and no internet needed: recipes, pho
 | `www/index.html` | Layout and styles (colors are the tokens at the top) |
 | `www/app.js` | App behavior: tabs, recipe sheets, cook mode, progress, settings |
 | `www/video/` | One lesson video and poster image per technique lesson. |
-| `www/data.js` | All 293 recipes, 39 lessons, 12 cuisines, 13 food types and the 8-week path. Edit text here. |
+| `www/data.js` | All 338 recipes, 39 lessons, 12 cuisines, 13 food types and the 8-week path. Edit text here. |
 | `www/photos.js` + `www/img/` | One finished-dish photo per recipe, with author and license |
 | `www/fonts/` | Figtree and Bricolage Grotesque (SIL Open Font License) |
 | `www/manifest.webmanifest`, `www/sw.js` | Lets the web version install to a home screen and work offline |

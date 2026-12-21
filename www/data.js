@@ -13025,6 +13025,1864 @@ window.MISE_DATA = {
 "dessert"
 ],
 "d": 1
+},
+{
+"id": "meatloaf",
+"cu": "american",
+"n": "Classic meatloaf",
+"t": "1 hr 20 min",
+"sv": 6,
+"lv": 0,
+"b": "Tender, glazed meatloaf: a panade of milk and breadcrumbs keeps it moist.",
+"ing": [
+"2 lb ground beef (85% lean)",
+"1 onion, finely chopped",
+"2 garlic cloves, minced",
+"1 cup fresh breadcrumbs",
+"1/2 cup milk",
+"2 eggs",
+"2 tbsp Worcestershire sauce",
+"2 tsp salt, 1 tsp pepper",
+"Glaze: 1/2 cup ketchup, 2 tbsp brown sugar, 1 tbsp cider vinegar"
+],
+"st": [
+"Heat the oven to 350°F. Soften the onion and garlic in a little oil and let cool.",
+"Soak the breadcrumbs in the milk 5 minutes, then mix in the eggs, Worcestershire, salt and pepper.",
+"Add the beef and onion and mix gently with your hands until just combined.",
+"Shape into a loaf on a lined baking sheet. Stir the glaze together and brush on half.",
+"Bake 45 minutes, brush with the remaining glaze, and bake 15 to 20 minutes more, to 160°F inside.",
+"Rest 10 minutes before slicing."
+],
+"te": [
+"saute",
+"seasoning"
+],
+"q": "classic meatloaf recipe",
+"src": [],
+"nu": [
+430,
+31,
+20,
+24
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "potroast",
+"cu": "american",
+"n": "Yankee pot roast",
+"t": "3 hr 30 min",
+"sv": 6,
+"lv": 1,
+"b": "Chuck roast braised with onions, carrots and potatoes until it falls apart.",
+"ing": [
+"3 lb beef chuck roast",
+"2 tbsp oil",
+"2 onions, sliced",
+"3 garlic cloves",
+"2 tbsp tomato paste",
+"1 cup red wine or extra stock",
+"3 cups beef stock",
+"2 bay leaves and a few thyme sprigs",
+"4 carrots, in chunks",
+"1.5 lb small potatoes, halved"
+],
+"st": [
+"Heat the oven to 325°F. Pat the roast dry, salt it well and brown it on all sides in the oil in a Dutch oven. Set aside.",
+"Cook the onions until golden, add the garlic and tomato paste and stir 1 minute.",
+"Pour in the wine and scrape up the browned bits. Add the stock and herbs.",
+"Return the beef, cover and braise in the oven 2 hours.",
+"Add the carrots and potatoes, cover and cook 1 hour more, until the beef is fork-tender.",
+"Skim the fat, season the juices and serve the beef in thick slices with the vegetables."
+],
+"te": [
+"sear",
+"braise"
+],
+"q": "Yankee pot roast recipe",
+"src": [],
+"nu": [
+520,
+45,
+28,
+23
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "sloppyjoes",
+"cu": "american",
+"n": "Sloppy joes",
+"t": "30 min",
+"sv": 6,
+"lv": 0,
+"b": "Saucy, sweet-and-tangy ground beef piled on soft toasted buns.",
+"ing": [
+"1.5 lb ground beef",
+"1 onion and 1 green bell pepper, finely chopped",
+"2 garlic cloves, minced",
+"1 cup ketchup",
+"1/2 cup water",
+"2 tbsp brown sugar",
+"1 tbsp Worcestershire sauce",
+"1 tbsp yellow mustard",
+"1 tbsp cider vinegar",
+"6 soft hamburger buns, toasted"
+],
+"st": [
+"Brown the beef in a wide skillet, breaking it up. Spoon off most of the fat.",
+"Add the onion, pepper and garlic and cook until soft, about 5 minutes.",
+"Stir in the ketchup, water, sugar, Worcestershire, mustard and vinegar.",
+"Simmer 10 to 15 minutes until thick. Season with salt and pepper.",
+"Spoon onto the toasted buns."
+],
+"te": [
+"saute"
+],
+"q": "homemade sloppy joes recipe",
+"src": [],
+"nu": [
+430,
+25,
+42,
+17
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "cheesesteak",
+"cu": "american",
+"n": "Philly cheesesteak",
+"t": "30 min",
+"sv": 4,
+"lv": 1,
+"b": "Thin-sliced ribeye, griddled onions and melted cheese on a long roll.",
+"ing": [
+"1.5 lb ribeye steak, partly frozen for slicing",
+"2 onions, thinly sliced",
+"2 tbsp oil",
+"8 slices provolone or American cheese",
+"4 hoagie rolls, split",
+"Salt and pepper"
+],
+"st": [
+"Slice the cold steak as thinly as you can across the grain.",
+"Cook the onions in half the oil over medium heat until soft and golden, 10 to 12 minutes. Set aside.",
+"Turn the heat to high, add the remaining oil and the steak in a thin layer. Season and cook 2 to 3 minutes, chopping it with a spatula.",
+"Mix in the onions, divide into four piles and lay the cheese on top to melt.",
+"Scoop each pile into a roll and serve at once."
+],
+"te": [
+"knife",
+"saute"
+],
+"q": "authentic Philly cheesesteak recipe",
+"src": [],
+"nu": [
+720,
+42,
+42,
+42
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "reuben",
+"cu": "american",
+"n": "Reuben sandwich",
+"t": "20 min",
+"sv": 2,
+"lv": 0,
+"b": "Corned beef, Swiss cheese, sauerkraut and Russian dressing on griddled rye.",
+"ing": [
+"4 slices rye bread",
+"8 oz sliced corned beef",
+"4 slices Swiss cheese",
+"1/2 cup sauerkraut, squeezed dry",
+"2 tbsp butter, softened",
+"Dressing: 3 tbsp mayonnaise, 1 tbsp ketchup, 1 tsp horseradish, 1 tsp minced pickle"
+],
+"st": [
+"Stir the dressing together.",
+"Butter one side of each bread slice. Spread dressing on the other sides.",
+"Layer cheese, corned beef, sauerkraut and more cheese on two slices, and close with the others, butter side out.",
+"Cook in a skillet over medium-low heat, 4 to 5 minutes per side, pressing gently, until the bread is crisp and the cheese melts.",
+"Cut in half and serve with a pickle."
+],
+"te": [],
+"q": "classic Reuben sandwich recipe",
+"src": [],
+"nu": [
+690,
+36,
+36,
+44
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "clubsandwich",
+"cu": "american",
+"n": "Club sandwich",
+"t": "20 min",
+"sv": 2,
+"lv": 0,
+"b": "The triple-decker: turkey, bacon, lettuce and tomato on toast.",
+"ing": [
+"6 slices white sandwich bread, toasted",
+"3 tbsp mayonnaise",
+"6 oz sliced roast turkey or chicken",
+"6 slices bacon, cooked crisp",
+"4 leaves lettuce",
+"1 tomato, sliced",
+"Salt and pepper"
+],
+"st": [
+"Spread mayonnaise on one side of each slice of toast.",
+"Layer two slices with lettuce, tomato (seasoned) and bacon.",
+"Top each with a second slice of toast, mayonnaise up, then the turkey.",
+"Close with the last slices. Pin each sandwich with four toothpicks and cut into quarters."
+],
+"te": [],
+"q": "classic club sandwich recipe",
+"src": [],
+"nu": [
+620,
+36,
+44,
+32
+],
+"k": [
+"street",
+"poultry"
+]
+},
+{
+"id": "tomatosoup",
+"cu": "american",
+"n": "Tomato soup with grilled cheese",
+"t": "40 min",
+"sv": 4,
+"lv": 0,
+"b": "Creamy tomato soup and a crisp, buttery grilled cheese for dipping.",
+"ing": [
+"2 tbsp butter",
+"1 onion, chopped",
+"2 garlic cloves",
+"28 oz can whole tomatoes",
+"2 cups chicken or vegetable stock",
+"1 tsp sugar",
+"1/3 cup heavy cream",
+"Sandwiches: 8 slices bread, 8 oz sharp cheddar, sliced, 3 tbsp soft butter"
+],
+"st": [
+"Soften the onion in the butter, then add the garlic for 1 minute.",
+"Add the tomatoes, stock and sugar and simmer 20 minutes.",
+"Blend until smooth, stir in the cream and season.",
+"Butter the outsides of the bread and fill with cheddar.",
+"Cook the sandwiches over medium-low heat 3 to 4 minutes per side, until golden and melted.",
+"Cut in half and serve with the soup."
+],
+"te": [
+"saute"
+],
+"q": "tomato soup and grilled cheese recipe",
+"src": [],
+"nu": [
+590,
+21,
+45,
+37
+],
+"k": [
+"soups",
+"veg"
+]
+},
+{
+"id": "chickenfried",
+"cu": "american",
+"n": "Chicken-fried steak with cream gravy",
+"t": "40 min",
+"sv": 4,
+"lv": 1,
+"b": "Texas diner classic: pounded steak in a craggy crust under peppery white gravy.",
+"ing": [
+"4 cube steaks (about 5 oz each)",
+"1.5 cups flour",
+"2 tsp salt, 2 tsp black pepper, 1 tsp paprika",
+"2 eggs",
+"1/2 cup buttermilk",
+"Oil for shallow frying",
+"Gravy: 3 tbsp pan drippings, 3 tbsp flour, 2.5 cups milk"
+],
+"st": [
+"Season the flour with the salt, pepper and paprika. Whisk the eggs with the buttermilk.",
+"Dredge each steak in flour, dip in the egg, then press into the flour again. Rest on a rack 10 minutes.",
+"Heat 1/2 inch of oil to 350°F in a heavy skillet. Fry the steaks 3 to 4 minutes per side until deep golden. Drain on a rack.",
+"Pour off all but 3 tbsp of fat. Whisk in the flour and cook 1 minute.",
+"Whisk in the milk gradually and simmer until thick. Season with salt and plenty of pepper.",
+"Serve the steaks covered in gravy."
+],
+"te": [
+"breading",
+"fry",
+"roux"
+],
+"q": "chicken fried steak cream gravy recipe",
+"src": [],
+"nu": [
+690,
+40,
+48,
+36
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "biscuitsgravy",
+"cu": "american",
+"n": "Biscuits and sausage gravy",
+"t": "35 min",
+"sv": 4,
+"lv": 0,
+"b": "Split buttermilk biscuits under creamy, peppery pork sausage gravy.",
+"ing": [
+"8 buttermilk biscuits, warm",
+"1 lb bulk breakfast sausage",
+"1/4 cup flour",
+"3 cups whole milk",
+"1 tsp black pepper",
+"Salt",
+"Pinch of cayenne"
+],
+"st": [
+"Brown the sausage in a large skillet over medium-high heat, breaking it into small pieces.",
+"Sprinkle the flour over the sausage and its fat and stir 2 minutes.",
+"Pour in the milk gradually, stirring, and bring to a simmer.",
+"Cook 5 to 8 minutes until thick. Season with the pepper, cayenne and salt to taste.",
+"Split the biscuits and ladle the gravy over."
+],
+"te": [
+"roux"
+],
+"q": "biscuits and sausage gravy recipe",
+"src": [],
+"nu": [
+640,
+22,
+46,
+40
+],
+"k": [
+"breakfast",
+"meat"
+]
+},
+{
+"id": "cornedhash",
+"cu": "american",
+"n": "Corned beef hash",
+"t": "35 min",
+"sv": 4,
+"lv": 0,
+"b": "Crisp-edged potatoes and corned beef, topped with a fried egg.",
+"ing": [
+"1.5 lb waxy potatoes, in 1/2-inch dice",
+"3 tbsp butter or oil",
+"1 onion, chopped",
+"12 oz cooked corned beef, chopped",
+"1 tbsp Worcestershire sauce",
+"4 eggs",
+"Chopped parsley"
+],
+"st": [
+"Boil the potatoes in salted water 5 minutes until just tender. Drain well.",
+"Heat the butter in a large cast-iron skillet. Cook the onion until soft.",
+"Add the potatoes and corned beef, press into an even layer and cook without stirring 5 to 6 minutes, until browned underneath.",
+"Turn in sections, add the Worcestershire, and brown again.",
+"Fry the eggs separately and serve on top with parsley."
+],
+"te": [
+"saute"
+],
+"q": "corned beef hash recipe crispy",
+"src": [],
+"nu": [
+450,
+26,
+32,
+24
+],
+"k": [
+"breakfast",
+"meat"
+]
+},
+{
+"id": "frenchtoast",
+"cu": "american",
+"n": "French toast",
+"t": "20 min",
+"sv": 4,
+"lv": 0,
+"b": "Thick bread soaked in vanilla custard and fried in butter until golden.",
+"ing": [
+"8 thick slices day-old brioche or challah",
+"4 eggs",
+"1 cup milk",
+"2 tbsp sugar",
+"1 tsp vanilla",
+"1/2 tsp cinnamon",
+"Pinch of salt",
+"Butter for the pan",
+"Maple syrup and berries"
+],
+"st": [
+"Whisk the eggs, milk, sugar, vanilla, cinnamon and salt in a shallow dish.",
+"Soak the bread 20 to 30 seconds per side, so the custard soaks in but the slices hold together.",
+"Melt butter in a skillet over medium heat.",
+"Cook the slices 3 to 4 minutes per side, until golden and set in the middle.",
+"Serve hot with maple syrup and berries."
+],
+"te": [
+"custard"
+],
+"q": "best French toast recipe",
+"src": [],
+"nu": [
+420,
+14,
+52,
+17
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "waffles",
+"cu": "american",
+"n": "Buttermilk waffles",
+"t": "30 min",
+"sv": 4,
+"lv": 0,
+"b": "Crisp outside, light inside, thanks to whipped egg whites folded into the batter.",
+"ing": [
+"2 cups flour",
+"2 tbsp sugar",
+"2 tsp baking powder",
+"1/2 tsp baking soda",
+"1/2 tsp salt",
+"2 eggs, separated",
+"1 3/4 cups buttermilk",
+"1/2 cup melted butter",
+"1 tsp vanilla"
+],
+"st": [
+"Heat the waffle iron. Whisk the flour, sugar, baking powder, baking soda and salt.",
+"Whisk the egg yolks with the buttermilk, butter and vanilla. Stir into the dry ingredients until just combined; lumps are fine.",
+"Whip the egg whites to soft peaks and fold them in.",
+"Cook in the greased iron until deep golden and steam stops escaping, 4 to 5 minutes.",
+"Keep finished waffles on a rack in a 200°F oven. Serve with butter and syrup."
+],
+"te": [
+"fold"
+],
+"q": "crispy buttermilk waffles recipe",
+"src": [],
+"nu": [
+520,
+13,
+58,
+26
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "coleslaw",
+"cu": "american",
+"n": "Creamy coleslaw",
+"t": "15 min plus chilling",
+"sv": 8,
+"lv": 0,
+"b": "Crisp cabbage and carrot in a tangy, lightly sweet dressing.",
+"ing": [
+"1 small green cabbage (about 2 lb), finely shredded",
+"2 carrots, grated",
+"1 tbsp salt and 2 tbsp sugar for the cabbage",
+"1/2 cup mayonnaise",
+"2 tbsp cider vinegar",
+"1 tbsp Dijon mustard",
+"1/2 tsp celery seed",
+"Black pepper"
+],
+"st": [
+"Toss the cabbage and carrots with the salt and sugar in a colander. Let stand 15 minutes, then rinse briefly and dry very well.",
+"Whisk the mayonnaise, vinegar, mustard, celery seed and pepper.",
+"Toss the cabbage with the dressing.",
+"Chill at least 30 minutes. Taste and adjust with vinegar or salt before serving."
+],
+"te": [
+"emulsion"
+],
+"q": "creamy coleslaw recipe",
+"src": [],
+"nu": [
+130,
+2,
+10,
+10
+],
+"k": [
+"salads",
+"veg"
+]
+},
+{
+"id": "waldorf",
+"cu": "american",
+"n": "Waldorf salad",
+"t": "15 min",
+"sv": 4,
+"lv": 0,
+"b": "Created at New York's Waldorf-Astoria: apples, celery, grapes and walnuts in a light creamy dressing.",
+"ing": [
+"2 crisp apples, diced",
+"2 celery stalks, sliced",
+"1 cup red grapes, halved",
+"1/2 cup walnuts, toasted",
+"1/4 cup mayonnaise",
+"2 tbsp plain yogurt",
+"1 tbsp lemon juice",
+"Lettuce leaves",
+"Salt and pepper"
+],
+"st": [
+"Whisk the mayonnaise, yogurt and lemon juice with a pinch of salt and pepper.",
+"Add the apples right away and toss so they do not brown.",
+"Fold in the celery, grapes and walnuts.",
+"Serve on lettuce leaves."
+],
+"te": [],
+"q": "classic Waldorf salad recipe",
+"src": [],
+"nu": [
+260,
+3,
+22,
+19
+],
+"k": [
+"salads",
+"veg"
+]
+},
+{
+"id": "wedge",
+"cu": "american",
+"n": "Wedge salad",
+"t": "20 min",
+"sv": 4,
+"lv": 0,
+"b": "A steakhouse standard: cold iceberg, blue cheese dressing, bacon and tomato.",
+"ing": [
+"1 head iceberg lettuce, cut into 4 wedges",
+"6 slices bacon, cooked and crumbled",
+"1 cup cherry tomatoes, halved",
+"2 tbsp chopped chives",
+"Dressing: 1/2 cup crumbled blue cheese, 1/3 cup sour cream, 1/4 cup mayonnaise, 1/4 cup buttermilk, 1 tbsp lemon juice, black pepper"
+],
+"st": [
+"Mash half the blue cheese with the sour cream, mayonnaise, buttermilk, lemon juice and pepper. Stir in the rest of the cheese.",
+"Set a cold lettuce wedge on each plate.",
+"Spoon the dressing over.",
+"Scatter with bacon, tomatoes and chives."
+],
+"te": [],
+"q": "wedge salad blue cheese dressing recipe",
+"src": [],
+"nu": [
+330,
+11,
+8,
+28
+],
+"k": [
+"salads"
+]
+},
+{
+"id": "deviledeggs",
+"cu": "american",
+"n": "Deviled eggs",
+"t": "25 min",
+"sv": 6,
+"lv": 0,
+"b": "The potluck favorite: creamy, mustardy yolks piped back into the whites.",
+"ing": [
+"6 eggs",
+"3 tbsp mayonnaise",
+"1 tsp Dijon mustard",
+"1 tsp white vinegar or pickle brine",
+"Pinch of salt and cayenne",
+"Paprika and chives to finish"
+],
+"st": [
+"Lower the eggs into boiling water and cook 11 minutes. Cool in ice water and peel.",
+"Halve lengthwise and pop the yolks into a bowl.",
+"Mash the yolks until fine, then mix with the mayonnaise, mustard, vinegar, salt and cayenne until smooth.",
+"Pipe or spoon the filling into the whites.",
+"Dust with paprika and top with chives. Keep chilled until serving."
+],
+"te": [],
+"q": "classic deviled eggs recipe",
+"src": [],
+"nu": [
+125,
+6,
+1,
+11,
+"2 halves"
+],
+"k": [
+"salads",
+"veg"
+]
+},
+{
+"id": "crabcakes",
+"cu": "american",
+"n": "Maryland crab cakes",
+"t": "30 min plus chilling",
+"sv": 4,
+"lv": 1,
+"b": "Mostly sweet lump crab, barely bound, with Old Bay and lemon.",
+"ing": [
+"1 lb lump crab meat, picked over",
+"1 egg",
+"1/4 cup mayonnaise",
+"1 tbsp Dijon mustard",
+"1 tsp Worcestershire sauce",
+"1.5 tsp Old Bay seasoning",
+"1/2 cup crushed saltine crackers",
+"2 tbsp chopped parsley",
+"2 tbsp butter and 1 tbsp oil",
+"Lemon wedges"
+],
+"st": [
+"Whisk the egg, mayonnaise, mustard, Worcestershire and Old Bay.",
+"Gently fold in the crab, crackers and parsley, keeping the lumps whole.",
+"Shape into 8 cakes and chill at least 30 minutes so they hold together.",
+"Heat the butter and oil over medium heat. Cook the cakes 4 minutes per side until golden.",
+"Serve with lemon wedges."
+],
+"te": [
+"saute"
+],
+"q": "Maryland crab cakes recipe",
+"src": [],
+"nu": [
+320,
+25,
+8,
+21
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "cioppino",
+"cu": "american",
+"n": "San Francisco cioppino",
+"t": "50 min",
+"sv": 6,
+"lv": 1,
+"b": "Fisherman's Wharf seafood stew in a garlicky tomato and wine broth.",
+"ing": [
+"1/4 cup olive oil",
+"1 onion and 1 fennel bulb, chopped",
+"4 garlic cloves, sliced",
+"1/2 tsp chile flakes",
+"2 tbsp tomato paste",
+"1 cup dry white wine",
+"28 oz can crushed tomatoes",
+"3 cups fish stock or clam juice",
+"1 lb clams and 1 lb mussels, scrubbed",
+"1 lb firm white fish, in chunks",
+"3/4 lb large shrimp, peeled",
+"Parsley and sourdough bread"
+],
+"st": [
+"Soften the onion and fennel in the oil. Add the garlic, chile and tomato paste and cook 2 minutes.",
+"Add the wine and boil 2 minutes. Add the tomatoes and stock and simmer 20 minutes. Season.",
+"Add the clams, cover and cook 5 minutes.",
+"Add the mussels, fish and shrimp, cover and simmer 4 to 5 minutes, until the shells open and the fish is opaque.",
+"Discard any shells that stay closed. Serve with parsley and toasted sourdough."
+],
+"te": [
+"saute",
+"poach"
+],
+"q": "San Francisco cioppino recipe",
+"src": [],
+"nu": [
+380,
+42,
+18,
+13
+],
+"k": [
+"seafood",
+"soups"
+]
+},
+{
+"id": "lowcountry",
+"cu": "american",
+"n": "Lowcountry shrimp boil",
+"t": "45 min",
+"sv": 6,
+"lv": 0,
+"b": "Shrimp, sausage, corn and potatoes boiled in one seasoned pot and tipped onto the table.",
+"ing": [
+"4 quarts water",
+"1/3 cup Old Bay seasoning",
+"1 lemon, halved",
+"1.5 lb small red potatoes",
+"1 lb smoked sausage, in chunks",
+"4 ears corn, halved",
+"2 lb large shell-on shrimp",
+"Melted butter and cocktail sauce"
+],
+"st": [
+"Bring the water, Old Bay and lemon to a boil in a very large pot.",
+"Add the potatoes and cook 10 minutes.",
+"Add the sausage and corn and cook 5 minutes.",
+"Add the shrimp and cook 2 to 3 minutes, just until pink.",
+"Drain and tip onto a platter or a paper-covered table. Serve with butter and cocktail sauce."
+],
+"te": [],
+"q": "Lowcountry boil recipe",
+"src": [],
+"nu": [
+520,
+38,
+36,
+24
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "catfish",
+"cu": "american",
+"n": "Cornmeal fried catfish",
+"t": "30 min",
+"sv": 4,
+"lv": 1,
+"b": "Southern fish fry: buttermilk-soaked fillets in a crunchy cornmeal crust.",
+"ing": [
+"4 catfish fillets (about 6 oz each)",
+"1 cup buttermilk",
+"1 tbsp hot sauce",
+"1 cup fine cornmeal",
+"1/4 cup flour",
+"1.5 tsp salt, 1 tsp paprika, 1/2 tsp cayenne",
+"Oil for frying",
+"Lemon wedges and tartar sauce"
+],
+"st": [
+"Soak the fillets in the buttermilk and hot sauce 15 minutes.",
+"Mix the cornmeal, flour, salt, paprika and cayenne.",
+"Heat 1 inch of oil to 350°F in a heavy skillet.",
+"Lift the fish from the buttermilk, coat in the cornmeal mixture and fry 3 to 4 minutes per side until golden and crisp.",
+"Drain on a rack and serve with lemon and tartar sauce."
+],
+"te": [
+"fry",
+"breading"
+],
+"q": "Southern fried catfish recipe",
+"src": [],
+"nu": [
+430,
+30,
+28,
+22
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "hushpuppies",
+"cu": "american",
+"n": "Hush puppies",
+"t": "25 min",
+"sv": 6,
+"lv": 1,
+"b": "Crisp fried cornmeal fritters, the classic side for fried fish and barbecue.",
+"ing": [
+"1 cup cornmeal",
+"1/2 cup flour",
+"1 tbsp sugar",
+"2 tsp baking powder",
+"3/4 tsp salt",
+"1 egg",
+"3/4 cup buttermilk",
+"1/2 onion, grated",
+"Oil for frying"
+],
+"st": [
+"Whisk the cornmeal, flour, sugar, baking powder and salt.",
+"Stir in the egg, buttermilk and onion until just combined. Rest 10 minutes.",
+"Heat 2 inches of oil to 350°F in a deep, heavy pot.",
+"Drop in rounded tablespoons of batter, a few at a time, and fry 3 to 4 minutes, turning, until deep golden.",
+"Drain on a rack and serve hot."
+],
+"te": [
+"fry"
+],
+"q": "hush puppies recipe",
+"src": [],
+"nu": [
+230,
+5,
+30,
+10
+],
+"k": [
+"street",
+"veg"
+]
+},
+{
+"id": "ribs",
+"cu": "american",
+"n": "Barbecue baby back ribs",
+"t": "3 hr 30 min",
+"sv": 4,
+"lv": 1,
+"b": "Dry-rubbed pork ribs cooked low and slow, then glazed with sauce.",
+"ing": [
+"2 racks baby back ribs (about 5 lb)",
+"Rub: 2 tbsp brown sugar, 1 tbsp paprika, 2 tsp salt, 2 tsp black pepper, 1 tsp garlic powder, 1 tsp onion powder, 1/2 tsp cayenne",
+"1 cup barbecue sauce"
+],
+"st": [
+"Peel the thin membrane from the bone side of the ribs. Coat with the rub, ideally a few hours ahead.",
+"Heat the oven or a grill set for indirect heat to 275°F.",
+"Wrap each rack tightly in foil and cook 2.5 hours, until the meat is tender and has pulled back from the bones.",
+"Unwrap, brush with sauce and cook uncovered 20 to 30 minutes more, or finish over direct heat for 5 minutes, until sticky.",
+"Rest 10 minutes, then cut between the bones."
+],
+"te": [
+"bbq",
+"seasoning"
+],
+"q": "oven baked baby back ribs recipe",
+"src": [],
+"nu": [
+780,
+48,
+30,
+50
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "brisket",
+"cu": "american",
+"n": "Texas-style smoked brisket",
+"t": "12 hr",
+"sv": 12,
+"lv": 2,
+"b": "Central Texas barbecue: salt, pepper, smoke and patience.",
+"ing": [
+"1 whole packer brisket (10 to 12 lb), fat trimmed to 1/4 inch",
+"1/4 cup kosher salt",
+"1/4 cup coarse black pepper",
+"Oak or hickory wood",
+"Butcher paper"
+],
+"st": [
+"Season the brisket all over with the salt and pepper and leave at room temperature 1 hour.",
+"Bring a smoker to 250°F. Set the brisket fat side up, away from the fire.",
+"Smoke 5 to 6 hours, until the bark is dark and the inside reaches about 165°F.",
+"Wrap tightly in butcher paper and return to the smoker until a probe slides in with no resistance, around 200 to 203°F, 4 to 5 hours more.",
+"Rest, still wrapped, in an empty cooler for at least 1 hour.",
+"Slice against the grain."
+],
+"te": [
+"bbq"
+],
+"q": "Texas smoked brisket Aaron Franklin method",
+"src": [],
+"nu": [
+480,
+42,
+0,
+34
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "bbqchicken",
+"cu": "american",
+"n": "Barbecue chicken",
+"t": "1 hr",
+"sv": 4,
+"lv": 1,
+"b": "Bone-in chicken cooked gently on the cool side of the grill, then glazed over the fire.",
+"ing": [
+"3.5 lb bone-in chicken thighs and drumsticks",
+"1 tbsp salt",
+"1 tsp black pepper",
+"1 tsp paprika",
+"1 tsp garlic powder",
+"1 cup barbecue sauce"
+],
+"st": [
+"Season the chicken with the salt, pepper, paprika and garlic powder at least 30 minutes ahead.",
+"Set up a grill with a hot side and a cooler side.",
+"Cook the chicken skin side up on the cooler side, lid closed, 30 to 35 minutes, until it reaches about 160°F.",
+"Brush with sauce and move over direct heat. Turn and baste 5 to 8 minutes, until glazed and lightly charred, and 175°F inside.",
+"Rest 5 minutes."
+],
+"te": [
+"grill",
+"brine"
+],
+"q": "barbecue chicken two zone grill recipe",
+"src": [],
+"nu": [
+520,
+40,
+28,
+27
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "turkey",
+"cu": "american",
+"n": "Roast turkey with gravy",
+"t": "4 hr plus brining",
+"sv": 10,
+"lv": 2,
+"b": "The Thanksgiving centerpiece: dry-brined for juicy meat and crisp skin.",
+"ing": [
+"1 turkey (12 to 14 lb), thawed",
+"3 tbsp kosher salt",
+"1 tsp black pepper",
+"4 tbsp butter, softened",
+"1 onion, 1 carrot, 2 celery stalks, chopped",
+"Thyme and sage",
+"4 cups turkey or chicken stock",
+"1/4 cup flour"
+],
+"st": [
+"One to two days ahead, rub the salt and pepper all over and under the skin. Refrigerate uncovered.",
+"Heat the oven to 425°F. Scatter the vegetables and herbs in a roasting pan, set the turkey on a rack over them and rub with butter.",
+"Roast 30 minutes, then lower to 325°F and roast about 2 to 2.5 hours more, until the thickest part of the thigh reads 165°F.",
+"Rest the turkey 30 to 45 minutes.",
+"Pour off the pan juices and skim the fat. Cook 1/4 cup of the fat with the flour 2 minutes, whisk in the juices and stock, and simmer until thick. Strain and season.",
+"Carve and serve with the gravy."
+],
+"te": [
+"brine",
+"roast",
+"roux"
+],
+"q": "dry brined roast turkey and gravy recipe",
+"src": [],
+"nu": [
+480,
+62,
+6,
+22
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "stuffing",
+"cu": "american",
+"n": "Sage and onion bread stuffing",
+"t": "1 hr 15 min",
+"sv": 8,
+"lv": 0,
+"b": "Buttery bread dressing with celery, onion and sage, crisp on top and soft inside.",
+"ing": [
+"1 lb sturdy white bread, in 3/4-inch cubes, dried overnight",
+"1/2 cup butter",
+"2 onions, chopped",
+"4 celery stalks, chopped",
+"2 tbsp chopped fresh sage",
+"1 tbsp thyme leaves",
+"1/4 cup chopped parsley",
+"2.5 cups chicken or vegetable stock",
+"2 eggs",
+"1.5 tsp salt, 1/2 tsp pepper"
+],
+"st": [
+"Heat the oven to 350°F and butter a 9x13-inch dish.",
+"Cook the onions and celery in the butter until soft, about 10 minutes. Stir in the herbs.",
+"Toss with the bread cubes, salt and pepper.",
+"Whisk the stock and eggs, pour over and fold until absorbed.",
+"Spread in the dish, cover with foil and bake 30 minutes. Uncover and bake 20 to 25 minutes more, until crisp on top."
+],
+"te": [
+"saute"
+],
+"q": "classic sage stuffing recipe",
+"src": [],
+"nu": [
+280,
+8,
+34,
+13
+],
+"k": [
+"veg",
+"baking"
+]
+},
+{
+"id": "mashed",
+"cu": "american",
+"n": "Mashed potatoes",
+"t": "35 min",
+"sv": 6,
+"lv": 0,
+"b": "Fluffy and buttery: start the potatoes in cold water and warm the milk.",
+"ing": [
+"3 lb Yukon Gold or russet potatoes, peeled and quartered",
+"1 tbsp salt for the water",
+"6 tbsp butter",
+"3/4 cup whole milk or half-and-half, warmed",
+"Salt and white pepper"
+],
+"st": [
+"Cover the potatoes with cold water, add the salt and bring to a boil. Simmer 15 to 20 minutes until a knife slides in easily.",
+"Drain well and return to the hot pot for a minute to steam dry.",
+"Mash or pass through a ricer.",
+"Stir in the butter, then the warm milk a little at a time, until creamy.",
+"Season and serve hot."
+],
+"te": [
+"seasoning"
+],
+"q": "best mashed potatoes recipe",
+"src": [],
+"nu": [
+290,
+5,
+42,
+12
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "greenbean",
+"cu": "american",
+"n": "Green bean casserole",
+"t": "50 min",
+"sv": 8,
+"lv": 0,
+"b": "The holiday side, made from scratch with a mushroom cream sauce and crisp onions.",
+"ing": [
+"1.5 lb green beans, trimmed and halved",
+"3 tbsp butter",
+"12 oz mushrooms, sliced",
+"2 garlic cloves, minced",
+"3 tbsp flour",
+"1 cup chicken or vegetable stock",
+"1 cup half-and-half",
+"Salt, pepper and a pinch of nutmeg",
+"1.5 cups crispy fried onions"
+],
+"st": [
+"Heat the oven to 375°F. Boil the beans in salted water 4 minutes, then cool in ice water and drain.",
+"Cook the mushrooms in the butter until browned. Add the garlic.",
+"Stir in the flour for 1 minute, then add the stock and half-and-half and simmer until thick. Season.",
+"Fold in the beans and half the onions. Spread in a baking dish.",
+"Bake 20 minutes, top with the remaining onions and bake 5 minutes more."
+],
+"te": [
+"blanch",
+"roux"
+],
+"q": "green bean casserole from scratch",
+"src": [],
+"nu": [
+190,
+5,
+17,
+12
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "collards",
+"cu": "american",
+"n": "Collard greens with smoked ham hock",
+"t": "2 hr",
+"sv": 6,
+"lv": 0,
+"b": "Slow-simmered Southern greens in a smoky broth known as pot likker.",
+"ing": [
+"2 lb collard greens, stems removed, leaves sliced",
+"1 smoked ham hock",
+"1 onion, chopped",
+"3 garlic cloves",
+"6 cups water or chicken stock",
+"1 tbsp cider vinegar",
+"1 tsp sugar",
+"1/2 tsp chile flakes",
+"Salt and hot sauce"
+],
+"st": [
+"Simmer the ham hock, onion, garlic and water, covered, for 45 minutes.",
+"Wash the greens well in several changes of water.",
+"Add the greens to the pot a handful at a time, with the chile flakes and sugar.",
+"Simmer, partly covered, 45 to 60 minutes until silky and tender.",
+"Pull the meat from the hock, chop it and return it. Add the vinegar and season. Serve with hot sauce."
+],
+"te": [
+"poach"
+],
+"q": "Southern collard greens ham hock recipe",
+"src": [],
+"nu": [
+150,
+11,
+11,
+7
+],
+"k": [
+"veg",
+"meat"
+]
+},
+{
+"id": "bakedbeans",
+"cu": "american",
+"n": "Boston baked beans",
+"t": "5 hr plus soaking",
+"sv": 8,
+"lv": 1,
+"b": "Navy beans baked low and slow with molasses, mustard and salt pork.",
+"ing": [
+"1 lb dried navy beans, soaked overnight",
+"6 oz salt pork or thick bacon, in pieces",
+"1 onion, chopped",
+"1/3 cup molasses",
+"1/4 cup brown sugar",
+"1 tbsp dry mustard",
+"1.5 tsp salt",
+"1/2 tsp black pepper"
+],
+"st": [
+"Drain the beans, cover with fresh water and simmer 45 minutes until just tender. Drain, saving the liquid.",
+"Heat the oven to 300°F. Put the onion and half the pork in a bean pot or Dutch oven and add the beans.",
+"Stir the molasses, sugar, mustard, salt and pepper into 3 cups of the cooking liquid and pour over. Top with the remaining pork.",
+"Cover and bake 3 hours, adding liquid if the beans look dry.",
+"Uncover and bake 45 to 60 minutes more, until the sauce is thick and glossy."
+],
+"te": [
+"beans"
+],
+"q": "Boston baked beans from scratch",
+"src": [],
+"nu": [
+340,
+14,
+52,
+9
+],
+"k": [
+"veg",
+"meat"
+]
+},
+{
+"id": "cornchowder",
+"cu": "american",
+"n": "Corn chowder",
+"t": "45 min",
+"sv": 6,
+"lv": 0,
+"b": "Sweet corn, potatoes and bacon in a creamy broth.",
+"ing": [
+"4 slices bacon, chopped",
+"1 onion and 2 celery stalks, chopped",
+"2 tbsp flour",
+"4 cups chicken stock",
+"1 lb potatoes, diced",
+"4 cups corn kernels (about 6 ears)",
+"1 cup half-and-half",
+"Thyme, salt and pepper",
+"Chives"
+],
+"st": [
+"Crisp the bacon in a pot. Remove and leave 2 tbsp of fat.",
+"Cook the onion and celery until soft. Stir in the flour for 1 minute.",
+"Add the stock, potatoes and thyme and simmer 12 minutes.",
+"Add the corn and cook 5 minutes.",
+"Blend about a third of the soup and stir it back in with the half-and-half. Heat through and season.",
+"Top with the bacon and chives."
+],
+"te": [
+"saute",
+"roux"
+],
+"q": "corn chowder with bacon recipe",
+"src": [],
+"nu": [
+330,
+11,
+44,
+13
+],
+"k": [
+"soups"
+]
+},
+{
+"id": "splitpea",
+"cu": "american",
+"n": "Split pea soup with ham",
+"t": "1 hr 45 min",
+"sv": 6,
+"lv": 0,
+"b": "Thick, smoky and filling. The peas need no soaking.",
+"ing": [
+"1 lb green split peas, rinsed",
+"1 smoked ham hock or meaty ham bone",
+"1 onion, 2 carrots, 2 celery stalks, diced",
+"2 garlic cloves",
+"2 bay leaves",
+"8 cups water",
+"1 tbsp butter or oil",
+"Salt and pepper"
+],
+"st": [
+"Soften the onion, carrots, celery and garlic in the butter.",
+"Add the peas, ham hock, bay leaves and water. Bring to a boil and skim.",
+"Simmer, partly covered, 1 to 1.5 hours, stirring now and then, until the peas break down.",
+"Remove the hock, shred the meat and return it. Discard the bay leaves.",
+"Thin with water if needed and season with salt and pepper."
+],
+"te": [
+"beans"
+],
+"q": "split pea soup with ham recipe",
+"src": [],
+"nu": [
+360,
+26,
+52,
+5
+],
+"k": [
+"soups",
+"meat"
+]
+},
+{
+"id": "chickendumplings",
+"cu": "american",
+"n": "Chicken and dumplings",
+"t": "1 hr 15 min",
+"sv": 6,
+"lv": 1,
+"b": "Tender chicken in a creamy stew, topped with fluffy steamed dumplings.",
+"ing": [
+"2.5 lb bone-in chicken thighs",
+"6 cups chicken stock",
+"3 tbsp butter",
+"1 onion, 2 carrots, 2 celery stalks, diced",
+"1/4 cup flour",
+"1/2 cup cream",
+"Thyme, salt and pepper",
+"Dumplings: 2 cups flour, 1 tbsp baking powder, 1 tsp salt, 3/4 cup milk, 4 tbsp melted butter"
+],
+"st": [
+"Simmer the chicken in the stock 30 minutes. Remove, shred the meat and keep the stock.",
+"Soften the vegetables in the butter. Stir in the flour for 1 minute.",
+"Whisk in the stock and simmer 10 minutes. Add the chicken, cream and thyme and season.",
+"Stir the dumpling ingredients together until just combined.",
+"Drop spoonfuls onto the simmering stew, cover tightly and cook 15 minutes without lifting the lid."
+],
+"te": [
+"poach",
+"roux",
+"steam"
+],
+"q": "chicken and dumplings from scratch",
+"src": [],
+"nu": [
+540,
+34,
+48,
+22
+],
+"k": [
+"soups",
+"poultry"
+]
+},
+{
+"id": "spaghettimeatballs",
+"cu": "american",
+"n": "Spaghetti and meatballs",
+"t": "1 hr 15 min",
+"sv": 6,
+"lv": 1,
+"b": "The Italian-American Sunday dinner: tender meatballs simmered in tomato sauce.",
+"ing": [
+"1 lb ground beef and 1/2 lb ground pork",
+"1 cup fresh breadcrumbs soaked in 1/3 cup milk",
+"1 egg",
+"1/2 cup grated Parmesan",
+"2 garlic cloves, minced",
+"1/4 cup chopped parsley",
+"1.5 tsp salt",
+"2 tbsp olive oil",
+"1 onion, chopped",
+"Two 28 oz cans crushed tomatoes",
+"1 lb spaghetti",
+"Basil"
+],
+"st": [
+"Mix the meats, soaked breadcrumbs, egg, Parmesan, garlic, parsley and salt gently. Shape into 18 balls.",
+"Brown the meatballs in the oil in a wide pot. Set aside.",
+"Soften the onion in the same pot, add the tomatoes and a pinch of salt and simmer 10 minutes.",
+"Return the meatballs, cover and simmer 30 minutes.",
+"Boil the spaghetti in well-salted water until just short of al dente. Toss with some of the sauce and a splash of pasta water.",
+"Serve topped with meatballs, basil and more Parmesan."
+],
+"te": [
+"sear",
+"pasta"
+],
+"q": "spaghetti and meatballs recipe",
+"src": [],
+"nu": [
+720,
+38,
+82,
+26
+],
+"k": [
+"pasta",
+"meat"
+]
+},
+{
+"id": "tunacasserole",
+"cu": "american",
+"n": "Tuna noodle casserole",
+"t": "45 min",
+"sv": 6,
+"lv": 0,
+"b": "Egg noodles and tuna in a creamy mushroom sauce under a crunchy topping.",
+"ing": [
+"12 oz egg noodles",
+"4 tbsp butter",
+"8 oz mushrooms, sliced",
+"1 onion, chopped",
+"1/4 cup flour",
+"2.5 cups milk",
+"1 cup grated cheddar",
+"Two 5 oz cans tuna, drained",
+"1 cup frozen peas",
+"1 cup crushed potato chips or buttered breadcrumbs"
+],
+"st": [
+"Heat the oven to 400°F. Boil the noodles 2 minutes less than the package says. Drain.",
+"Cook the mushrooms and onion in the butter until browned.",
+"Stir in the flour for 1 minute, then whisk in the milk and simmer until thick. Stir in the cheese and season.",
+"Fold in the noodles, tuna and peas. Spread in a baking dish and add the topping.",
+"Bake 20 minutes, until bubbling and golden."
+],
+"te": [
+"roux",
+"mother"
+],
+"q": "tuna noodle casserole from scratch",
+"src": [],
+"nu": [
+520,
+29,
+56,
+20
+],
+"k": [
+"pasta",
+"seafood"
+]
+},
+{
+"id": "hoppinjohn",
+"cu": "american",
+"n": "Hoppin' John",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 0,
+"b": "Black-eyed peas and rice, eaten across the South on New Year's Day for luck.",
+"ing": [
+"1 lb dried black-eyed peas, rinsed",
+"6 oz bacon or a smoked ham hock",
+"1 onion, 1 green bell pepper, 2 celery stalks, chopped",
+"3 garlic cloves",
+"1 bay leaf and 1 tsp thyme",
+"1/2 tsp cayenne",
+"6 cups water or stock",
+"3 cups hot cooked long-grain rice",
+"Sliced scallions and hot sauce"
+],
+"st": [
+"Crisp the bacon in a pot. Add the onion, pepper, celery and garlic and cook until soft.",
+"Add the peas, bay leaf, thyme, cayenne and water. Bring to a boil.",
+"Simmer 45 to 60 minutes, until the peas are creamy but hold their shape. Salt near the end.",
+"Serve over the rice, or fold the rice through.",
+"Top with scallions and pass the hot sauce."
+],
+"te": [
+"beans",
+"rice"
+],
+"q": "Hoppin John recipe",
+"src": [],
+"nu": [
+420,
+22,
+62,
+9
+],
+"k": [
+"rice",
+"meat"
+]
+},
+{
+"id": "nashville",
+"cu": "american",
+"n": "Nashville hot chicken",
+"t": "1 hr plus brining",
+"sv": 4,
+"lv": 2,
+"b": "Crisp fried chicken brushed with a fiery cayenne oil, served on white bread with pickles.",
+"ing": [
+"3 lb bone-in chicken pieces",
+"1 tbsp salt",
+"1 cup buttermilk, 1 egg and 1 tbsp hot sauce",
+"2 cups flour seasoned with 2 tsp salt",
+"Oil for frying",
+"Hot oil: 1/2 cup frying oil, 3 tbsp cayenne, 1 tbsp brown sugar, 1 tsp paprika, 1 tsp garlic powder",
+"White bread and dill pickle chips"
+],
+"st": [
+"Salt the chicken and refrigerate at least 3 hours.",
+"Whisk the buttermilk, egg and hot sauce. Dredge the chicken in flour, dip in the buttermilk and dredge again.",
+"Heat 2 inches of oil to 325°F. Fry in batches 15 to 18 minutes, turning, until golden and 165°F inside. Drain on a rack.",
+"Carefully whisk 1/2 cup of the hot frying oil into the cayenne, sugar, paprika and garlic powder.",
+"Brush the spiced oil over the chicken. Serve on white bread with pickles."
+],
+"te": [
+"brine",
+"fry",
+"breading"
+],
+"q": "Nashville hot chicken recipe",
+"src": [],
+"nu": [
+780,
+46,
+44,
+46
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "devilsfood",
+"cu": "american",
+"n": "Devil's food cake",
+"t": "1 hr",
+"sv": 12,
+"lv": 1,
+"b": "Deep, dark chocolate layers with a fudgy chocolate frosting.",
+"ing": [
+"2 cups flour",
+"2 cups sugar",
+"3/4 cup cocoa powder",
+"2 tsp baking soda",
+"1 tsp baking powder",
+"1 tsp salt",
+"2 eggs",
+"1 cup buttermilk",
+"1/2 cup oil",
+"1 cup hot coffee",
+"Frosting: 1 cup butter, 3 cups powdered sugar, 3/4 cup cocoa, 1/3 cup milk, 1 tsp vanilla"
+],
+"st": [
+"Heat the oven to 350°F. Grease and line two 9-inch round pans.",
+"Whisk the flour, sugar, cocoa, baking soda, baking powder and salt.",
+"Beat in the eggs, buttermilk and oil, then stir in the hot coffee. The batter will be thin.",
+"Bake 30 to 35 minutes, until a toothpick comes out clean. Cool 10 minutes in the pans, then turn out and cool completely.",
+"Beat the butter until pale, then beat in the powdered sugar, cocoa, milk and vanilla until fluffy.",
+"Fill and frost the cake."
+],
+"te": [
+"creaming"
+],
+"q": "devil's food cake recipe",
+"src": [],
+"nu": [
+590,
+6,
+88,
+27
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "redvelvet",
+"cu": "american",
+"n": "Red velvet cake",
+"t": "1 hr",
+"sv": 12,
+"lv": 1,
+"b": "Tender, lightly cocoa-flavored red layers with tangy cream cheese frosting.",
+"ing": [
+"2.5 cups flour",
+"1.5 cups sugar",
+"2 tbsp cocoa powder",
+"1 tsp baking soda",
+"1 tsp salt",
+"2 eggs",
+"1 cup oil",
+"1 cup buttermilk",
+"1 tbsp red food coloring",
+"1 tsp vanilla",
+"1 tsp white vinegar",
+"Frosting: 16 oz cream cheese, 1/2 cup butter, 4 cups powdered sugar, 1 tsp vanilla"
+],
+"st": [
+"Heat the oven to 350°F. Grease and line two 9-inch round pans.",
+"Whisk the flour, sugar, cocoa, baking soda and salt.",
+"Whisk the eggs, oil, buttermilk, coloring, vanilla and vinegar. Stir into the dry ingredients until smooth.",
+"Bake 28 to 32 minutes, until a toothpick comes out clean. Cool completely.",
+"Beat the cream cheese and butter until smooth, then beat in the powdered sugar and vanilla.",
+"Fill and frost the cake. Keep chilled."
+],
+"te": [
+"creaming"
+],
+"q": "red velvet cake cream cheese frosting recipe",
+"src": [],
+"nu": [
+650,
+6,
+84,
+33
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "carrotcake",
+"cu": "american",
+"n": "Carrot cake",
+"t": "1 hr 15 min",
+"sv": 12,
+"lv": 1,
+"b": "Moist spiced cake full of carrots and walnuts under cream cheese frosting.",
+"ing": [
+"2 cups flour",
+"2 tsp baking soda",
+"2 tsp cinnamon",
+"1/2 tsp salt",
+"4 eggs",
+"1.5 cups sugar",
+"1 cup oil",
+"3 cups grated carrots (about 1 lb)",
+"1 cup chopped walnuts",
+"Frosting: 8 oz cream cheese, 1/4 cup butter, 2.5 cups powdered sugar, 1 tsp vanilla"
+],
+"st": [
+"Heat the oven to 350°F. Grease a 9x13-inch pan.",
+"Whisk the flour, baking soda, cinnamon and salt.",
+"Whisk the eggs, sugar and oil until smooth. Stir in the dry ingredients, then the carrots and walnuts.",
+"Bake 40 to 45 minutes, until a toothpick comes out clean. Cool completely.",
+"Beat the cream cheese and butter until smooth, then beat in the powdered sugar and vanilla.",
+"Spread over the cake."
+],
+"te": [
+"creaming"
+],
+"q": "best carrot cake recipe",
+"src": [],
+"nu": [
+560,
+6,
+70,
+30
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "peachcobbler",
+"cu": "american",
+"n": "Peach cobbler",
+"t": "1 hr",
+"sv": 8,
+"lv": 0,
+"b": "Juicy baked peaches under a golden biscuit topping.",
+"ing": [
+"3 lb ripe peaches, peeled and sliced (about 8)",
+"1/2 cup sugar",
+"1 tbsp cornstarch",
+"1 tbsp lemon juice",
+"1/2 tsp cinnamon",
+"Topping: 1.5 cups flour, 1/4 cup sugar, 2 tsp baking powder, 1/2 tsp salt, 6 tbsp cold butter, 2/3 cup buttermilk",
+"Vanilla ice cream"
+],
+"st": [
+"Heat the oven to 375°F. Toss the peaches with the sugar, cornstarch, lemon juice and cinnamon in a 9x13-inch dish.",
+"Bake the fruit 10 minutes.",
+"Whisk the flour, sugar, baking powder and salt. Rub in the butter until crumbly, then stir in the buttermilk until just combined.",
+"Drop spoonfuls of dough over the hot fruit and sprinkle with sugar.",
+"Bake 30 to 35 minutes, until the topping is golden and the juices bubble. Serve warm with ice cream."
+],
+"te": [
+"pastry"
+],
+"q": "Southern peach cobbler recipe",
+"src": [],
+"nu": [
+300,
+4,
+56,
+9
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "pumpkinpie",
+"cu": "american",
+"n": "Pumpkin pie",
+"t": "1 hr 30 min plus cooling",
+"sv": 8,
+"lv": 1,
+"b": "Silky spiced pumpkin custard in a flaky crust, for Thanksgiving.",
+"ing": [
+"1 unbaked 9-inch pie crust",
+"15 oz can pumpkin puree",
+"3/4 cup brown sugar",
+"2 eggs plus 1 yolk",
+"1 1/4 cups evaporated milk or cream",
+"1.5 tsp cinnamon",
+"1 tsp ground ginger",
+"1/4 tsp each nutmeg and cloves",
+"1/2 tsp salt",
+"Whipped cream"
+],
+"st": [
+"Heat the oven to 375°F. Line the crust with parchment, fill with weights and bake 15 minutes. Remove the weights and bake 5 minutes more.",
+"Whisk the pumpkin, sugar, spices and salt, then the eggs and milk, until smooth.",
+"Pour into the warm crust.",
+"Bake 45 to 55 minutes, until the edges are set and the center still jiggles slightly.",
+"Cool completely, at least 2 hours. Serve with whipped cream."
+],
+"te": [
+"pastry",
+"custard"
+],
+"q": "classic pumpkin pie recipe",
+"src": [],
+"nu": [
+320,
+6,
+44,
+14
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "bananapudding",
+"cu": "american",
+"n": "Banana pudding",
+"t": "30 min plus chilling",
+"sv": 8,
+"lv": 0,
+"b": "Layers of vanilla custard, sliced bananas and vanilla wafers.",
+"ing": [
+"3/4 cup sugar",
+"1/3 cup cornstarch",
+"1/4 tsp salt",
+"3 cups whole milk",
+"4 egg yolks",
+"2 tbsp butter",
+"2 tsp vanilla",
+"4 ripe bananas, sliced",
+"8 oz vanilla wafer cookies",
+"1.5 cups heavy cream, whipped with 2 tbsp sugar"
+],
+"st": [
+"Whisk the sugar, cornstarch and salt in a saucepan. Whisk in the milk and yolks.",
+"Cook over medium heat, whisking constantly, until thick and bubbling, then 1 minute more.",
+"Off the heat, stir in the butter and vanilla. Press plastic wrap onto the surface and cool 20 minutes.",
+"Layer wafers, bananas and custard in a dish, making two or three layers.",
+"Top with the whipped cream and chill at least 4 hours, until the wafers soften."
+],
+"te": [
+"custard"
+],
+"q": "Southern banana pudding from scratch",
+"src": [],
+"nu": [
+470,
+6,
+62,
+23
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "bostoncream",
+"cu": "american",
+"n": "Boston cream pie",
+"t": "1 hr 30 min plus chilling",
+"sv": 10,
+"lv": 2,
+"b": "Not a pie: two layers of sponge cake filled with pastry cream under a chocolate glaze.",
+"ing": [
+"Cake: 1.5 cups flour, 1.5 tsp baking powder, 1/2 tsp salt, 1/2 cup butter, 1 cup sugar, 2 eggs, 1 tsp vanilla, 3/4 cup milk",
+"Pastry cream: 1.5 cups milk, 4 egg yolks, 1/3 cup sugar, 3 tbsp cornstarch, 1 tbsp butter, 1 tsp vanilla",
+"Glaze: 4 oz dark chocolate, 1/2 cup heavy cream"
+],
+"st": [
+"Make the pastry cream: whisk the yolks, sugar and cornstarch, whisk in the hot milk, and cook, whisking, until thick and bubbling. Stir in the butter and vanilla, cover the surface and chill.",
+"Heat the oven to 350°F. Cream the butter and sugar until fluffy, beat in the eggs and vanilla, then add the dry ingredients and milk in turns.",
+"Bake in two greased 9-inch pans 20 to 25 minutes. Cool completely.",
+"Spread the pastry cream over one layer and top with the other.",
+"Pour the hot cream over the chopped chocolate, wait 2 minutes and stir until glossy.",
+"Pour the glaze over the cake and chill 1 hour."
+],
+"te": [
+"creaming",
+"custard",
+"ganache"
+],
+"q": "Boston cream pie recipe",
+"src": [],
+"nu": [
+430,
+7,
+56,
+21
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "snickerdoodles",
+"cu": "american",
+"n": "Snickerdoodles",
+"t": "30 min",
+"sv": 24,
+"lv": 0,
+"b": "Soft, tangy sugar cookies rolled in cinnamon sugar.",
+"ing": [
+"2 3/4 cups flour",
+"2 tsp cream of tartar",
+"1 tsp baking soda",
+"1/2 tsp salt",
+"1 cup butter, softened",
+"1.5 cups sugar",
+"2 eggs",
+"1 tsp vanilla",
+"Coating: 3 tbsp sugar and 1 tbsp cinnamon"
+],
+"st": [
+"Heat the oven to 375°F. Whisk the flour, cream of tartar, baking soda and salt.",
+"Cream the butter and sugar until pale and fluffy. Beat in the eggs and vanilla.",
+"Mix in the dry ingredients until just combined.",
+"Roll into 1.5-inch balls and coat in the cinnamon sugar. Space 2 inches apart on lined baking sheets.",
+"Bake 9 to 11 minutes, until the edges are set and the centers are still soft.",
+"Cool on the sheet 5 minutes."
+],
+"te": [
+"creaming"
+],
+"q": "soft snickerdoodles recipe",
+"src": [],
+"nu": [
+170,
+2,
+26,
+8,
+"1 cookie"
+],
+"k": [
+"dessert"
+],
+"d": 1
 }
 ],
 "CU": {
