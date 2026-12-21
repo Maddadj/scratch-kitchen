@@ -56,14 +56,6 @@ window.MISE_LESSON_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Rostbraten_Giradi_w%C3%A4hrend_des_Schmorens.jpg",
 "file": "Rostbraten_Giradi_während_des_Schmorens.jpg"
 },
-"roast": {
-"f": "img/l-roast.jpg",
-"by": "Evan Swigart from Chicago, USA",
-"lic": "CC BY 2.0",
-"licurl": "https://creativecommons.org/licenses/by/2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg",
-"file": "Max's_Roasted_Chicken_-_Evan_Swigart.jpg"
-},
 "stock": {
 "f": "img/l-stock.jpg",
 "by": "Kui-Doraku",

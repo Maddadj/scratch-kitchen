@@ -1368,6 +1368,878 @@ window.MISE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG",
 "file": "Kheer_with_condensed_milk..JPG"
 },
+"lyonnaise": {
+"f": "img/lyonnaise.jpg",
+"by": "Kjetil Ree",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Salade_lyonnaise_%289_June_2018%29.jpg",
+"file": "Salade_lyonnaise_(9_June_2018).jpg"
+},
+"bearnaise": {
+"f": "img/bearnaise.jpg",
+"by": "Alexander Guy",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:B%C3%A9arnaise_sauce_with_Tarragon_garnish.jpeg",
+"file": "Béarnaise_sauce_with_Tarragon_garnish.jpeg"
+},
+"beurreblanc": {
+"f": "img/beurreblanc.jpg",
+"by": "Eric Lin from San Francisco, USA",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bali_Hai_seared_ahi.jpg",
+"file": "Bali_Hai_seared_ahi.jpg"
+},
+"blanquette": {
+"f": "img/blanquette.jpg",
+"by": "Arnaud 25",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Blanquette_de_veau_%C3%A0_l%27ancienne_04.jpg",
+"file": "Blanquette_de_veau_à_l'ancienne_04.jpg"
+},
+"pouletroti": {
+"f": "img/pouletroti.jpg",
+"by": "Evan Swigart from Chicago, USA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg",
+"file": "Max's_Roasted_Chicken_-_Evan_Swigart.jpg"
+},
+"painperdu": {
+"f": "img/painperdu.jpg",
+"by": "Jonathunder",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:FrenchToast.JPG",
+"file": "FrenchToast.JPG"
+},
+"pissaladiere": {
+"f": "img/pissaladiere.jpg",
+"by": "Cdg83",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pissaladi%C3%A8re.jpg",
+"file": "Pissaladière.jpg"
+},
+"ileflottante": {
+"f": "img/ileflottante.jpg",
+"by": "Juhan Harm .",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ujuvad_saarekesed.jpg",
+"file": "Ujuvad_saarekesed.jpg"
+},
+"minestrone": {
+"f": "img/minestrone.jpg",
+"by": "Daniel Ziegener",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Minestrone_soup_%285%29.jpg",
+"file": "Minestrone_soup_(5).jpg"
+},
+"panzanella": {
+"f": "img/panzanella.jpg",
+"by": "Heather Katsoulis",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Italian_Panzanella.jpg",
+"file": "Italian_Panzanella.jpg"
+},
+"lasagne": {
+"f": "img/lasagne.jpg",
+"by": "jules / stonesoup",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg",
+"file": "Lasagne_-_stonesoup.jpg"
+},
+"gnocchi": {
+"f": "img/gnocchi.jpg",
+"by": "Paoletta S.",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg",
+"file": "Gnocchi_di_ricotta_burro_e_salvia.jpg"
+},
+"vongole": {
+"f": "img/vongole.jpg",
+"by": "Popo le Chien",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Spaghetti_vongole_2.jpg",
+"file": "Spaghetti_vongole_2.jpg"
+},
+"norma": {
+"f": "img/norma.jpg",
+"by": "Paoletta S.",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pasta_alla_Norma_%282563876877%29.jpg",
+"file": "Pasta_alla_Norma_(2563876877).jpg"
+},
+"spagmeatballs": {
+"f": "img/spagmeatballs.jpg",
+"by": "jeffreyw",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_1.jpg",
+"file": "Spaghetti_and_meatballs_1.jpg"
+},
+"milanese": {
+"f": "img/milanese.jpg",
+"by": "Number55",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Risotto_alla_Milanese.JPG",
+"file": "Risotto_alla_Milanese.JPG"
+},
+"arancini": {
+"f": "img/arancini.jpg",
+"by": "No machine-readable author provided. Gmelfi assumed (based on copyright claims).",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Arancini_002.jpg",
+"file": "Arancini_002.jpg"
+},
+"caprese": {
+"f": "img/caprese.jpg",
+"by": "Fabrizio Pucci",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Torta_caprese_with_confectioner%27s_sugar_and_chocolate_sauce_%287830104492%29_%28cropped%29.jpg",
+"file": "Torta_caprese_with_confectioner's_sugar_and_chocolate_sauce_(7830104492)_(cropped).jpg"
+},
+"gazpacho": {
+"f": "img/gazpacho.jpg",
+"by": "Haydn Blackey",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno%2C_Playa_Burriana_%28cropped%29.jpg",
+"file": "Gazpacho_Malagueño_con_su_“picaíto”_-_Moreno,_Playa_Burriana_(cropped).jpg"
+},
+"tortilla": {
+"f": "img/tortilla.jpg",
+"by": "Kent Wang",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg",
+"file": "Tortilla_de_patata_-_San_Sebastián.jpg"
+},
+"bravas": {
+"f": "img/bravas.jpg",
+"by": "Krista",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Patatas_bravas_madrid.jpg",
+"file": "Patatas_bravas_madrid.jpg"
+},
+"tzatziki": {
+"f": "img/tzatziki.jpg",
+"by": "Rainer Zenz",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Cacik-1.jpg",
+"file": "Cacik-1.jpg"
+},
+"romesco": {
+"f": "img/romesco.jpg",
+"by": "Slastic",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Romesco_i_ingredients.jpg",
+"file": "Romesco_i_ingredients.jpg"
+},
+"avgolemono": {
+"f": "img/avgolemono.jpg",
+"by": "robin.norwood",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Avgolemono_soup.jpg",
+"file": "Avgolemono_soup.jpg"
+},
+"dolmades": {
+"f": "img/dolmades.jpg",
+"by": "Violetamyftari",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Speca_te_mbushura_me_mish.JPG",
+"file": "Speca_te_mbushura_me_mish.JPG"
+},
+"galaktoboureko": {
+"f": "img/galaktoboureko.jpg",
+"by": "Badseed",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Galaktoboureko.jpg",
+"file": "Galaktoboureko.jpg"
+},
+"bisque": {
+"f": "img/bisque.jpg",
+"by": "Wikimedia Commons contributor",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lobster_bisque.jpg",
+"file": "Lobster_bisque.jpg"
+},
+"blackened": {
+"f": "img/blackened.jpg",
+"by": "David Reber from Kansas City, USA",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:The_Food_at_Davids_Kitchen_090.jpg",
+"file": "The_Food_at_Davids_Kitchen_090.jpg"
+},
+"boudin": {
+"f": "img/boudin.jpg",
+"by": "Sphilbrick",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Boudin_Balls.jpg",
+"file": "Boudin_Balls.jpg"
+},
+"sardou": {
+"f": "img/sardou.jpg",
+"by": "Guinnevere Courvoisier",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Eggs_Sardou_Red_Dog_Diner.jpg",
+"file": "Eggs_Sardou_Red_Dog_Diner.jpg"
+},
+"remoulade": {
+"f": "img/remoulade.jpg",
+"by": "Alupus",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Remoulade_frisch.jpg",
+"file": "Remoulade_frisch.jpg"
+},
+"potatosalad": {
+"f": "img/potatosalad.jpg",
+"by": "SajjadF",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Potato_salad_%281%29.jpg",
+"file": "Potato_salad_(1).jpg"
+},
+"calas": {
+"f": "img/calas.jpg",
+"by": "Infrogmation of New Orleans",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Elizabeths_6Ap2015_Bel_Calas.jpg",
+"file": "Elizabeths_6Ap2015_Bel_Calas.jpg"
+},
+"sweetpotatopie": {
+"f": "img/sweetpotatopie.jpg",
+"by": "Stephanie Clifford from Arlington, VA, USA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sweet_Potato_Pie_%2826196501606%29.jpg",
+"file": "Sweet_Potato_Pie_(26196501606).jpg"
+},
+"dandan": {
+"f": "img/dandan.jpg",
+"by": "Steven G. Johnson",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Dan-dan_noodles%2C_Shanghai.jpg",
+"file": "Dan-dan_noodles,_Shanghai.jpg"
+},
+"tomyum": {
+"f": "img/tomyum.jpg",
+"by": "Takeaway",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tom_yam_kung_maenam.jpg",
+"file": "Tom_yam_kung_maenam.jpg"
+},
+"somtam": {
+"f": "img/somtam.jpg",
+"by": "Raul",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Papaya_Salad.jpg",
+"file": "Papaya_Salad.jpg"
+},
+"padseeew": {
+"f": "img/padseeew.jpg",
+"by": "stu_spivack",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pad_see_ew.jpg",
+"file": "Pad_see_ew.jpg"
+},
+"chickenrice": {
+"f": "img/chickenrice.jpg",
+"by": "No machine-readable author provided. Terence assumed (based on copyright claims).",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice.jpg",
+"file": "Hainanese_Chicken_Rice.jpg"
+},
+"banhmi": {
+"f": "img/banhmi.jpg",
+"by": "nsaum75 ¡שיחת! ‎",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png",
+"file": "Bánh_mì_thịt_nướng.png"
+},
+"congee": {
+"f": "img/congee.jpg",
+"by": "Daiju Azuma",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Chinese_rice_congee.jpg",
+"file": "Chinese_rice_congee.jpg"
+},
+"satay": {
+"f": "img/satay.jpg",
+"by": "Gunawan Kartapranata",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sate_Udang.JPG",
+"file": "Sate_Udang.JPG"
+},
+"japchae": {
+"f": "img/japchae.jpg",
+"by": "korea.net",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Polish_Korean_Cuisine_and_Culture_Exchanges_Gradmother%E2%80%99s_Recipes_05.jpg",
+"file": "Polish_Korean_Cuisine_and_Culture_Exchanges_Gradmother’s_Recipes_05.jpg"
+},
+"bolobao": {
+"f": "img/bolobao.jpg",
+"by": "Party Lin",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pineapple_buns.jpg",
+"file": "Pineapple_buns.jpg"
+},
+"salsaverde": {
+"f": "img/salsaverde.jpg",
+"by": "stu_spivack",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Salsa_verde.jpg",
+"file": "Salsa_verde.jpg"
+},
+"chilaquiles": {
+"f": "img/chilaquiles.jpg",
+"by": "Chris Woodrich",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chilaquiles_at_the_Grand_Cantina%2C_Windsor%2C_Ontario%2C_2025-09-01_04.jpg",
+"file": "Chilaquiles_at_the_Grand_Cantina,_Windsor,_Ontario,_2025-09-01_04.jpg"
+},
+"huevos": {
+"f": "img/huevos.jpg",
+"by": "jeffreyw",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mmm...huevos_rancheros.jpg",
+"file": "Mmm...huevos_rancheros.jpg"
+},
+"tortillasoup": {
+"f": "img/tortillasoup.jpg",
+"by": "Elizabethcasasola",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg",
+"file": "Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg"
+},
+"elote": {
+"f": "img/elote.jpg",
+"by": "David Zarco",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mexican_elote.jpg",
+"file": "Mexican_elote.jpg"
+},
+"fishtacos": {
+"f": "img/fishtacos.jpg",
+"by": "jasonlam",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:05_Fish_Tacos_-_Mesa_Coyoacan.jpg",
+"file": "05_Fish_Tacos_-_Mesa_Coyoacan.jpg"
+},
+"cochinita": {
+"f": "img/cochinita.jpg",
+"by": "Popo le Chien",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cochinita_pibil_2.jpg",
+"file": "Cochinita_pibil_2.jpg"
+},
+"bolillos": {
+"f": "img/bolillos.jpg",
+"by": "Glane23",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bolillos_rolls.JPG",
+"file": "Bolillos_rolls.JPG"
+},
+"caesar": {
+"f": "img/caesar.jpg",
+"by": "Geoff Peters from Vancouver, BC, Canada",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Caesar_salad_%282%29.jpg",
+"file": "Caesar_salad_(2).jpg"
+},
+"samosas": {
+"f": "img/samosas.jpg",
+"by": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;fo",
+"lic": "Attribution",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg",
+"file": "Samosas,_snack_food_at_Wikipedia's_16th_Birthday_celebration_in_Chittagong_(01).jpg"
+},
+"tikkamasala": {
+"f": "img/tikkamasala.jpg",
+"by": "Michael Hays",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_tikka_masala_%28cropped%29.jpg",
+"file": "Chicken_tikka_masala_(cropped).jpg"
+},
+"sambar": {
+"f": "img/sambar.jpg",
+"by": "Kalaiselvi Murugesan",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pumpkin_sambar.JPG",
+"file": "Pumpkin_sambar.JPG"
+},
+"dosa": {
+"f": "img/dosa.jpg",
+"by": "Yakshitha",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg",
+"file": "Masala_Dosa_2023.jpg"
+},
+"raita": {
+"f": "img/raita.jpg",
+"by": "Sonia Goyal",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cucumber-raita.jpg",
+"file": "Cucumber-raita.jpg"
+},
+"chutney": {
+"f": "img/chutney.jpg",
+"by": "Charles Haynes",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chutneykarnataka.jpg",
+"file": "Chutneykarnataka.jpg"
+},
+"kachumber": {
+"f": "img/kachumber.jpg",
+"by": "Miansari66",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Kachumber_Salad.JPG",
+"file": "Kachumber_Salad.JPG"
+},
+"fishcurry": {
+"f": "img/fishcurry.jpg",
+"by": "Ferdous",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Ilish_fish_curry_in_Bangladesh_.jpg",
+"file": "Ilish_fish_curry_in_Bangladesh_.jpg"
+},
+"pulao": {
+"f": "img/pulao.jpg",
+"by": "Jost Wagner",
+"lic": "CC BY-SA 1.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/1.0",
+"page": "https://commons.wikimedia.org/wiki/File:Afghan_Palo.jpg",
+"file": "Afghan_Palo.jpg"
+},
+"jalebi": {
+"f": "img/jalebi.jpg",
+"by": "Gpkp",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%2886%29.jpg",
+"file": "Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(86).jpg"
+},
+"chimichurri": {
+"f": "img/chimichurri.jpg",
+"by": "Dominic Lockyer",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chimichurri_Sauce_Recipe_%2813294574784%29.jpg",
+"file": "Chimichurri_Sauce_Recipe_(13294574784).jpg"
+},
+"arrozconpollo": {
+"f": "img/arrozconpollo.jpg",
+"by": "Kobako",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Arroz-con-Pollo.jpg",
+"file": "Arroz-con-Pollo.jpg"
+},
+"pernil": {
+"f": "img/pernil.jpg",
+"by": "Ekem",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pernil.1.jpg",
+"file": "Pernil.1.jpg"
+},
+"moqueca": {
+"f": "img/moqueca.jpg",
+"by": "BR",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Moqueca.jpg",
+"file": "Moqueca.jpg"
+},
+"tostones": {
+"f": "img/tostones.jpg",
+"by": "AMartiniouk",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tostones.JPG",
+"file": "Tostones.JPG"
+},
+"pupusas": {
+"f": "img/pupusas.jpg",
+"by": "JMRAFFi",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pupusas_El_Salvador_Centro_America.JPG",
+"file": "Pupusas_El_Salvador_Centro_America.JPG"
+},
+"gallopinto": {
+"f": "img/gallopinto.jpg",
+"by": "Gmasmcal",
+"lic": "CC BY 4.0",
+"licurl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg",
+"file": "Gallo_Pinto.jpg"
+},
+"patties": {
+"f": "img/patties.jpg",
+"by": "ritcharnd moskow from Toshi Station, USA",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Jamaican_patties_and_redstripe.jpg",
+"file": "Jamaican_patties_and_redstripe.jpg"
+},
+"rumcake": {
+"f": "img/rumcake.jpg",
+"by": "Kent Wang",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Rum_cake.jpg",
+"file": "Rum_cake.jpg"
+},
+"suya": {
+"f": "img/suya.jpg",
+"by": "WhisperToMe",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:SuyavarietiesTX.JPG",
+"file": "SuyavarietiesTX.JPG"
+},
+"chakalaka": {
+"f": "img/chakalaka.jpg",
+"by": "philipp from cape town, south africa",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chakalaka.jpg",
+"file": "Chakalaka.jpg"
+},
+"harira": {
+"f": "img/harira.jpg",
+"by": "Kattusa24",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Harira.png",
+"file": "Harira.png"
+},
+"chermoulafish": {
+"f": "img/chermoulafish.jpg",
+"by": "Yaco*",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Yakizakana.jpg",
+"file": "Yakizakana.jpg"
+},
+"harissa": {
+"f": "img/harissa.jpg",
+"by": "Ovva olfa",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG",
+"file": "هريسة_دياري.JPG"
+},
+"couscous": {
+"f": "img/couscous.jpg",
+"by": "Lmmima",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg",
+"file": "Moroccan_cuscus,_from_Casablanca,_September_2018.jpg"
+},
+"akara": {
+"f": "img/akara.jpg",
+"by": "Claudia Baiana",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Acaraje-Baiana.jpg",
+"file": "Acaraje-Baiana.jpg"
+},
+"khobz": {
+"f": "img/khobz.jpg",
+"by": "إيان",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D9%85%D9%86.jpg",
+"file": "مسمن.jpg"
+},
+"cobb": {
+"f": "img/cobb.jpg",
+"by": "Jodimichelle",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cobb_salad%2C_15_October_2010.jpg",
+"file": "Cobb_salad,_15_October_2010.jpg"
+},
+"bbqsauce": {
+"f": "img/bbqsauce.jpg",
+"by": "Wikipedian Kbh3rd",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Pork_steaks_cooking-1.jpg",
+"file": "Pork_steaks_cooking-1.jpg"
+},
+"wings": {
+"f": "img/wings.jpg",
+"by": "Clotee Pridgen Allochuku",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Buffalo_wings-01.jpg",
+"file": "Buffalo_wings-01.jpg"
+},
+"smashburger": {
+"f": "img/smashburger.jpg",
+"by": "Renee Comet (photographer)",
+"lic": "Public domain",
+"licurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg",
+"file": "Cheeseburger.jpg"
+},
+"lobsterroll": {
+"f": "img/lobsterroll.jpg",
+"by": "Maguy23",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lobster_Roll.png",
+"file": "Lobster_Roll.png"
+},
+"potpie": {
+"f": "img/potpie.jpg",
+"by": "avlxyz at https://www.flickr.com/photos/avlxyz/",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:ChickenpotpieswholeFeb09.jpg",
+"file": "ChickenpotpieswholeFeb09.jpg"
+},
+"chili": {
+"f": "img/chili.jpg",
+"by": "Carstor",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg",
+"file": "Bowl_of_chili.jpg"
+},
+"benedict": {
+"f": "img/benedict.jpg",
+"by": "Mark Miller",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Traditional_Eggs_Benedict.jpg",
+"file": "Traditional_Eggs_Benedict.jpg"
+},
+"noodlesoup": {
+"f": "img/noodlesoup.jpg",
+"by": "Hoyabird8",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup.jpg",
+"file": "Chicken_Noodle_Soup.jpg"
+},
+"shortcake": {
+"f": "img/shortcake.jpg",
+"by": "Ralph Daily from Birmingham, United States",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Strawberry_Shortcake_%2813917733299%29.jpg",
+"file": "Strawberry_Shortcake_(13917733299).jpg"
+},
+"fattoush": {
+"f": "img/fattoush.jpg",
+"by": "Arousing Appetites",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fattoush_mixed-salad.jpg",
+"file": "Fattoush_mixed-salad.jpg"
+},
+"babaganoush": {
+"f": "img/babaganoush.jpg",
+"by": "Breville USA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Baba_Ganoush_05of05_%288735238183%29.jpg",
+"file": "Baba_Ganoush_05of05_(8735238183).jpg"
+},
+"toum": {
+"f": "img/toum.jpg",
+"by": "No machine-readable author provided. Charbel assumed (based on copyright claims).",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Toum.jpg",
+"file": "Toum.jpg"
+},
+"lentilsoup": {
+"f": "img/lentilsoup.jpg",
+"by": "Roland Unger",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:EgFoodLentilSoup.jpg",
+"file": "EgFoodLentilSoup.jpg"
+},
+"kofta": {
+"f": "img/kofta.jpg",
+"by": "Fabienkhan",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Koofteh_tabrizi.jpg",
+"file": "Koofteh_tabrizi.jpg"
+},
+"sayadieh": {
+"f": "img/sayadieh.jpg",
+"by": "young shanahan",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fish_Sayadieh.jpg",
+"file": "Fish_Sayadieh.jpg"
+},
+"tahdig": {
+"f": "img/tahdig.jpg",
+"by": "AninnymouseEditor",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Persianmom%27s_mother%27s_%28persiangrandma%29_perfect_tahdig_rice.png",
+"file": "Persianmom's_mother's_(persiangrandma)_perfect_tahdig_rice.png"
+},
+"fulmedames": {
+"f": "img/fulmedames.jpg",
+"by": "Abdullah Geelah",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Ful_medames_%28arabic_meal%29.jpg",
+"file": "Ful_medames_(arabic_meal).jpg"
+},
+"lahmacun": {
+"f": "img/lahmacun.jpg",
+"by": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Lahmacun.jpg",
+"file": "Lahmacun.jpg"
+},
+"muhallebi": {
+"f": "img/muhallebi.jpg",
+"by": "Jktab",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mhallabiyyeh_%28Arabic_milk_pudding%29.jpg",
+"file": "Mhallabiyyeh_(Arabic_milk_pudding).jpg"
+},
+"borscht": {
+"f": "img/borscht.jpg",
+"by": "liz west from Boxborough, MA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg",
+"file": "Borscht_served.jpg"
+},
+"stroganoff": {
+"f": "img/stroganoff.jpg",
+"by": "jimmyweee",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Moscow_%288351271825%29.jpg",
+"file": "Moscow_(8351271825).jpg"
+},
+"kiev": {
+"f": "img/kiev.jpg",
+"by": "Jason Lam",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_Kiev_-_Ukrainian_East_Village_restaurant.jpg",
+"file": "Chicken_Kiev_-_Ukrainian_East_Village_restaurant.jpg"
+},
+"rosti": {
+"f": "img/rosti.jpg",
+"by": "Benutzer:Mussklprozz",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Roesti.jpg",
+"file": "Roesti.jpg"
+},
+"spatzle": {
+"f": "img/spatzle.jpg",
+"by": "© 1971markus",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Berggasthof_Haldenhof_-_K%C3%A4skn%C3%B6pfle_%281%29.jpg",
+"file": "Berggasthof_Haldenhof_-_Käsknöpfle_(1).jpg"
+},
+"gravlax": {
+"f": "img/gravlax.jpg",
+"by": "Esquilo",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Laxr%C3%A4tter.jpg",
+"file": "Laxrätter.jpg"
+},
+"pasties": {
+"f": "img/pasties.jpg",
+"by": "David Johnson [1]",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cornish_Pasty_%28cropped%29.jpeg",
+"file": "Cornish_Pasty_(cropped).jpeg"
+},
+"bangers": {
+"f": "img/bangers.jpg",
+"by": "anokarina",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sausage_and_mash_with_peas.jpg",
+"file": "Sausage_and_mash_with_peas.jpg"
+},
+"etonmess": {
+"f": "img/etonmess.jpg",
+"by": "Exx8",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Eton_Mess_2025-2_%28cropped%29.jpg",
+"file": "Eton_Mess_2025-2_(cropped).jpg"
+},
 "butterchicken": {
 "f": "img/butterchicken.jpg",
 "by": "Famartin",
@@ -1383,5 +2255,37 @@ window.MISE_PHOTOS = {
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Chicken_and_beef_kebabs_with_tomatos_and_rice%2C_Moby_Dick%27s_House_of_Kebabs.jpg",
 "file": "Chicken_and_beef_kebabs_with_tomatos_and_rice,_Moby_Dick's_House_of_Kebabs.jpg"
+},
+"capemalay": {
+"f": "img/capemalay.jpg",
+"by": "Chowtimes.com",
+"lic": "Attribution",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Indian_Curry_Chicken.jpg",
+"file": "Indian_Curry_Chicken.jpg"
+},
+"pide": {
+"f": "img/pide.jpg",
+"by": "HeftigVegan",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:T%C3%BCrkisches_Pide_mit_Hackfleisch_%28hier_Sojahack_und_Paprika%29.jpg",
+"file": "Türkisches_Pide_mit_Hackfleisch_(hier_Sojahack_und_Paprika).jpg"
+},
+"kartoffelsalat": {
+"f": "img/kartoffelsalat.jpg",
+"by": "Kobako",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Kartoffelsalat.jpg",
+"file": "Kartoffelsalat.jpg"
+},
+"pistou": {
+"f": "img/pistou.jpg",
+"by": "Fefe0406",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Soupe_au_Pistou.jpg",
+"file": "Soupe_au_Pistou.jpg"
 }
 };
