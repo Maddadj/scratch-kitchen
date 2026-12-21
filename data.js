@@ -2440,6 +2440,46 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "cannoli",
+"cu": "italian",
+"n": "Sicilian cannoli",
+"t": "1 hr 30 min",
+"sv": 8,
+"lv": 3,
+"b": "Crisp fried pastry tubes filled with sweetened ricotta. Fill them just before serving. Makes 16.",
+"ing": [
+"Shells: 2 cups flour, 2 tbsp sugar, 2 tbsp cold butter, 1 egg, 1/3 cup Marsala or white wine, pinch of cinnamon",
+"1 egg white, for sealing",
+"Oil, for frying",
+"Filling: 2 cups whole-milk ricotta, drained overnight",
+"3/4 cup powdered sugar, 1 tsp vanilla",
+"1/3 cup mini chocolate chips",
+"Chopped pistachios or candied orange peel"
+],
+"st": [
+"Mix the shell ingredients into a firm dough. Knead 5 minutes and rest 30 minutes.",
+"Roll very thin, about 1/16 inch, and cut 4-inch rounds.",
+"Wrap each round around a metal cannoli tube, sealing the overlap with egg white.",
+"Fry at 350°F for 1 to 2 minutes until blistered and golden. Drain and slide off the tubes with tongs while warm. Never leave hot oil unattended.",
+"Beat the ricotta, sugar and vanilla until smooth and fold in the chocolate.",
+"Pipe into the cooled shells from both ends and dip the ends in pistachios. Serve at once."
+],
+"te": [],
+"q": "Sicilian cannoli recipe",
+"src": [],
+"nu": [
+380,
+11,
+44,
+18,
+"2 cannoli"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
 "id": "greek",
 "cu": "med",
 "n": "Horiatiki (Greek salad)",
@@ -2995,6 +3035,82 @@ window.MISE_DATA = {
 "k": [
 "baking"
 ]
+},
+{
+"id": "loukoumades",
+"cu": "med",
+"n": "Loukoumades",
+"t": "1 hr 30 min",
+"sv": 8,
+"lv": 2,
+"b": "Greek honey puffs: light yeast doughnuts drenched in honey, cinnamon and walnuts.",
+"ing": [
+"2 cups flour",
+"2 tsp instant yeast, 1 tbsp sugar, 1/2 tsp salt",
+"1 cup warm water, 1/4 cup warm milk",
+"Oil, for frying",
+"3/4 cup honey, warmed with 2 tbsp water",
+"Cinnamon and chopped walnuts"
+],
+"st": [
+"Whisk the flour, yeast, sugar, salt, water and milk into a thick, sticky batter. Cover and rise 1 hour until doubled and bubbly.",
+"Heat 2 inches of oil to 350°F.",
+"Squeeze the batter through your fist and scoop off small balls with an oiled spoon, dropping them into the oil.",
+"Fry in batches 3 to 4 minutes, turning, until deep golden. Drain. Never leave hot oil unattended.",
+"Pile on a plate, pour over the warm honey and finish with cinnamon and walnuts."
+],
+"te": [],
+"q": "loukoumades recipe Greek honey puffs",
+"src": [],
+"nu": [
+340,
+5,
+58,
+11
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "cremacatalana",
+"cu": "med",
+"n": "Crema catalana",
+"t": "30 min plus chilling",
+"sv": 6,
+"lv": 2,
+"b": "Catalonia's citrus and cinnamon custard, cooked on the stove and topped with burnt sugar.",
+"ing": [
+"2 cups whole milk",
+"Peel of 1 lemon and 1/2 orange, 1 cinnamon stick",
+"6 egg yolks",
+"1/2 cup sugar, plus more for the tops",
+"2 tbsp cornstarch"
+],
+"st": [
+"Heat the milk with the citrus peels and cinnamon until steaming. Steep 15 minutes off the heat, then strain.",
+"Whisk the yolks, sugar and cornstarch until pale.",
+"Whisk in the warm milk and return to the pan.",
+"Cook over medium-low heat, stirring constantly, until it thickens and just begins to bubble. Pour into 6 shallow dishes.",
+"Chill at least 4 hours. Sprinkle each with sugar and torch or broil until caramelized."
+],
+"te": [
+"custard",
+"caramel"
+],
+"q": "crema catalana recipe",
+"src": [],
+"nu": [
+230,
+6,
+34,
+8
+],
+"k": [
+"dessert"
+],
+"d": 1
 },
 {
 "id": "gumbo",
@@ -4288,6 +4404,83 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "mochi",
+"cu": "asian",
+"n": "Strawberry daifuku mochi",
+"t": "45 min",
+"sv": 8,
+"lv": 2,
+"b": "Japan's soft, chewy rice cakes wrapped around sweet red bean paste and a whole strawberry. Makes 8.",
+"ing": [
+"1 cup glutinous rice flour (mochiko or shiratamako)",
+"1/4 cup sugar",
+"3/4 cup water",
+"8 small strawberries, hulled and dried",
+"3/4 cup sweet red bean paste (anko)",
+"Potato starch or cornstarch, for dusting"
+],
+"st": [
+"Wrap each strawberry in about 1.5 tbsp bean paste, leaving the tip showing. Chill.",
+"Whisk the rice flour, sugar and water in a microwave-safe bowl until smooth.",
+"Cover loosely and microwave 1 minute, stir with a wet spatula, then 1 minute more, then 30 seconds, until thick, glossy and slightly translucent. It will be very hot.",
+"Turn out onto a surface heavily dusted with starch. Dust the top and cut into 8 pieces.",
+"Flatten each into a round, wrap it around a strawberry and pinch closed underneath. Eat the same day."
+],
+"te": [],
+"q": "strawberry daifuku mochi recipe",
+"src": [],
+"nu": [
+150,
+3,
+34,
+0,
+"one piece"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "eggtarts",
+"cu": "asian",
+"n": "Hong Kong egg tarts",
+"t": "1 hr",
+"sv": 12,
+"lv": 2,
+"b": "Glossy, barely set egg custard in a crumbly shortcrust shell, a dim sum favorite. Makes 12.",
+"ing": [
+"Pastry: 1.5 cups flour, 1/2 cup cold butter, 3 tbsp powdered sugar, 1 egg yolk, 1 to 2 tbsp cold water",
+"Custard: 1/3 cup sugar dissolved in 2/3 cup hot water, cooled",
+"3 eggs",
+"1/3 cup evaporated milk",
+"1/2 tsp vanilla"
+],
+"st": [
+"Rub the butter into the flour and sugar, add the yolk and water and bring together. Chill 20 minutes.",
+"Press the dough into 12 tart molds or a muffin tin, about 1/8 inch thick.",
+"Whisk the eggs gently into the cooled syrup with the milk and vanilla. Strain twice so the custard is perfectly smooth.",
+"Fill the shells almost to the top.",
+"Bake at 400°F for 10 minutes, then lower to 350°F for 10 to 12 minutes, until the custard is just set and still wobbles. If it starts to puff, crack the oven door."
+],
+"te": [
+"custard"
+],
+"q": "Hong Kong egg tarts recipe",
+"src": [],
+"nu": [
+190,
+4,
+22,
+10,
+"one tart"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
 "id": "carnitas",
 "cu": "mexican",
 "n": "Carnitas tacos",
@@ -4647,6 +4840,44 @@ window.MISE_DATA = {
 "k": [
 "baking"
 ]
+},
+{
+"id": "arrozconleche",
+"cu": "mexican",
+"n": "Arroz con leche",
+"t": "45 min",
+"sv": 6,
+"lv": 1,
+"b": "Creamy cinnamon rice pudding, served warm or cold across Mexico and Latin America.",
+"ing": [
+"1 cup long-grain white rice, rinsed",
+"2 cups water, 1 cinnamon stick, 1 strip lime or orange peel",
+"4 cups whole milk",
+"1/2 cup sugar (or 3/4 cup sweetened condensed milk)",
+"1 tsp vanilla, pinch of salt",
+"1/3 cup raisins (optional)",
+"Ground cinnamon"
+],
+"st": [
+"Simmer the rice with the water, cinnamon stick and peel until the water is absorbed, about 12 minutes.",
+"Add the milk, sugar and salt.",
+"Simmer gently 20 to 25 minutes, stirring often, until thick and creamy.",
+"Stir in the vanilla and raisins. Remove the cinnamon stick and peel.",
+"Serve warm or chilled, dusted with cinnamon. It thickens as it cools."
+],
+"te": [],
+"q": "arroz con leche Mexican recipe",
+"src": [],
+"nu": [
+290,
+8,
+52,
+6
+],
+"k": [
+"dessert"
+],
+"d": 1
 },
 {
 "id": "butterchicken",
@@ -5023,6 +5254,44 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "gajarhalwa",
+"cu": "indian",
+"n": "Gajar ka halwa",
+"t": "1 hr",
+"sv": 6,
+"lv": 1,
+"b": "North India's warm carrot pudding, cooked down slowly in milk with ghee and cardamom.",
+"ing": [
+"2 lb carrots, peeled and grated",
+"4 cups whole milk",
+"1/2 to 2/3 cup sugar",
+"4 tbsp ghee",
+"6 green cardamom pods, seeds ground",
+"2 tbsp each cashews and raisins",
+"Sliced almonds or pistachios"
+],
+"st": [
+"Simmer the carrots in the milk over medium heat 35 to 40 minutes, stirring often, until the milk is almost gone.",
+"Add the sugar and cook 10 minutes more; it will loosen, then thicken again.",
+"Add the ghee and cardamom and cook, stirring, until it pulls away from the sides of the pan and turns glossy.",
+"Fry the cashews and raisins in a little ghee until golden and stir them in.",
+"Serve warm, topped with nuts."
+],
+"te": [],
+"q": "gajar ka halwa recipe",
+"src": [],
+"nu": [
+330,
+8,
+44,
+15
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
 "id": "ceviche",
 "cu": "latin",
 "n": "Peruvian ceviche",
@@ -5397,6 +5666,83 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "alfajores",
+"cu": "latin",
+"n": "Alfajores",
+"t": "45 min plus chilling",
+"sv": 12,
+"lv": 1,
+"b": "Tender cornstarch shortbread sandwiched with dulce de leche and rolled in coconut. Makes 24.",
+"ing": [
+"1 cup (2 sticks) soft butter",
+"2/3 cup powdered sugar",
+"3 egg yolks, 1 tsp vanilla, zest of 1/2 lemon",
+"1.5 cups cornstarch",
+"1.25 cups flour",
+"1 tsp baking powder, pinch of salt",
+"1.5 cups dulce de leche",
+"Shredded coconut"
+],
+"st": [
+"Beat the butter and sugar until creamy. Add the yolks, vanilla and zest.",
+"Mix in the cornstarch, flour, baking powder and salt just until a soft dough forms. Chill 30 minutes.",
+"Roll 1/4 inch thick and cut 2-inch rounds.",
+"Bake at 350°F for 9 to 11 minutes. They should stay pale, with no browning.",
+"Cool completely; they are fragile. Sandwich pairs with dulce de leche and roll the edges in coconut."
+],
+"te": [],
+"q": "alfajores de maicena recipe",
+"src": [],
+"nu": [
+330,
+3,
+46,
+15,
+"2 cookies"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "brigadeiros",
+"cu": "latin",
+"n": "Brigadeiros",
+"t": "25 min plus cooling",
+"sv": 10,
+"lv": 1,
+"b": "Brazil's fudgy chocolate truffles, made from condensed milk and rolled in sprinkles. Makes about 20.",
+"ing": [
+"14 oz can sweetened condensed milk",
+"3 tbsp cocoa powder",
+"2 tbsp butter, plus more for your hands",
+"Pinch of salt",
+"Chocolate sprinkles"
+],
+"st": [
+"Combine the condensed milk, cocoa, butter and salt in a heavy saucepan.",
+"Cook over medium-low heat, stirring constantly, 10 to 12 minutes, until it is thick enough that a spatula drawn across the bottom leaves a clear path for a few seconds.",
+"Pour onto a buttered plate and cool completely.",
+"With buttered hands, roll into 1-inch balls.",
+"Roll in sprinkles and set in small paper cups."
+],
+"te": [],
+"q": "brigadeiros recipe Brazilian",
+"src": [],
+"nu": [
+170,
+3,
+27,
+6,
+"2 truffles"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
 "id": "jollof",
 "cu": "african",
 "n": "Jollof rice",
@@ -5609,6 +5955,46 @@ window.MISE_DATA = {
 "poultry",
 "soups"
 ]
+},
+{
+"id": "malva",
+"cu": "african",
+"n": "Malva pudding",
+"t": "1 hr",
+"sv": 8,
+"lv": 1,
+"b": "South Africa's warm, spongy apricot pudding, drenched in a buttery cream sauce.",
+"ing": [
+"1 cup sugar",
+"2 eggs",
+"2 tbsp apricot jam",
+"1.25 cups flour, 1 tsp baking soda, pinch of salt",
+"2 tbsp melted butter, 1 tsp vinegar",
+"1/2 cup milk",
+"Sauce: 1 cup heavy cream, 1/2 cup butter, 1/2 cup sugar, 1/3 cup hot water, 1 tsp vanilla",
+"Custard or ice cream, to serve"
+],
+"st": [
+"Heat the oven to 350°F and butter an 8-inch baking dish.",
+"Beat the sugar and eggs until pale and thick, then beat in the jam.",
+"Fold in the flour, baking soda and salt alternately with the milk, butter and vinegar.",
+"Bake 35 to 45 minutes until deep brown and springy.",
+"Heat the sauce ingredients until the butter melts and the sugar dissolves.",
+"Poke holes in the hot pudding and pour over all the sauce. Let it soak 10 minutes and serve warm."
+],
+"te": [],
+"q": "malva pudding recipe South African",
+"src": [],
+"nu": [
+480,
+5,
+64,
+24
+],
+"k": [
+"dessert"
+],
+"d": 1
 },
 {
 "id": "friedchicken",
@@ -6267,6 +6653,85 @@ window.MISE_DATA = {
 "d": 1
 },
 {
+"id": "keylime",
+"cu": "american",
+"n": "Key lime pie",
+"t": "40 min plus chilling",
+"sv": 8,
+"lv": 1,
+"b": "Florida's tart, creamy lime custard in a graham cracker crust.",
+"ing": [
+"Crust: 1.5 cups graham cracker crumbs, 6 tbsp melted butter, 3 tbsp sugar",
+"4 egg yolks",
+"14 oz can sweetened condensed milk",
+"2/3 cup fresh Key lime or regular lime juice",
+"1 tbsp lime zest",
+"1 cup heavy cream, 2 tbsp powdered sugar, for topping"
+],
+"st": [
+"Heat the oven to 350°F. Press the crust mixture into a 9-inch pie plate and bake 8 to 10 minutes.",
+"Whisk the yolks and zest 2 minutes, then whisk in the condensed milk and lime juice until thickened.",
+"Pour into the crust.",
+"Bake 15 minutes until just set with a slight jiggle.",
+"Cool, then chill at least 3 hours. Top with whipped cream."
+],
+"te": [
+"custard"
+],
+"q": "Key lime pie recipe",
+"src": [],
+"nu": [
+450,
+8,
+56,
+22
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "pecanpie",
+"cu": "american",
+"n": "Pecan pie",
+"t": "1 hr 30 min plus cooling",
+"sv": 8,
+"lv": 2,
+"b": "The Southern holiday pie: toasted pecans in a gooey brown-sugar custard.",
+"ing": [
+"1 unbaked 9-inch pie crust",
+"3 eggs",
+"1 cup dark corn syrup (or half maple syrup)",
+"3/4 cup packed brown sugar",
+"4 tbsp melted butter",
+"1 tsp vanilla, 1/2 tsp salt, 1 tbsp bourbon (optional)",
+"2 cups pecan halves, toasted"
+],
+"st": [
+"Heat the oven to 350°F with a baking sheet on the lower rack.",
+"Whisk the eggs, syrup, sugar, butter, vanilla, salt and bourbon.",
+"Spread the pecans in the crust and pour the filling over them.",
+"Bake on the hot sheet 50 to 60 minutes, until the edges are set and the center jiggles slightly. Cover the crust with foil if it darkens.",
+"Cool at least 3 hours so the filling sets."
+],
+"te": [
+"custard"
+],
+"q": "classic pecan pie recipe",
+"src": [],
+"nu": [
+530,
+6,
+66,
+29
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
 "id": "shawarma",
 "cu": "mideast",
 "n": "Chicken shawarma",
@@ -6500,6 +6965,46 @@ window.MISE_DATA = {
 "k": [
 "baking"
 ]
+},
+{
+"id": "basbousa",
+"cu": "mideast",
+"n": "Basbousa",
+"t": "55 min",
+"sv": 12,
+"lv": 1,
+"b": "A moist semolina and yogurt cake soaked in lemon syrup, popular from Egypt to the Levant.",
+"ing": [
+"2 cups coarse semolina",
+"1 cup sugar",
+"1 cup plain yogurt",
+"1/2 cup melted butter or ghee",
+"1/2 cup shredded coconut (optional)",
+"1.5 tsp baking powder",
+"Blanched almonds, for the top",
+"Syrup: 1.5 cups sugar, 1.25 cups water, 1 tbsp lemon juice, 1 tsp rose or orange blossom water"
+],
+"st": [
+"Simmer the syrup sugar, water and lemon 8 to 10 minutes. Add the flower water and cool.",
+"Heat the oven to 375°F. Mix the semolina, sugar, yogurt, butter, coconut and baking powder into a thick batter.",
+"Spread in a buttered 9 by 13 inch pan. Score into diamonds and press an almond into each.",
+"Bake 30 to 35 minutes until deep golden.",
+"Cut through the score lines and pour the cool syrup over the hot cake. Rest 1 hour before serving."
+],
+"te": [],
+"q": "basbousa recipe semolina cake",
+"src": [],
+"nu": [
+360,
+5,
+65,
+10,
+"one piece"
+],
+"k": [
+"dessert"
+],
+"d": 1
 },
 {
 "id": "schnitzel",
@@ -6927,6 +7432,176 @@ window.MISE_DATA = {
 "k": [
 "baking"
 ]
+},
+{
+"id": "pasteldenata",
+"cu": "european",
+"n": "Pastéis de nata",
+"t": "1 hr",
+"sv": 12,
+"lv": 2,
+"b": "Portugal's custard tarts: flaky pastry cups with a blistered, caramelized top. Makes 12.",
+"ing": [
+"1 sheet (about 9 oz) all-butter puff pastry",
+"3/4 cup sugar, 1/3 cup water",
+"1 cinnamon stick, 1 strip lemon peel",
+"1/4 cup flour",
+"1.25 cups whole milk",
+"6 egg yolks",
+"Cinnamon and powdered sugar, to serve"
+],
+"st": [
+"Heat the oven as hot as it goes (500 to 550°F). Roll the pastry into a tight log, cut 12 slices, and press each into a muffin cup with wet thumbs, pushing the dough up the sides.",
+"Boil the sugar, water, cinnamon and lemon peel 3 minutes to a syrup.",
+"Whisk the flour with a little milk until smooth, add the rest and cook until thick. Whisk in the hot syrup, then cool 10 minutes and whisk in the yolks. Strain.",
+"Fill the cups three-quarters full.",
+"Bake on the top rack 12 to 16 minutes until the pastry is crisp and the custard has dark blistered spots. Dust with cinnamon."
+],
+"te": [
+"custard"
+],
+"q": "pasteis de nata recipe",
+"src": [],
+"nu": [
+220,
+4,
+29,
+10,
+"one tart"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "sacher",
+"cu": "european",
+"n": "Sachertorte",
+"t": "1 hr 30 min plus setting",
+"sv": 12,
+"lv": 3,
+"b": "Vienna's dense chocolate cake with a layer of apricot jam under a glossy chocolate glaze.",
+"ing": [
+"5 oz dark chocolate, melted",
+"1/2 cup plus 1 tbsp soft butter",
+"1/2 cup powdered sugar",
+"6 eggs, separated",
+"1/2 cup granulated sugar",
+"1 cup flour",
+"3/4 cup apricot jam, warmed and strained",
+"Glaze: 6 oz dark chocolate, 3/4 cup heavy cream, 1 tbsp butter",
+"Unsweetened whipped cream, to serve"
+],
+"st": [
+"Heat the oven to 340°F. Line a 9-inch springform pan.",
+"Beat the butter and powdered sugar until fluffy. Beat in the yolks one at a time, then the melted chocolate.",
+"Whip the whites, adding the granulated sugar gradually, to stiff glossy peaks.",
+"Fold a third of the whites into the chocolate, then the rest alternately with the flour.",
+"Bake 45 to 55 minutes until a skewer comes out clean. Cool completely and split in two layers.",
+"Spread jam between the layers and all over the outside. Let it set 30 minutes.",
+"Heat the cream, pour over the chocolate with the butter and stir smooth. Pour over the cake in one go and let it set."
+],
+"te": [
+"fold"
+],
+"q": "Sachertorte recipe original",
+"src": [],
+"nu": [
+430,
+7,
+50,
+24
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "blackforest",
+"cu": "european",
+"n": "Black Forest cake",
+"t": "1 hr 30 min plus chilling",
+"sv": 12,
+"lv": 3,
+"b": "Germany's Schwarzwälder Kirschtorte: chocolate sponge, kirsch-soaked cherries and whipped cream.",
+"ing": [
+"6 eggs",
+"1 cup sugar",
+"1 cup flour, 1/2 cup cocoa powder, pinch of salt",
+"4 tbsp melted butter",
+"24 oz jar sour cherries in syrup",
+"1/4 cup kirsch (or more cherry syrup)",
+"2 tbsp cornstarch",
+"3 cups cold heavy cream, 1/3 cup powdered sugar, 1 tsp vanilla",
+"Dark chocolate shavings"
+],
+"st": [
+"Heat the oven to 350°F. Whip the eggs and sugar 8 to 10 minutes until tripled and thick.",
+"Sift over the flour, cocoa and salt and fold in gently, then fold in the butter.",
+"Bake in a lined 9-inch springform pan 30 to 35 minutes. Cool and slice into 3 layers.",
+"Drain the cherries, keeping the syrup. Simmer 1 cup syrup with the cornstarch until thick, stir in the cherries and cool. Mix 1/4 cup syrup with the kirsch.",
+"Whip the cream with the powdered sugar and vanilla to firm peaks.",
+"Brush each layer with the kirsch syrup and stack with cherries and cream. Cover with cream, then chocolate shavings. Chill 4 hours."
+],
+"te": [
+"fold"
+],
+"q": "Black Forest cake authentic recipe",
+"src": [],
+"nu": [
+460,
+7,
+52,
+26
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "stickytoffee",
+"cu": "european",
+"n": "Sticky toffee pudding",
+"t": "1 hr",
+"sv": 8,
+"lv": 1,
+"b": "Britain's soft date sponge soaked in warm toffee sauce.",
+"ing": [
+"8 oz pitted dates, chopped",
+"1 cup boiling water, 1 tsp baking soda",
+"6 tbsp soft butter",
+"3/4 cup dark brown sugar",
+"2 eggs, 1 tsp vanilla",
+"1.25 cups flour, 1.5 tsp baking powder, pinch of salt",
+"Sauce: 1/2 cup butter, 1 cup dark brown sugar, 3/4 cup heavy cream, pinch of salt",
+"Vanilla ice cream or custard, to serve"
+],
+"st": [
+"Pour the boiling water over the dates and baking soda. Soak 15 minutes, then mash roughly.",
+"Heat the oven to 350°F and butter an 8-inch square dish.",
+"Beat the butter and sugar, then the eggs and vanilla. Fold in the flour, baking powder and salt, then the dates and their liquid.",
+"Bake 30 to 35 minutes until springy.",
+"Simmer the sauce ingredients 4 to 5 minutes until thick and glossy.",
+"Poke holes in the hot pudding and pour over half the sauce. Serve with the rest."
+],
+"te": [
+"caramel"
+],
+"q": "sticky toffee pudding recipe",
+"src": [],
+"nu": [
+560,
+5,
+84,
+25
+],
+"k": [
+"dessert"
+],
+"d": 1
 }
 ],
 "CU": {
