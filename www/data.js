@@ -1012,8 +1012,7 @@ window.MISE_DATA = {
 18
 ],
 "k": [
-"dessert",
-"baking"
+"dessert"
 ]
 },
 {
@@ -1098,8 +1097,7 @@ window.MISE_DATA = {
 18
 ],
 "k": [
-"dessert",
-"baking"
+"dessert"
 ]
 },
 {
@@ -1537,8 +1535,7 @@ window.MISE_DATA = {
 7
 ],
 "k": [
-"dessert",
-"baking"
+"dessert"
 ]
 },
 {
@@ -1580,9 +1577,234 @@ window.MISE_DATA = {
 "2 madeleines"
 ],
 "k": [
-"dessert",
+"dessert"
+]
+},
+{
+"id": "baguette",
+"cu": "french",
+"n": "Baguettes",
+"t": "4 hr mostly rising",
+"sv": 6,
+"lv": 3,
+"b": "Crisp-crusted French loaves with an open crumb, from four ingredients and patience. Makes 3.",
+"ing": [
+"500 g (4 cups) bread flour",
+"375 g (1 2/3 cups) water, lukewarm",
+"10 g (2 tsp) salt",
+"3 g (1 tsp) instant yeast"
+],
+"st": [
+"Mix everything into a shaggy dough. Rest 30 minutes.",
+"Stretch and fold the dough over itself in the bowl 4 times, every 30 minutes, for 2 hours total, until smooth and bubbly.",
+"Divide in 3, pre-shape into logs and rest 20 minutes. Shape each into a 14-inch baguette, sealing the seam tightly.",
+"Proof seam side up in a floured cloth 45 minutes. Heat the oven to 475°F with a baking stone or inverted tray, and a metal pan on the bottom rack.",
+"Move the loaves to parchment, slash 3 or 4 times at a shallow angle, slide onto the stone and pour a cup of hot water into the pan for steam.",
+"Bake 22 to 25 minutes until deep golden. Cool on a rack."
+],
+"te": [],
+"q": "how to make baguettes at home",
+"src": [],
+"nu": [
+300,
+10,
+62,
+1,
+"half a baguette"
+],
+"k": [
 "baking"
 ]
+},
+{
+"id": "brioche",
+"cu": "french",
+"n": "Brioche",
+"t": "3 hr plus overnight chill",
+"sv": 12,
+"lv": 3,
+"b": "Rich, tender, buttery French bread. An overnight rest makes the soft dough easy to shape.",
+"ing": [
+"4 cups flour",
+"1/4 cup sugar",
+"2 tsp instant yeast, 1.5 tsp salt",
+"5 eggs, cold",
+"1/4 cup milk",
+"1 cup (2 sticks) butter, soft but cool, in pieces",
+"1 egg, beaten, for brushing"
+],
+"st": [
+"Mix the flour, sugar, yeast, salt, eggs and milk in a stand mixer with the dough hook 5 minutes.",
+"Add the butter a piece at a time, then knead 10 to 12 minutes until glossy and pulling from the bowl.",
+"Rise 1 hour, then refrigerate overnight.",
+"Divide into 8 balls and set in a buttered 9 by 5 inch loaf pan in two rows. Proof 1.5 to 2 hours until puffy.",
+"Brush with egg and bake at 350°F for 35 to 40 minutes until deep brown (190°F inside). Cool before slicing."
+],
+"te": [],
+"q": "brioche bread recipe",
+"src": [],
+"nu": [
+310,
+7,
+35,
+16,
+"one slice"
+],
+"k": [
+"baking"
+]
+},
+{
+"id": "croissants",
+"cu": "french",
+"n": "Croissants",
+"t": "Two days, about 2 hr active",
+"sv": 12,
+"lv": 3,
+"b": "Flaky layers made by folding a slab of butter into yeast dough. A project, and worth it.",
+"ing": [
+"4 cups flour",
+"1/4 cup sugar, 2 tsp salt, 2.25 tsp instant yeast",
+"1.25 cups cold milk",
+"2 tbsp soft butter",
+"1.25 cups (2.5 sticks) cold European-style butter, for the layers",
+"1 egg, beaten"
+],
+"st": [
+"Mix the flour, sugar, salt, yeast, milk and soft butter into a dough. Knead 3 minutes, flatten and chill overnight.",
+"Pound the cold butter between parchment into a 7-inch square. Keep it cold but bendable.",
+"Roll the dough into a 10-inch square, set the butter on it like a diamond and fold the corners over to enclose it.",
+"Roll into a 8 by 24 inch rectangle and fold in thirds like a letter. Chill 30 minutes. Repeat the roll and fold twice more, chilling between.",
+"Roll to 9 by 36 inches, cut 12 long triangles and roll each up from the base.",
+"Proof 2 hours at cool room temperature until wobbly. Brush with egg and bake at 400°F for 18 to 22 minutes until deep golden."
+],
+"te": [],
+"q": "homemade croissants step by step",
+"src": [],
+"nu": [
+330,
+6,
+34,
+19
+],
+"k": [
+"baking"
+]
+},
+{
+"id": "gougeres",
+"cu": "french",
+"n": "Gougères",
+"t": "45 min",
+"sv": 8,
+"lv": 2,
+"b": "Burgundy's airy cheese puffs, made from choux pastry and Gruyère. Makes about 30.",
+"ing": [
+"1/2 cup water, 1/2 cup milk",
+"1/2 cup (1 stick) butter",
+"1/2 tsp salt",
+"1 cup flour",
+"4 eggs",
+"1.5 cups grated Gruyère",
+"Pinch of nutmeg and black pepper"
+],
+"st": [
+"Heat the oven to 425°F. Bring the water, milk, butter and salt to a boil.",
+"Add the flour all at once and stir hard over the heat 1 to 2 minutes until the dough pulls from the pan and leaves a film.",
+"Cool 3 minutes, then beat in the eggs one at a time until smooth and glossy.",
+"Stir in most of the cheese, the nutmeg and pepper.",
+"Pipe or spoon 1.5-inch mounds onto parchment and top with the remaining cheese.",
+"Bake 10 minutes, lower to 375°F and bake 15 to 20 minutes more until puffed and golden. Do not open the oven early."
+],
+"te": [
+"mother"
+],
+"q": "gougeres recipe cheese puffs",
+"src": [],
+"nu": [
+230,
+9,
+13,
+16,
+"about 4 puffs"
+],
+"k": [
+"baking"
+]
+},
+{
+"id": "lemontart",
+"cu": "french",
+"n": "Tarte au citron",
+"t": "1 hr 30 min plus chilling",
+"sv": 8,
+"lv": 2,
+"b": "Sharp, silky lemon curd in a crisp sweet pastry shell.",
+"ing": [
+"Pastry: 1.5 cups flour, 1/2 cup powdered sugar, pinch of salt, 1/2 cup cold butter, 1 egg yolk, 1 to 2 tbsp cold water",
+"Filling: 4 eggs plus 2 yolks",
+"3/4 cup sugar",
+"3/4 cup lemon juice (about 4 lemons), zest of 2",
+"1/2 cup cold butter, cubed"
+],
+"st": [
+"Rub the butter into the flour, sugar and salt, add the yolk and water and bring together. Chill 30 minutes.",
+"Roll out and line a 9-inch tart pan. Chill 20 minutes, then bake with weights at 375°F for 15 minutes; remove the weights and bake 10 minutes more until golden.",
+"Whisk the eggs, yolks, sugar, lemon juice and zest in a saucepan over medium-low heat, stirring constantly, until thick enough to coat a spoon (about 170°F).",
+"Off the heat, whisk in the butter a few cubes at a time. Strain.",
+"Pour into the shell and bake at 325°F for 8 to 10 minutes to set. Chill at least 2 hours."
+],
+"te": [
+"custard"
+],
+"q": "tarte au citron recipe",
+"src": [],
+"nu": [
+400,
+6,
+45,
+22
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "profiteroles",
+"cu": "french",
+"n": "Profiteroles",
+"t": "1 hr 15 min",
+"sv": 6,
+"lv": 2,
+"b": "Crisp choux puffs filled with vanilla ice cream under warm chocolate sauce. Makes about 18.",
+"ing": [
+"Choux: 1/2 cup water, 1/2 cup milk, 1/2 cup butter, 1 tsp sugar, 1/2 tsp salt, 1 cup flour, 4 eggs",
+"Vanilla ice cream",
+"Sauce: 6 oz dark chocolate, 3/4 cup heavy cream, 1 tbsp butter"
+],
+"st": [
+"Heat the oven to 425°F. Boil the water, milk, butter, sugar and salt.",
+"Add the flour all at once and stir over the heat 2 minutes until the dough pulls from the pan.",
+"Cool 3 minutes, then beat in the eggs one at a time until glossy and the dough falls from the spoon in a V.",
+"Pipe 1.5-inch mounds onto parchment and smooth the peaks with a wet finger.",
+"Bake 10 minutes, lower to 375°F and bake 20 to 25 minutes until deep golden and hollow. Pierce each to release steam and cool.",
+"Heat the cream, pour over the chocolate, add the butter and stir smooth. Split the puffs, fill with ice cream and pour over the sauce."
+],
+"te": [],
+"q": "profiteroles recipe chocolate sauce",
+"src": [],
+"nu": [
+520,
+9,
+42,
+36,
+"3 puffs"
+],
+"k": [
+"dessert"
+],
+"d": 1
 },
 {
 "id": "cacio",
@@ -2145,6 +2367,79 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "focaccia",
+"cu": "italian",
+"n": "Focaccia",
+"t": "3 hr mostly rising",
+"sv": 10,
+"lv": 1,
+"b": "Olive-oil-rich Italian flatbread with a crisp bottom and bubbly crumb. No kneading needed.",
+"ing": [
+"4 cups bread flour",
+"2 cups lukewarm water",
+"2 tsp instant yeast, 2 tsp salt",
+"1/3 cup olive oil, divided",
+"Flaky salt and rosemary"
+],
+"st": [
+"Stir the flour, water, yeast and salt into a wet, sticky dough. Cover and rise 1.5 to 2 hours until doubled, folding it over itself once halfway.",
+"Pour 3 tbsp oil into a 9 by 13 inch pan. Tip in the dough, turn to coat and stretch toward the corners.",
+"Rest 45 minutes until puffy and filling the pan.",
+"Heat the oven to 450°F. Oil your fingers and press deep dimples all over. Drizzle with the remaining oil and scatter salt and rosemary.",
+"Bake 22 to 25 minutes until deep golden. Lift onto a rack so the bottom stays crisp."
+],
+"te": [],
+"q": "no knead focaccia recipe",
+"src": [],
+"nu": [
+250,
+6,
+40,
+8
+],
+"k": [
+"baking"
+]
+},
+{
+"id": "pizza",
+"cu": "italian",
+"n": "Pizza margherita",
+"t": "30 min plus 24 hr dough rest",
+"sv": 4,
+"lv": 2,
+"b": "Neapolitan-style pizza with a slow-fermented dough, crushed tomatoes, fresh mozzarella and basil. Makes 4.",
+"ing": [
+"4 cups (500 g) bread or 00 flour",
+"1 1/3 cups (325 g) water",
+"2 tsp salt, 1/2 tsp instant yeast",
+"14 oz can whole San Marzano tomatoes, crushed with a pinch of salt",
+"12 oz fresh mozzarella, torn and drained",
+"Basil leaves, olive oil"
+],
+"st": [
+"Mix the flour, water, salt and yeast. Knead 5 minutes, cover and rest 2 hours, then refrigerate 24 to 72 hours.",
+"Divide into 4 balls and rest covered at room temperature 2 hours.",
+"Heat the oven as hot as it goes (500 to 550°F) with a stone or steel on the top rack for 45 minutes.",
+"Stretch a ball by hand into a 10-inch round, leaving the rim puffy. Do not use a rolling pin.",
+"Top lightly with tomato, mozzarella and a drizzle of oil.",
+"Bake 6 to 8 minutes until blistered. Add basil after baking."
+],
+"te": [],
+"q": "Neapolitan pizza margherita home oven",
+"src": [],
+"nu": [
+680,
+28,
+96,
+20,
+"one pizza"
+],
+"k": [
+"baking"
+]
+},
+{
 "id": "greek",
 "cu": "med",
 "n": "Horiatiki (Greek salad)",
@@ -2402,8 +2697,7 @@ window.MISE_DATA = {
 "one piece"
 ],
 "k": [
-"dessert",
-"baking"
+"dessert"
 ]
 },
 {
@@ -2443,8 +2737,7 @@ window.MISE_DATA = {
 40
 ],
 "k": [
-"dessert",
-"baking"
+"dessert"
 ]
 },
 {
@@ -2665,6 +2958,41 @@ window.MISE_DATA = {
 ],
 "k": [
 "veg",
+"baking"
+]
+},
+{
+"id": "pita",
+"cu": "med",
+"n": "Pita bread",
+"t": "1 hr 45 min",
+"sv": 8,
+"lv": 2,
+"b": "Soft pocket breads that puff like balloons in a very hot oven. Makes 8.",
+"ing": [
+"3 cups flour",
+"1 cup plus 2 tbsp warm water",
+"2 tsp instant yeast, 1.5 tsp salt, 1 tsp sugar",
+"2 tbsp olive oil"
+],
+"st": [
+"Mix everything and knead 8 minutes until smooth. Rise 1 hour until doubled.",
+"Heat the oven to 500°F with a baking stone or inverted tray inside.",
+"Divide into 8 balls and rest 10 minutes. Roll each into a 6-inch round, 1/4 inch thick, keeping the thickness even.",
+"Bake 2 or 3 at a time directly on the hot stone, 3 to 4 minutes, until fully puffed.",
+"Wrap in a towel while warm to keep them soft."
+],
+"te": [],
+"q": "homemade pita bread that puffs",
+"src": [],
+"nu": [
+200,
+6,
+37,
+4,
+"one pita"
+],
+"k": [
 "baking"
 ]
 },
@@ -2891,10 +3219,7 @@ window.MISE_DATA = {
 "about 3 beignets"
 ],
 "k": [
-"dessert",
-"breakfast",
-"baking",
-"street"
+"dessert"
 ]
 },
 {
@@ -3118,8 +3443,7 @@ window.MISE_DATA = {
 "with bourbon sauce"
 ],
 "k": [
-"dessert",
-"baking"
+"dessert"
 ]
 },
 {
@@ -3545,8 +3869,7 @@ window.MISE_DATA = {
 15
 ],
 "k": [
-"dessert",
-"street"
+"dessert"
 ]
 },
 {
@@ -3927,6 +4250,44 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "milkbread",
+"cu": "asian",
+"n": "Japanese milk bread",
+"t": "3 hr 30 min",
+"sv": 10,
+"lv": 2,
+"b": "Shokupan: a cloud-soft, feathery loaf made with tangzhong, a cooked flour paste that holds moisture.",
+"ing": [
+"Tangzhong: 3 tbsp flour, 1/2 cup milk",
+"2.5 cups bread flour",
+"1/4 cup sugar, 1 tsp salt, 2 tsp instant yeast",
+"1/2 cup warm milk, 1 egg",
+"4 tbsp soft butter",
+"Milk, for brushing"
+],
+"st": [
+"Whisk the tangzhong over medium heat until it thickens to a paste, about 2 minutes. Cool.",
+"Mix it with the flour, sugar, salt, yeast, milk and egg. Knead 5 minutes, add the butter and knead 10 minutes more until smooth and stretchy.",
+"Rise 1 hour until doubled.",
+"Divide in 3. Roll each into an oval, fold in the sides and roll up into a tight coil. Set side by side in a buttered 9 by 5 inch pan.",
+"Proof 45 to 60 minutes until the dough crests the pan. Brush with milk.",
+"Bake at 350°F for 30 to 35 minutes until golden. Cool before slicing."
+],
+"te": [],
+"q": "Japanese milk bread shokupan tangzhong",
+"src": [],
+"nu": [
+190,
+6,
+31,
+5,
+"one slice"
+],
+"k": [
+"baking"
+]
+},
+{
 "id": "carnitas",
 "cu": "mexican",
 "n": "Carnitas tacos",
@@ -4007,8 +4368,7 @@ window.MISE_DATA = {
 "with chocolate dip"
 ],
 "k": [
-"dessert",
-"street"
+"dessert"
 ]
 },
 {
@@ -4250,7 +4610,41 @@ window.MISE_DATA = {
 19
 ],
 "k": [
-"dessert",
+"dessert"
+]
+},
+{
+"id": "conchas",
+"cu": "mexican",
+"n": "Conchas",
+"t": "3 hr 30 min",
+"sv": 12,
+"lv": 2,
+"b": "Mexico's sweet breakfast rolls with a crackly, shell-patterned sugar topping. Makes 12.",
+"ing": [
+"4 cups flour",
+"1/2 cup sugar, 2.25 tsp instant yeast, 1 tsp salt",
+"3/4 cup warm milk, 3 eggs",
+"1/2 cup soft butter",
+"Topping: 3/4 cup flour, 3/4 cup powdered sugar, 1/2 cup soft butter or shortening, 1 tsp vanilla; 1 tbsp cocoa for half, if you like"
+],
+"st": [
+"Knead the dough ingredients 10 minutes until soft and elastic. Rise 1.5 hours.",
+"Mix the topping into a smooth paste.",
+"Shape 12 balls and set on lined trays. Flatten a walnut-size piece of topping into a disk and press one onto each roll.",
+"Score the topping in a shell pattern with a knife, without cutting the dough.",
+"Proof 1 hour until puffy. Bake at 350°F for 18 to 20 minutes until lightly golden underneath."
+],
+"te": [],
+"q": "conchas Mexican sweet bread recipe",
+"src": [],
+"nu": [
+340,
+7,
+50,
+13
+],
+"k": [
 "baking"
 ]
 },
@@ -4592,6 +4986,43 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "naan",
+"cu": "indian",
+"n": "Garlic naan",
+"t": "1 hr 30 min",
+"sv": 8,
+"lv": 2,
+"b": "Soft, blistered flatbreads cooked in a very hot skillet and brushed with garlic butter. Makes 8.",
+"ing": [
+"3 cups flour",
+"1 tsp instant yeast, 1 tsp sugar, 1 tsp salt, 1/2 tsp baking powder",
+"3/4 cup warm milk",
+"1/2 cup plain yogurt",
+"2 tbsp oil",
+"3 tbsp melted butter or ghee, 2 garlic cloves, grated; cilantro"
+],
+"st": [
+"Mix the dry ingredients, then add the milk, yogurt and oil. Knead 5 minutes into a soft dough. Rise 1 hour.",
+"Divide into 8 balls and rest 10 minutes. Roll each into a teardrop about 1/4 inch thick.",
+"Heat a cast-iron skillet until very hot. Wet one side of a naan and lay it wet side down.",
+"Cook 1 to 2 minutes until bubbled and charred underneath, flip and cook 1 minute more (or hold the top under a broiler).",
+"Brush with the garlic butter and scatter with cilantro."
+],
+"te": [],
+"q": "garlic naan recipe skillet",
+"src": [],
+"nu": [
+250,
+7,
+40,
+7,
+"one naan"
+],
+"k": [
+"baking"
+]
+},
+{
 "id": "ceviche",
 "cu": "latin",
 "n": "Peruvian ceviche",
@@ -4889,6 +5320,83 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "paodequeijo",
+"cu": "latin",
+"n": "Pão de queijo",
+"t": "35 min",
+"sv": 8,
+"lv": 1,
+"b": "Brazil's chewy, crisp-shelled cheese puffs made with tapioca flour. Naturally gluten-free. Makes about 24.",
+"ing": [
+"2 cups tapioca flour (sour or sweet)",
+"1/2 cup milk, 1/4 cup water",
+"1/3 cup neutral oil",
+"1 tsp salt",
+"2 eggs",
+"1.5 cups grated Parmesan, or half Parmesan and half mozzarella"
+],
+"st": [
+"Heat the oven to 400°F. Bring the milk, water, oil and salt just to a boil.",
+"Pour over the tapioca flour and stir until it forms a sticky, stretchy dough. Cool 10 minutes.",
+"Beat in the eggs one at a time, then the cheese.",
+"Scoop tablespoon-size balls onto parchment with oiled hands.",
+"Bake 18 to 22 minutes until puffed and lightly golden. Eat warm."
+],
+"te": [],
+"q": "pao de queijo recipe Brazilian cheese bread",
+"src": [],
+"nu": [
+270,
+8,
+30,
+13,
+"about 3 puffs"
+],
+"k": [
+"baking"
+]
+},
+{
+"id": "empanadas",
+"cu": "latin",
+"n": "Baked beef empanadas",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 2,
+"b": "Argentine-style hand pies with a juicy beef, olive and egg filling. Makes 12.",
+"ing": [
+"Dough: 3 cups flour, 1 tsp salt, 1/2 cup cold butter, 1 egg, about 1/2 cup cold water",
+"1 lb ground beef",
+"2 onions, finely chopped",
+"2 tsp cumin, 2 tsp paprika, 1/2 tsp red pepper flakes",
+"1/2 cup green olives, chopped",
+"2 hard-boiled eggs, chopped",
+"1 egg, beaten"
+],
+"st": [
+"Rub the butter into the flour and salt, add the egg and water and bring together. Chill 30 minutes.",
+"Cook the onions until soft, add the beef and spices and brown. Cool completely, then stir in the olives and egg.",
+"Roll the dough 1/8 inch thick and cut twelve 5-inch rounds.",
+"Fill each with 2 tbsp filling, wet the edge, fold and crimp with a fork or a rope-style pleat.",
+"Brush with egg and bake at 400°F for 20 to 25 minutes until golden."
+],
+"te": [],
+"q": "Argentine beef empanadas baked",
+"src": [],
+"nu": [
+560,
+25,
+52,
+28,
+"2 empanadas"
+],
+"k": [
+"baking",
+"street",
+"meat"
+]
+},
+{
 "id": "jollof",
 "cu": "african",
 "n": "Jollof rice",
@@ -5016,8 +5524,7 @@ window.MISE_DATA = {
 "without rice"
 ],
 "k": [
-"meat",
-"baking"
+"meat"
 ]
 },
 {
@@ -5261,8 +5768,7 @@ window.MISE_DATA = {
 ],
 "k": [
 "pasta",
-"veg",
-"baking"
+"veg"
 ]
 },
 {
@@ -5302,7 +5808,6 @@ window.MISE_DATA = {
 ],
 "k": [
 "breakfast",
-"baking",
 "veg"
 ]
 },
@@ -5341,9 +5846,425 @@ window.MISE_DATA = {
 20
 ],
 "k": [
-"dessert",
+"dessert"
+]
+},
+{
+"id": "biscuits",
+"cu": "american",
+"n": "Buttermilk biscuits",
+"t": "30 min",
+"sv": 8,
+"lv": 1,
+"b": "Tall, flaky Southern biscuits. Cold butter and a light hand are the whole secret. Makes 8.",
+"ing": [
+"2.5 cups flour",
+"1 tbsp baking powder, 1/2 tsp baking soda, 1 tsp salt, 1 tbsp sugar",
+"1/2 cup (1 stick) very cold butter, cubed",
+"1 cup cold buttermilk",
+"Melted butter, for brushing"
+],
+"st": [
+"Heat the oven to 450°F. Whisk the dry ingredients.",
+"Rub or cut in the butter until the largest pieces are pea-sized.",
+"Stir in the buttermilk just until it clumps. Turn out and pat into a rectangle.",
+"Fold it in thirds like a letter, pat out and repeat twice more. This builds the layers.",
+"Pat 1 inch thick and cut straight down without twisting. Set the biscuits touching on a tray.",
+"Bake 13 to 15 minutes until tall and golden. Brush with butter."
+],
+"te": [],
+"q": "flaky buttermilk biscuits",
+"src": [],
+"nu": [
+260,
+5,
+33,
+12,
+"one biscuit"
+],
+"k": [
+"baking",
+"breakfast"
+]
+},
+{
+"id": "cornbread",
+"cu": "american",
+"n": "Skillet cornbread",
+"t": "35 min",
+"sv": 8,
+"lv": 1,
+"b": "Golden cornbread with crisp edges, baked in a sizzling cast-iron skillet.",
+"ing": [
+"1.5 cups cornmeal",
+"1/2 cup flour",
+"1 tbsp sugar, 2 tsp baking powder, 1/2 tsp baking soda, 1 tsp salt",
+"1.5 cups buttermilk",
+"2 eggs",
+"6 tbsp butter"
+],
+"st": [
+"Heat the oven to 425°F with a 10-inch cast-iron skillet inside.",
+"Whisk the dry ingredients. Whisk the buttermilk and eggs separately.",
+"Melt the butter in the hot skillet. Pour most of it into the wet ingredients, leaving a coating in the pan.",
+"Stir wet into dry just until combined and pour into the hot skillet; it should sizzle.",
+"Bake 18 to 22 minutes until golden and a toothpick comes out clean."
+],
+"te": [],
+"q": "southern skillet cornbread",
+"src": [],
+"nu": [
+240,
+6,
+31,
+10
+],
+"k": [
 "baking"
 ]
+},
+{
+"id": "bananabread",
+"cu": "american",
+"n": "Banana bread",
+"t": "1 hr 15 min",
+"sv": 10,
+"lv": 1,
+"b": "Moist, deeply banana-flavored loaf. The blacker the bananas, the better.",
+"ing": [
+"3 very ripe bananas (about 1.5 cups mashed)",
+"1/2 cup melted butter",
+"3/4 cup brown sugar",
+"2 eggs, 1 tsp vanilla",
+"1.5 cups flour",
+"1 tsp baking soda, 1/2 tsp salt, 1 tsp cinnamon",
+"1/2 cup chopped walnuts (optional)"
+],
+"st": [
+"Heat the oven to 350°F. Butter and line a 9 by 5 inch loaf pan.",
+"Mash the bananas and stir in the butter, sugar, eggs and vanilla.",
+"Fold in the flour, baking soda, salt and cinnamon just until no dry flour remains. Add the nuts.",
+"Pour into the pan.",
+"Bake 55 to 65 minutes until a toothpick comes out clean. Cool 10 minutes in the pan, then on a rack."
+],
+"te": [],
+"q": "best banana bread recipe",
+"src": [],
+"nu": [
+290,
+4,
+42,
+12,
+"one slice"
+],
+"k": [
+"baking",
+"breakfast"
+]
+},
+{
+"id": "cinnamonrolls",
+"cu": "american",
+"n": "Cinnamon rolls",
+"t": "3 hr",
+"sv": 12,
+"lv": 2,
+"b": "Soft, gooey rolls swirled with cinnamon sugar and covered in cream cheese icing. Makes 12.",
+"ing": [
+"4 cups flour",
+"1/3 cup sugar, 2.25 tsp instant yeast, 1 tsp salt",
+"1 cup warm milk, 2 eggs",
+"1/3 cup soft butter",
+"Filling: 1/2 cup very soft butter, 1 cup brown sugar, 2 tbsp cinnamon",
+"Icing: 4 oz cream cheese, 3 tbsp butter, 1.5 cups powdered sugar, 1 tsp vanilla"
+],
+"st": [
+"Knead the dough ingredients 8 to 10 minutes until soft and smooth. Rise 1 to 1.5 hours.",
+"Roll into a 14 by 18 inch rectangle. Spread with the butter and sprinkle the sugar and cinnamon.",
+"Roll up tightly from the long side and cut into 12 with unflavored dental floss or a sharp knife.",
+"Arrange in a buttered 9 by 13 inch pan. Proof 45 minutes until puffy and touching.",
+"Bake at 350°F for 22 to 25 minutes until lightly golden. Do not overbake.",
+"Beat the icing and spread it over the warm rolls."
+],
+"te": [],
+"q": "soft cinnamon rolls recipe",
+"src": [],
+"nu": [
+480,
+7,
+74,
+18,
+"one roll"
+],
+"k": [
+"baking",
+"breakfast"
+]
+},
+{
+"id": "bagels",
+"cu": "american",
+"n": "New York-style bagels",
+"t": "2 hr 30 min plus overnight",
+"sv": 8,
+"lv": 3,
+"b": "Chewy, shiny bagels: a stiff dough, a slow cold rise and a quick boil before baking. Makes 8.",
+"ing": [
+"4 cups high-gluten or bread flour",
+"1.25 cups water",
+"1 tbsp barley malt syrup or honey, plus 1 tbsp for the pot",
+"2 tsp salt, 1 tsp instant yeast",
+"Sesame seeds, poppy seeds or everything seasoning"
+],
+"st": [
+"Mix and knead 10 minutes into a stiff, smooth dough. Rest 1 hour.",
+"Divide into 8. Roll each into a rope and wrap around your hand, sealing the ends by rolling on the counter.",
+"Set on an oiled tray, cover and refrigerate overnight.",
+"Heat the oven to 450°F. Boil a wide pot of water with the malt syrup.",
+"Boil the bagels 1 minute per side. Drain and press the tops into the seeds.",
+"Bake 18 to 22 minutes until deep golden brown."
+],
+"te": [],
+"q": "New York bagels recipe homemade",
+"src": [],
+"nu": [
+280,
+10,
+56,
+2,
+"one bagel"
+],
+"k": [
+"baking",
+"breakfast"
+]
+},
+{
+"id": "muffins",
+"cu": "american",
+"n": "Blueberry muffins",
+"t": "35 min",
+"sv": 12,
+"lv": 1,
+"b": "Bakery-style muffins with tall, sugar-crusted tops. Makes 12.",
+"ing": [
+"2.5 cups flour",
+"1 cup sugar",
+"2.5 tsp baking powder, 1/2 tsp salt",
+"1/2 cup melted butter",
+"2 eggs, 1 cup buttermilk or milk, 2 tsp vanilla",
+"2 cups blueberries, tossed in 1 tbsp flour",
+"Coarse sugar, for the tops"
+],
+"st": [
+"Heat the oven to 425°F and line a 12-cup muffin tin.",
+"Whisk the dry ingredients. Whisk the butter, eggs, buttermilk and vanilla.",
+"Fold wet into dry just until combined; the batter should be thick and lumpy. Fold in the blueberries.",
+"Fill the cups to the top and sprinkle with coarse sugar.",
+"Bake 5 minutes at 425°F, then lower to 375°F and bake 15 to 18 minutes more."
+],
+"te": [],
+"q": "bakery style blueberry muffins",
+"src": [],
+"nu": [
+260,
+4,
+43,
+9,
+"one muffin"
+],
+"k": [
+"baking",
+"breakfast"
+]
+},
+{
+"id": "dinnerrolls",
+"cu": "american",
+"n": "Parker House rolls",
+"t": "3 hr",
+"sv": 12,
+"lv": 2,
+"b": "Soft, buttery pull-apart dinner rolls, folded over a brush of butter. Makes 24.",
+"ing": [
+"4 cups flour",
+"1/4 cup sugar, 2.25 tsp instant yeast, 1.5 tsp salt",
+"1.25 cups warm milk",
+"1 egg",
+"6 tbsp soft butter, plus 4 tbsp melted for brushing",
+"Flaky salt"
+],
+"st": [
+"Knead the dough ingredients 8 minutes until smooth. Rise 1 to 1.5 hours.",
+"Roll 1/2 inch thick and cut into 24 rectangles about 2 by 4 inches.",
+"Brush with melted butter and fold each in half, slightly off-center.",
+"Arrange in rows in a buttered 9 by 13 inch pan, slightly overlapping. Proof 45 minutes.",
+"Bake at 350°F for 20 to 25 minutes until golden. Brush with more butter and sprinkle with salt."
+],
+"te": [],
+"q": "Parker House rolls recipe",
+"src": [],
+"nu": [
+240,
+6,
+36,
+8,
+"2 rolls"
+],
+"k": [
+"baking"
+]
+},
+{
+"id": "noknead",
+"cu": "american",
+"n": "No-knead crusty bread",
+"t": "20 min plus 14 hr rising",
+"sv": 8,
+"lv": 1,
+"b": "A bakery-style round loaf with almost no work: a long, slow rise and a very hot Dutch oven.",
+"ing": [
+"3 cups bread flour",
+"1.5 tsp salt",
+"1/2 tsp instant yeast",
+"1.5 cups cool water"
+],
+"st": [
+"Stir everything into a shaggy, sticky dough. Cover and leave at room temperature 12 to 18 hours until bubbly.",
+"Scrape onto a floured surface, fold the edges into the center and shape a ball. Rest on parchment 1 to 2 hours.",
+"Heat the oven to 450°F with a lidded Dutch oven inside for 30 minutes.",
+"Lower the dough on its parchment into the hot pot and cover. The pot is extremely hot; use thick mitts.",
+"Bake 30 minutes covered, then 12 to 15 minutes uncovered until deep brown. Cool fully on a rack before cutting."
+],
+"te": [],
+"q": "no knead bread Dutch oven",
+"src": [],
+"nu": [
+170,
+6,
+36,
+1,
+"one thick slice"
+],
+"k": [
+"baking"
+]
+},
+{
+"id": "brownies",
+"cu": "american",
+"n": "Fudgy brownies",
+"t": "45 min",
+"sv": 16,
+"lv": 1,
+"b": "Dense, glossy-topped chocolate brownies. Makes 16.",
+"ing": [
+"3/4 cup (1.5 sticks) butter",
+"8 oz bittersweet chocolate, chopped",
+"1.25 cups sugar",
+"3 eggs, 1 tsp vanilla",
+"3/4 cup flour",
+"1/4 cup cocoa powder, 1/2 tsp salt"
+],
+"st": [
+"Heat the oven to 350°F and line an 8-inch square pan with parchment.",
+"Melt the butter and chocolate together. Whisk in the sugar.",
+"Whisk in the eggs and vanilla hard for 1 minute until thick and shiny; this makes the crackly top.",
+"Fold in the flour, cocoa and salt.",
+"Bake 25 to 30 minutes, until a toothpick has moist crumbs. Cool completely before cutting."
+],
+"te": [],
+"q": "fudgy brownies recipe",
+"src": [],
+"nu": [
+250,
+3,
+30,
+14,
+"one brownie"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "cookies",
+"cu": "american",
+"n": "Chocolate chip cookies",
+"t": "30 min plus chilling",
+"sv": 12,
+"lv": 1,
+"b": "Crisp-edged, chewy-centered cookies with brown butter and pools of chocolate. Makes 24.",
+"ing": [
+"1 cup (2 sticks) butter",
+"1 cup packed brown sugar, 1/2 cup white sugar",
+"2 eggs, 2 tsp vanilla",
+"2.5 cups flour",
+"1 tsp baking soda, 1 tsp salt",
+"12 oz dark chocolate, chopped, or chips",
+"Flaky salt"
+],
+"st": [
+"Brown half the butter until nutty, then stir in the rest to melt. Cool 10 minutes.",
+"Whisk in the sugars, then the eggs and vanilla.",
+"Fold in the flour, baking soda and salt, then the chocolate.",
+"Chill at least 1 hour; overnight is better.",
+"Scoop 2-tbsp balls onto lined trays, well apart. Bake at 350°F for 11 to 13 minutes until the edges are golden and the centers look soft. Sprinkle with flaky salt."
+],
+"te": [],
+"q": "best chocolate chip cookies brown butter",
+"src": [],
+"nu": [
+360,
+4,
+48,
+18,
+"2 cookies"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "nycheesecake",
+"cu": "american",
+"n": "New York cheesecake",
+"t": "1 hr 45 min plus overnight chill",
+"sv": 12,
+"lv": 2,
+"b": "Tall, dense and creamy on a graham cracker crust.",
+"ing": [
+"Crust: 2 cups graham cracker crumbs, 1/2 cup melted butter, 2 tbsp sugar",
+"2 lb cream cheese, at room temperature",
+"1.25 cups sugar",
+"1 cup sour cream",
+"4 eggs, at room temperature",
+"2 tsp vanilla, zest of 1 lemon, 2 tbsp flour"
+],
+"st": [
+"Press the crust mixture into a 9-inch springform pan and bake at 350°F for 10 minutes.",
+"Beat the cream cheese and sugar until smooth. Mix in the sour cream, vanilla, zest and flour.",
+"Add the eggs one at a time on low speed, just until blended. Overbeating causes cracks.",
+"Pour onto the crust. Bake at 325°F for 55 to 65 minutes, until the edges are set and the center still wobbles.",
+"Turn off the oven, crack the door and leave 1 hour. Chill overnight before unmolding."
+],
+"te": [
+"custard"
+],
+"q": "New York cheesecake recipe",
+"src": [],
+"nu": [
+540,
+9,
+46,
+36
+],
+"k": [
+"dessert"
+],
+"d": 1
 },
 {
 "id": "shawarma",
@@ -5541,7 +6462,42 @@ window.MISE_DATA = {
 27
 ],
 "k": [
-"dessert",
+"dessert"
+]
+},
+{
+"id": "manakish",
+"cu": "mideast",
+"n": "Manakish za'atar",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 1,
+"b": "Levantine breakfast flatbreads spread with za'atar and olive oil. Makes 6.",
+"ing": [
+"3 cups flour",
+"1 cup warm water",
+"2 tsp instant yeast, 1 tsp salt, 1 tsp sugar",
+"2 tbsp olive oil",
+"Topping: 1/3 cup za'atar mixed with 1/3 cup olive oil",
+"Tomato, cucumber, mint and labneh, to serve"
+],
+"st": [
+"Mix and knead the dough 8 minutes. Rise 1 hour.",
+"Heat the oven to 475°F with a tray inside.",
+"Divide into 6 balls and press each into a 7-inch round with a slightly raised edge.",
+"Spread with the za'atar oil, leaving the edge bare.",
+"Bake on the hot tray 7 to 9 minutes until the edges are golden. Serve warm with vegetables and labneh."
+],
+"te": [],
+"q": "manakish zaatar recipe",
+"src": [],
+"nu": [
+390,
+8,
+50,
+18
+],
+"k": [
 "baking"
 ]
 },
@@ -5701,8 +6657,7 @@ window.MISE_DATA = {
 32
 ],
 "k": [
-"meat",
-"baking"
+"meat"
 ]
 },
 {
@@ -5821,7 +6776,155 @@ window.MISE_DATA = {
 15
 ],
 "k": [
-"dessert",
+"dessert"
+]
+},
+{
+"id": "sodabread",
+"cu": "european",
+"n": "Irish soda bread",
+"t": "50 min",
+"sv": 8,
+"lv": 1,
+"b": "A quick, craggy loaf raised with baking soda and buttermilk. No yeast, no waiting.",
+"ing": [
+"4 cups flour (or half wholemeal)",
+"1 tsp baking soda",
+"1.5 tsp salt",
+"1.75 cups buttermilk"
+],
+"st": [
+"Heat the oven to 425°F.",
+"Whisk the flour, baking soda and salt. Make a well and pour in most of the buttermilk.",
+"Mix with an open hand just until it comes together into a soft, slightly sticky dough. Do not knead.",
+"Shape a round about 1.5 inches thick on a floured tray. Cut a deep cross across the top.",
+"Bake 15 minutes, lower to 400°F and bake 25 to 30 minutes more, until it sounds hollow when tapped underneath."
+],
+"te": [],
+"q": "traditional Irish soda bread",
+"src": [],
+"nu": [
+240,
+8,
+49,
+1
+],
+"k": [
+"baking"
+]
+},
+{
+"id": "pretzels",
+"cu": "european",
+"n": "Soft pretzels",
+"t": "1 hr 45 min",
+"sv": 8,
+"lv": 2,
+"b": "Chewy Bavarian-style pretzels with a deep brown crust from a baking-soda bath. Makes 8.",
+"ing": [
+"4 cups bread flour",
+"1.5 cups warm water",
+"1 tbsp brown sugar, 2 tsp salt, 2.25 tsp instant yeast",
+"2 tbsp soft butter",
+"Bath: 10 cups water, 2/3 cup baking soda",
+"1 egg yolk beaten with water; coarse salt"
+],
+"st": [
+"Knead the dough ingredients 8 minutes until smooth. Rise 1 hour.",
+"Divide into 8. Roll each into a 24-inch rope, form a U, cross the ends twice and press them onto the bottom.",
+"Heat the oven to 450°F. Bring the water and baking soda to a boil; it will foam.",
+"Boil each pretzel 30 seconds, lift out with a slotted spatula and set on oiled parchment.",
+"Brush with yolk, sprinkle with coarse salt and bake 12 to 14 minutes until deep brown."
+],
+"te": [],
+"q": "soft pretzels recipe baking soda bath",
+"src": [],
+"nu": [
+290,
+9,
+54,
+4,
+"one pretzel"
+],
+"k": [
+"baking",
+"street"
+]
+},
+{
+"id": "scones",
+"cu": "european",
+"n": "British scones",
+"t": "30 min",
+"sv": 8,
+"lv": 1,
+"b": "Light, tall scones for splitting and filling with jam and clotted cream. Makes 8.",
+"ing": [
+"3 cups flour",
+"1 tbsp baking powder, 1/2 tsp salt",
+"1/4 cup sugar",
+"6 tbsp cold butter, cubed",
+"1 cup cold milk, plus more for brushing",
+"1 egg",
+"Jam and clotted cream, to serve"
+],
+"st": [
+"Heat the oven to 425°F.",
+"Rub the butter into the flour, baking powder, salt and sugar until it looks like fine crumbs.",
+"Beat the egg into the milk and stir in with a knife just until the dough comes together.",
+"Pat out 1 inch thick on a floured surface. Cut with a 2.5-inch cutter, pressing straight down.",
+"Brush the tops only with milk. Bake 12 to 15 minutes until risen and golden."
+],
+"te": [],
+"q": "classic British scones recipe",
+"src": [],
+"nu": [
+270,
+6,
+43,
+9,
+"one scone, without jam and cream"
+],
+"k": [
+"baking",
+"breakfast"
+]
+},
+{
+"id": "challah",
+"cu": "european",
+"n": "Challah",
+"t": "3 hr 30 min",
+"sv": 12,
+"lv": 2,
+"b": "The braided, egg-rich Jewish Sabbath loaf, soft and slightly sweet.",
+"ing": [
+"4 cups bread flour",
+"1/4 cup sugar or honey",
+"2.25 tsp instant yeast, 1.5 tsp salt",
+"3/4 cup warm water",
+"2 eggs plus 1 yolk",
+"1/4 cup neutral oil",
+"1 egg, beaten; sesame or poppy seeds"
+],
+"st": [
+"Knead the dough ingredients 8 to 10 minutes until smooth and elastic. Rise 1.5 hours.",
+"Divide into 3 or 4 equal pieces and roll each into a 16-inch rope.",
+"Pinch the ropes together at one end and braid, tucking both ends under.",
+"Set on a lined tray, brush with egg and proof 45 to 60 minutes.",
+"Brush again, sprinkle with seeds and bake at 350°F for 30 to 35 minutes until deep golden (190°F inside)."
+],
+"te": [],
+"q": "challah bread recipe braid",
+"src": [],
+"nu": [
+230,
+7,
+38,
+6,
+"one slice"
+],
+"k": [
 "baking"
 ]
 }
@@ -6100,7 +7203,7 @@ window.MISE_DATA = {
 "veg": "Vegetarian",
 "street": "Street food & snacks",
 "sauces": "Sauces & basics",
-"baking": "Baking & pastry",
+"baking": "Baking",
 "dessert": "Desserts"
 }
 };
