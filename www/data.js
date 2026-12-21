@@ -94,6 +94,121 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "seasoning",
+"g": 0,
+"n": "Seasoning and tasting",
+"t": "10 min",
+"why": "Salt, acid, fat and heat are the four dials of flavor. Tasting as you go, and knowing which dial to turn, matters more than any recipe.",
+"steps": [
+"Salt early and in layers: season meat ahead, salt pasta water, and salt vegetables as they cook.",
+"Taste before serving. If it tastes flat, it almost always needs salt first.",
+"If it is salted but still dull, add acid: lemon juice, vinegar or wine, a few drops at a time.",
+"If it tastes harsh or too sharp, round it with fat (butter, olive oil, cream) or a pinch of sugar.",
+"Finish with something fresh: herbs, citrus zest, a thread of good oil or flaky salt."
+],
+"miss": "Seasoning only at the end. Salt added at the table sits on the surface; salt added during cooking seasons the food through.",
+"pr": [
+"tabbouleh",
+"chimichurri",
+"lentilsoup"
+],
+"q": "how to season food salt acid fat taste as you go",
+"src": []
+},
+{
+"id": "brine",
+"g": 0,
+"n": "Brining and marinating",
+"t": "15 min plus resting",
+"why": "Salt changes meat so it holds on to its juices. A dry brine seasons deeply and dries the skin for better browning; a marinade adds flavor to the surface.",
+"steps": [
+"Dry brine: sprinkle about 1/2 tsp kosher salt per pound all over and refrigerate uncovered, 1 hour for chops and up to 24 hours for a whole bird.",
+"Wet brine: dissolve 1/4 cup kosher salt per quart of water, submerge lean meat such as pork chops or turkey, and chill 1 to 12 hours.",
+"Marinades flavor only the outer few millimeters, so slice thin or score the meat.",
+"Limit acidic marinades (citrus, vinegar, yogurt) to a few hours; longer makes the surface mushy.",
+"Pat meat dry before cooking, and never reuse a marinade that touched raw meat unless you boil it."
+],
+"miss": "Brining meat that is already salted. Kosher, enhanced or pre-seasoned poultry will come out too salty.",
+"pr": [
+"pouletroti",
+"jerk",
+"friedchicken",
+"asada"
+],
+"q": "dry brine vs wet brine explained",
+"src": []
+},
+{
+"id": "chicken",
+"g": 0,
+"n": "Breaking down a chicken",
+"t": "15 min",
+"why": "A whole chicken costs less per pound, and cutting it into eight pieces is mostly a matter of finding the joints. You also get a carcass for stock.",
+"steps": [
+"Set the chicken breast side up. Pull a leg away from the body and slice through the skin between them.",
+"Bend the leg back until the hip joint pops out, then cut through the joint. Repeat on the other side.",
+"Find the line of fat between drumstick and thigh and cut straight through that joint.",
+"Pull each wing out and cut through the shoulder joint.",
+"Cut along one side of the breastbone and follow the ribs with the knife tip to free each breast, or cut through the ribs with shears to keep the bone in.",
+"Save the back and wing tips for stock. Wash your hands, knife and board with hot soapy water."
+],
+"miss": "Sawing through bone. If the knife meets resistance, you have missed the joint; wiggle the piece and cut where it bends.",
+"pr": [
+"coq",
+"piquante",
+"arrozconpollo",
+"noodlesoup"
+],
+"q": "how to cut up a whole chicken Jacques Pepin",
+"src": []
+},
+{
+"id": "blanch",
+"g": 0,
+"n": "Blanching and shocking",
+"t": "10 min",
+"why": "A brief boil in very salty water sets the color of green vegetables and cooks them crisp-tender. An ice bath stops the cooking instantly.",
+"steps": [
+"Bring a large pot of water to a rolling boil and salt it until it tastes like the sea.",
+"Prepare a bowl of ice water next to the stove.",
+"Boil the vegetables in small batches so the water keeps boiling: 1 minute for spinach, 2 to 3 for green beans and asparagus, 3 to 4 for broccoli.",
+"Lift them straight into the ice water until cold.",
+"Drain and dry well. Reheat later in butter or oil, or use cold in salads."
+],
+"miss": "Too little water or too many vegetables at once. The boil stalls and the vegetables turn olive green.",
+"pr": [
+"nicoise",
+"pistou",
+"bibimbap",
+"palak"
+],
+"q": "how to blanch and shock vegetables",
+"src": []
+},
+{
+"id": "pickle",
+"g": 0,
+"n": "Quick pickling and curing",
+"t": "15 min",
+"why": "Vinegar, salt and sugar turn raw vegetables into bright, crunchy pickles in under an hour. The same salt-and-sugar idea cures fish.",
+"steps": [
+"Slice the vegetables thinly and evenly: red onion, cucumber, carrot, radish, cabbage or chiles.",
+"Basic brine: 1 cup vinegar, 1 cup water, 1 tbsp sugar and 2 tsp salt, warmed until dissolved.",
+"Pour over the vegetables in a clean jar. Add flavorings such as garlic, peppercorns, dill or oregano.",
+"Ready in 30 minutes; best after a few hours. Keep refrigerated and use within 2 to 3 weeks.",
+"To cure fish, bury it in equal parts salt and sugar and chill 1 to 2 days. Use fish that was commercially frozen."
+],
+"miss": "Treating quick pickles like canned ones. They are not shelf-stable and must stay in the fridge.",
+"pr": [
+"banhmi",
+"cochinita",
+"gravlax",
+"pupusas"
+],
+"q": "quick pickled red onions and vegetables",
+"src": []
+},
+{
 "id": "sear",
 "g": 1,
 "n": "Searing",
@@ -185,6 +300,166 @@ window.MISE_DATA = {
 "src": [
 "kqed"
 ]
+},
+{
+"id": "poach",
+"g": 1,
+"n": "Poaching and simmering",
+"t": "15 min",
+"why": "Gentle heat in liquid keeps delicate foods tender. Knowing the difference between a poach, a simmer and a boil prevents rubbery eggs, tough chicken and cloudy broth.",
+"steps": [
+"Poach at 160 to 180°F: the liquid shivers and only a few small bubbles rise. Use it for eggs, fish and chicken breast.",
+"Simmer at 185 to 205°F: small bubbles break the surface steadily. Use it for stocks, stews, beans and sauces.",
+"Boil at 212°F: big rolling bubbles. Use it for pasta, potatoes and blanching.",
+"For a poached egg, crack a very fresh egg into a cup, slide it into barely simmering water with a splash of vinegar and cook 3 minutes.",
+"Lift out with a slotted spoon and drain on a towel."
+],
+"miss": "Letting it boil. Hard bubbling tears eggs apart, toughens meat and emulsifies fat into stock.",
+"pr": [
+"benedict",
+"lyonnaise",
+"chickenrice",
+"avgolemono"
+],
+"q": "how to poach an egg and simmer vs boil",
+"src": []
+},
+{
+"id": "steam",
+"g": 1,
+"n": "Steaming",
+"t": "15 min",
+"why": "Steam cooks quickly without washing away flavor or adding fat. It keeps vegetables bright, fish moist and dumplings tender.",
+"steps": [
+"Bring 1 to 2 inches of water to a boil in a pot or wok. The water must not touch the food.",
+"Arrange the food in a single layer in a steamer basket, bamboo steamer or on a plate set on a rack.",
+"Cover tightly and keep the water at a steady boil.",
+"Timing: fish fillets 6 to 10 minutes, broccoli 4 to 5, dumplings 8 to 10, sticky rice 20 to 25.",
+"Open the lid away from you; steam burns. Top up with boiling water for long steaming."
+],
+"miss": "Letting the pot boil dry. Check the water level on anything that steams longer than 15 minutes.",
+"pr": [
+"mangorice",
+"gyoza",
+"couscous"
+],
+"q": "how to steam food at home bamboo steamer",
+"src": []
+},
+{
+"id": "fry",
+"g": 1,
+"n": "Deep-frying",
+"t": "20 min",
+"why": "Hot oil drives off surface moisture fast, leaving a crisp shell and a juicy inside. Temperature control is the whole game, and so is safety.",
+"steps": [
+"Use a deep, heavy pot filled no more than one third with a neutral, high-heat oil such as peanut, canola or sunflower.",
+"Clip on a thermometer. Most frying happens at 325 to 375°F.",
+"Dry the food well; water makes oil spit. Lower it in gently, away from you.",
+"Fry in small batches so the temperature does not crash, and let the oil recover between batches.",
+"Drain on a wire rack, not paper, and salt right away.",
+"Never leave hot oil unattended. If it catches fire, turn off the heat and cover the pot with a lid. Never use water."
+],
+"miss": "Overcrowding. The oil temperature drops and the food soaks up grease instead of crisping.",
+"pr": [
+"friedchicken",
+"fishchips",
+"churros",
+"falafel"
+],
+"q": "deep frying at home safely temperature",
+"src": []
+},
+{
+"id": "breading",
+"g": 1,
+"n": "Breading",
+"t": "10 min",
+"why": "Flour, then egg, then crumbs: the standard three-step coating that gives cutlets a crust that stays on.",
+"steps": [
+"Pound or slice the meat to an even thickness and pat it dry. Season it.",
+"Set up three shallow dishes: seasoned flour, beaten egg, and breadcrumbs or panko.",
+"Use one hand for the dry dishes and the other for the egg, so your fingers do not get coated.",
+"Dredge in flour and shake off the excess, dip in egg and let it drip, then coat in crumbs.",
+"Rest on a rack 10 to 15 minutes before frying so the coating sets."
+],
+"miss": "Skipping the flour or leaving the meat wet. The egg slides off and the crust falls away in the pan.",
+"pr": [
+"schnitzel",
+"tonkatsu",
+"kiev",
+"arancini"
+],
+"q": "standard breading procedure flour egg breadcrumbs",
+"src": []
+},
+{
+"id": "grill",
+"g": 1,
+"n": "Grilling and broiling",
+"t": "20 min",
+"why": "Intense radiant heat chars the outside for smoky flavor. A two-zone fire gives you a hot side to sear and a cooler side to finish.",
+"steps": [
+"Heat the grill 10 to 15 minutes, then brush the grates clean and oil them.",
+"Build two zones: coals banked to one side, or one burner on high and another on low.",
+"Pat the food dry and oil it lightly. Sear over direct heat and do not move it until it releases.",
+"Move thicker pieces to the cooler side and close the lid to finish. Use a thermometer.",
+"Rest meat 5 to 10 minutes. A broiler is an upside-down grill: put the rack 4 to 6 inches from the element and watch closely."
+],
+"miss": "Saucing too early. Sugary sauces burn in minutes; brush them on near the end.",
+"pr": [
+"souvlaki",
+"joojeh",
+"asada",
+"suya",
+"satay"
+],
+"q": "two zone grilling technique",
+"src": []
+},
+{
+"id": "bbq",
+"g": 1,
+"n": "Low-and-slow barbecue",
+"t": "6 to 10 hr",
+"why": "Tough, fatty cuts become tender when held at low heat for hours, long enough for collagen to melt into gelatin.",
+"steps": [
+"Choose a cut with fat and connective tissue: pork shoulder, brisket or ribs.",
+"Season generously with a dry rub, ideally the night before.",
+"Cook with indirect heat at 225 to 275°F, in a smoker, a kettle grill with the coals to one side, or an oven.",
+"Expect a stall around 150 to 170°F, when the temperature stops rising for an hour or more. Wait it out, or wrap the meat in foil or butcher paper.",
+"Cook to feel, not just temperature: about 195 to 205°F, when a probe slides in with no resistance.",
+"Rest wrapped for 30 to 60 minutes before pulling or slicing."
+],
+"miss": "Rushing it with high heat. The outside dries before the collagen has time to break down.",
+"pr": [
+"pulledpork",
+"pernil",
+"carnitas"
+],
+"q": "low and slow barbecue basics pork shoulder",
+"src": []
+},
+{
+"id": "confit",
+"g": 1,
+"n": "Confit",
+"t": "3 hr",
+"why": "Cooking slowly submerged in fat, at a temperature well below frying, gives silky, tender results and preserves the food.",
+"steps": [
+"Salt the meat and let it cure in the fridge 12 to 24 hours with herbs and garlic.",
+"Rinse and dry it thoroughly.",
+"Submerge completely in fat (duck fat for duck, olive oil for garlic, tuna or tomatoes).",
+"Cook at 200 to 250°F, with barely a bubble rising, until completely tender: 2 to 3 hours for duck legs, 45 minutes for garlic.",
+"Cool and store in the fat in the fridge. Crisp duck skin in a hot pan before serving."
+],
+"miss": "Letting the fat get hot enough to fry. If it is bubbling hard, the meat will turn dry and stringy. Garlic or vegetables in oil must be refrigerated and used within a week.",
+"pr": [
+"duckconfit",
+"cassoulet"
+],
+"q": "how to confit duck legs garlic confit",
+"src": []
 },
 {
 "id": "stock",
@@ -303,6 +578,32 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "demi",
+"g": 2,
+"n": "Demi-glace",
+"t": "8 hr, or 45 min shortcut",
+"why": "Brown stock reduced until it is glossy, sticky and intensely savory. A spoonful turns a pan sauce into a restaurant sauce, and it is the base for bordelaise, chasseur, Robert and Madeira sauces.",
+"steps": [
+"Roast veal or beef bones and vegetables until deep brown; this color is the flavor.",
+"Simmer with cold water, tomato paste and herbs for 6 to 8 hours, skimming. Strain. This is brown stock.",
+"Classic method: make espagnole by thickening half the stock with brown roux, then combine it with the rest and reduce by half.",
+"Modern method: skip the roux and reduce the brown stock by about three quarters until syrupy.",
+"Test for nappe: it should coat a spoon, and a line drawn with your finger should hold.",
+"Freeze in ice cube trays. One cube enriches a pan sauce for two."
+],
+"miss": "Salting before reducing. The salt concentrates with the sauce, so season only at the end.",
+"pr": [
+"demiglace",
+"quickdemi",
+"bordelaise"
+],
+"q": "how to make demi-glace classic French",
+"src": [
+"cjp",
+"stella"
+]
+},
+{
 "id": "pasta",
 "g": 3,
 "n": "Finishing pasta in the sauce",
@@ -374,30 +675,52 @@ window.MISE_DATA = {
 ]
 },
 {
-"id": "demi",
-"g": 2,
-"n": "Demi-glace",
-"t": "8 hr, or 45 min shortcut",
-"why": "Brown stock reduced until it is glossy, sticky and intensely savory. A spoonful turns a pan sauce into a restaurant sauce, and it is the base for bordelaise, chasseur, Robert and Madeira sauces.",
+"id": "rice",
+"g": 3,
+"n": "Cooking rice",
+"t": "25 min",
+"why": "Fluffy, separate grains come from rinsing, the right amount of water and leaving the lid alone.",
 "steps": [
-"Roast veal or beef bones and vegetables until deep brown; this color is the flavor.",
-"Simmer with cold water, tomato paste and herbs for 6 to 8 hours, skimming. Strain. This is brown stock.",
-"Classic method: make espagnole by thickening half the stock with brown roux, then combine it with the rest and reduce by half.",
-"Modern method: skip the roux and reduce the brown stock by about three quarters until syrupy.",
-"Test for nappe: it should coat a spoon, and a line drawn with your finger should hold.",
-"Freeze in ice cube trays. One cube enriches a pan sauce for two."
+"Rinse the rice in several changes of water until it runs mostly clear, to wash off surface starch.",
+"Absorption method: use about 1.5 cups water per cup of long-grain white rice, 1.25 for jasmine, 2 for brown.",
+"Bring to a boil with a pinch of salt, stir once, cover tightly and turn the heat to low.",
+"Cook 15 to 18 minutes for white rice, 40 to 45 for brown, without lifting the lid.",
+"Rest off the heat, covered, 10 minutes, then fluff with a fork.",
+"For pilaf, toast the rice in fat with aromatics before adding hot stock."
 ],
-"miss": "Salting before reducing. The salt concentrates with the sauce, so season only at the end.",
+"miss": "Lifting the lid and stirring. Steam escapes and stirring makes the rice gluey.",
 "pr": [
-"demiglace",
-"quickdemi",
-"bordelaise"
+"pulao",
+"jollof",
+"tahdig",
+"mujaddara"
 ],
-"q": "how to make demi-glace classic French",
-"src": [
-"cjp",
-"stella"
-]
+"q": "how to cook perfect rice absorption method",
+"src": []
+},
+{
+"id": "beans",
+"g": 3,
+"n": "Cooking dried beans and lentils",
+"t": "1 to 2 hr",
+"why": "Dried beans cost little and taste better than canned, with a rich broth of their own. Lentils need no soaking at all.",
+"steps": [
+"Sort through the beans for stones and rinse them.",
+"Soak in plenty of water 8 hours or overnight, or cover with boiling water for 1 hour. Lentils and split peas need no soak.",
+"Cover with fresh water by 2 inches. Add aromatics such as onion, garlic and bay leaf.",
+"Simmer gently until creamy all the way through, 45 minutes to 2 hours depending on the bean and its age.",
+"Salt once they begin to soften. Add acidic ingredients such as tomato, vinegar or wine only when the beans are tender.",
+"Red kidney beans must be boiled hard for at least 10 minutes to destroy a natural toxin."
+],
+"miss": "Boiling hard the whole time. The skins burst while the centers stay firm.",
+"pr": [
+"redbeans",
+"feijoada",
+"blackbeansoup",
+"dal"
+],
+"q": "how to cook dried beans from scratch",
+"src": []
 },
 {
 "id": "caramel",
@@ -447,6 +770,149 @@ window.MISE_DATA = {
 "src": [
 "stella"
 ]
+},
+{
+"id": "yeast",
+"g": 4,
+"n": "Yeast doughs",
+"t": "3 hr mostly rising",
+"why": "Bread is flour, water, salt and yeast, shaped by time. Kneading builds gluten, and fermentation builds flavor and lift.",
+"steps": [
+"Weigh the ingredients if you can; flour measured by cups varies a lot.",
+"Mix until no dry flour remains, then knead 8 to 10 minutes, or use stretch-and-folds for wet doughs.",
+"Windowpane test: stretch a small piece. If it thins to a translucent sheet without tearing, the gluten is ready.",
+"First rise: cover and leave until doubled, 1 to 2 hours at room temperature or overnight in the fridge for more flavor.",
+"Shape with a tight surface, then proof until a floured fingertip leaves a dent that springs back slowly.",
+"Bake hot. Steam in the first minutes gives crusty loaves their shine and oven spring."
+],
+"miss": "Water that is too hot. Above about 130°F it kills the yeast and the dough will not rise.",
+"pr": [
+"baguette",
+"focaccia",
+"noknead",
+"brioche",
+"pizza"
+],
+"q": "bread baking basics kneading proofing windowpane",
+"src": []
+},
+{
+"id": "pastry",
+"g": 4,
+"n": "Pie and tart pastry",
+"t": "20 min plus chilling",
+"why": "Flaky crust comes from cold fat left in small pieces and as little handling as possible.",
+"steps": [
+"Keep everything cold: butter, water, even the flour on a hot day.",
+"Cut or rub the butter into the flour until the largest pieces are the size of peas.",
+"Add ice water a tablespoon at a time, just until the dough holds together when squeezed.",
+"Shape into a disk, wrap and chill at least 1 hour so the gluten relaxes and the fat firms up.",
+"Roll from the center outward on a floured surface, turning the dough a quarter turn often.",
+"To blind bake, line with parchment, fill with weights and bake at 375°F until set, then remove the weights and bake until golden."
+],
+"miss": "Overworking the dough or adding too much water. Both develop gluten and make the crust tough and prone to shrinking.",
+"pr": [
+"applepie",
+"quiche",
+"lemontart",
+"pecanpie",
+"potpie"
+],
+"q": "how to make flaky pie crust blind bake",
+"src": []
+},
+{
+"id": "laminate",
+"g": 4,
+"n": "Laminated dough",
+"t": "2 days",
+"why": "Croissants and puff pastry get their layers from a slab of butter folded again and again into dough. In the oven the water in the butter turns to steam and pushes the layers apart.",
+"steps": [
+"Make the dough and chill it overnight.",
+"Pound cold butter into a flat, even square that is pliable but not soft.",
+"Enclose the butter completely in the dough.",
+"Roll into a long rectangle and fold in thirds like a letter. That is one turn.",
+"Chill 30 minutes between turns so the butter stays firm. Croissants take 3 turns, classic puff pastry 6.",
+"Cut with a sharp knife straight down so the edges are not sealed, and bake hot."
+],
+"miss": "Warm butter. If it softens and smears into the dough, the layers merge. If the dough resists or the butter feels greasy, chill it and wait.",
+"pr": [
+"croissants",
+"tatin",
+"pasteldenata"
+],
+"q": "lamination croissant dough folds explained",
+"src": []
+},
+{
+"id": "choux",
+"g": 4,
+"n": "Choux pastry",
+"t": "45 min",
+"why": "A cooked paste of water, butter, flour and eggs that puffs into hollow shells with nothing but steam. It makes éclairs, profiteroles, gougères and churros.",
+"steps": [
+"Bring the water, butter and salt to a full boil.",
+"Add the flour all at once and stir hard over the heat 1 to 2 minutes, until the paste pulls from the pan and leaves a film on the bottom.",
+"Cool a few minutes so the eggs do not scramble.",
+"Beat in the eggs one at a time. Stop when the paste is glossy and falls from the spoon in a V shape; you may not need all the egg.",
+"Pipe onto parchment and bake at 425°F for 10 minutes, then 375°F until deep golden and dry.",
+"Pierce each puff to let the steam out."
+],
+"miss": "Opening the oven early or underbaking. Pale puffs collapse as they cool.",
+"pr": [
+"profiteroles",
+"gougeres",
+"churros"
+],
+"q": "pate a choux technique",
+"src": []
+},
+{
+"id": "creaming",
+"g": 4,
+"n": "Mixing cakes and batters",
+"t": "15 min",
+"why": "How you combine the ingredients decides the texture: creaming for tender cakes, gentle stirring for muffins and pancakes.",
+"steps": [
+"Have butter, eggs and milk at room temperature so they blend smoothly.",
+"Creaming method: beat soft butter and sugar 3 to 5 minutes until pale and fluffy. This traps the air that leavens the cake.",
+"Add the eggs one at a time, then alternate the dry ingredients and liquid in three additions.",
+"Muffin method: whisk wet and dry separately, then combine with a few strokes and leave the lumps.",
+"Bake in the center of a fully heated oven.",
+"Test with a toothpick in the middle, and cool in the pan 10 minutes before turning out."
+],
+"miss": "Overmixing once the flour is in. It develops gluten and makes cakes tough and muffins tunneled.",
+"pr": [
+"rumcake",
+"muffins",
+"bananabread",
+"pancakes"
+],
+"q": "creaming method vs muffin method baking",
+"src": []
+},
+{
+"id": "ganache",
+"g": 4,
+"n": "Melting chocolate and ganache",
+"t": "15 min",
+"why": "Chocolate scorches easily and seizes with a drop of water. Ganache, chocolate melted into hot cream, is the base of truffles, glazes and fillings.",
+"steps": [
+"Chop the chocolate finely so it melts evenly.",
+"Melt gently in a bowl over barely simmering water, or in the microwave in 20-second bursts, stirring each time.",
+"Keep water and steam out of the chocolate; even a few drops make it seize into a grainy paste.",
+"For ganache, heat cream until it just steams and pour it over the chopped chocolate. Wait 2 minutes, then stir from the center until glossy.",
+"Ratios by weight: 1 part cream to 1 part dark chocolate for glaze, 1 to 2 for truffles, 2 to 1 for a pourable sauce."
+],
+"miss": "Overheating. Dark chocolate should stay below about 120°F; too hot and it turns thick and dull. If it seizes, stir in hot cream a tablespoon at a time to rescue it as a sauce.",
+"pr": [
+"sacher",
+"profiteroles",
+"mousse",
+"brownies"
+],
+"q": "how to make chocolate ganache ratios",
+"src": []
 }
 ],
 "R": [
@@ -483,7 +949,8 @@ window.MISE_DATA = {
 "te": [
 "sear",
 "braise",
-"pansauce"
+"pansauce",
+"chicken"
 ],
 "q": "coq au vin recipe step by step",
 "src": [
@@ -957,7 +1424,8 @@ window.MISE_DATA = {
 "Spoon into glasses and chill at least 4 hours."
 ],
 "te": [
-"fold"
+"fold",
+"ganache"
 ],
 "q": "classic French chocolate mousse recipe",
 "src": [
@@ -999,7 +1467,8 @@ window.MISE_DATA = {
 "Rest 10 minutes, then invert carefully onto a plate with a rim."
 ],
 "te": [
-"caramel"
+"caramel",
+"laminate"
 ],
 "q": "tarte tatin recipe technique",
 "src": [
@@ -1084,7 +1553,8 @@ window.MISE_DATA = {
 "Bake 12 to 14 minutes until risen with a slight wobble. Serve at once."
 ],
 "te": [
-"fold"
+"fold",
+"ganache"
 ],
 "q": "chocolate souffle recipe technique",
 "src": [
@@ -1124,7 +1594,8 @@ window.MISE_DATA = {
 "Bake 35 to 45 minutes until set at the edges with a slight wobble in the center. Rest 15 minutes before slicing."
 ],
 "te": [
-"custard"
+"custard",
+"pastry"
 ],
 "q": "quiche lorraine recipe blind bake",
 "src": [
@@ -1300,7 +1771,9 @@ window.MISE_DATA = {
 ],
 "te": [
 "braise",
-"sear"
+"sear",
+"confit",
+"beans"
 ],
 "q": "cassoulet recipe traditional",
 "src": [
@@ -1392,7 +1865,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "braise",
-"sear"
+"sear",
+"confit"
 ],
 "q": "duck confit recipe",
 "src": [
@@ -1479,7 +1953,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "emulsion",
-"knife"
+"knife",
+"blanch"
 ],
 "q": "salade nicoise recipe classic",
 "src": [
@@ -1602,7 +2077,9 @@ window.MISE_DATA = {
 "Move the loaves to parchment, slash 3 or 4 times at a shallow angle, slide onto the stone and pour a cup of hot water into the pan for steam.",
 "Bake 22 to 25 minutes until deep golden. Cool on a rack."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "how to make baguettes at home",
 "src": [],
 "nu": [
@@ -1640,7 +2117,9 @@ window.MISE_DATA = {
 "Divide into 8 balls and set in a buttered 9 by 5 inch loaf pan in two rows. Proof 1.5 to 2 hours until puffy.",
 "Brush with egg and bake at 350°F for 35 to 40 minutes until deep brown (190°F inside). Cool before slicing."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "brioche bread recipe",
 "src": [],
 "nu": [
@@ -1678,7 +2157,10 @@ window.MISE_DATA = {
 "Roll to 9 by 36 inches, cut 12 long triangles and roll each up from the base.",
 "Proof 2 hours at cool room temperature until wobbly. Brush with egg and bake at 400°F for 18 to 22 minutes until deep golden."
 ],
-"te": [],
+"te": [
+"yeast",
+"laminate"
+],
 "q": "homemade croissants step by step",
 "src": [],
 "nu": [
@@ -1717,7 +2199,8 @@ window.MISE_DATA = {
 "Bake 10 minutes, lower to 375°F and bake 15 to 20 minutes more until puffed and golden. Do not open the oven early."
 ],
 "te": [
-"mother"
+"mother",
+"choux"
 ],
 "q": "gougeres recipe cheese puffs",
 "src": [],
@@ -1755,7 +2238,8 @@ window.MISE_DATA = {
 "Pour into the shell and bake at 325°F for 8 to 10 minutes to set. Chill at least 2 hours."
 ],
 "te": [
-"custard"
+"custard",
+"pastry"
 ],
 "q": "tarte au citron recipe",
 "src": [],
@@ -1791,7 +2275,10 @@ window.MISE_DATA = {
 "Bake 10 minutes, lower to 375°F and bake 20 to 25 minutes until deep golden and hollow. Pierce each to release steam and cool.",
 "Heat the cream, pour over the chocolate, add the butter and stir smooth. Split the puffs, fill with ice cream and pour over the sauce."
 ],
-"te": [],
+"te": [
+"choux",
+"ganache"
+],
 "q": "profiteroles recipe chocolate sauce",
 "src": [],
 "nu": [
@@ -1834,7 +2321,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "saute",
-"knife"
+"knife",
+"blanch"
 ],
 "q": "soupe au pistou recipe",
 "src": [],
@@ -1877,7 +2365,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "emulsion",
-"eggs"
+"eggs",
+"poach"
 ],
 "q": "salade lyonnaise poached egg",
 "src": [],
@@ -2002,7 +2491,8 @@ window.MISE_DATA = {
 "te": [
 "mother",
 "custard",
-"braise"
+"braise",
+"poach"
 ],
 "q": "blanquette de veau recipe",
 "src": [],
@@ -2043,7 +2533,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "roast",
-"pansauce"
+"pansauce",
+"brine"
 ],
 "q": "French roast chicken poulet roti",
 "src": [],
@@ -2164,7 +2655,8 @@ window.MISE_DATA = {
 "Bake at 425°F for 20 to 25 minutes until the edges are golden. Serve warm or at room temperature."
 ],
 "te": [
-"saute"
+"saute",
+"yeast"
 ],
 "q": "pissaladiere recipe Nice",
 "src": [],
@@ -2203,7 +2695,8 @@ window.MISE_DATA = {
 "te": [
 "custard",
 "fold",
-"caramel"
+"caramel",
+"poach"
 ],
 "q": "ile flottante floating island recipe",
 "src": [],
@@ -2720,7 +3213,8 @@ window.MISE_DATA = {
 "Bake at 375°F for 35 to 40 minutes until bubbling. Rest 20 minutes before cutting."
 ],
 "te": [
-"saute"
+"saute",
+"breading"
 ],
 "q": "eggplant parmigiana authentic Italian recipe",
 "src": [
@@ -2800,7 +3294,9 @@ window.MISE_DATA = {
 "Heat the oven to 450°F. Oil your fingers and press deep dimples all over. Drizzle with the remaining oil and scatter salt and rosemary.",
 "Bake 22 to 25 minutes until deep golden. Lift onto a rack so the bottom stays crisp."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "no knead focaccia recipe",
 "src": [],
 "nu": [
@@ -2837,7 +3333,9 @@ window.MISE_DATA = {
 "Top lightly with tomato, mozzarella and a drizzle of oil.",
 "Bake 6 to 8 minutes until blistered. Add basil after baking."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "Neapolitan pizza margherita home oven",
 "src": [],
 "nu": [
@@ -2876,7 +3374,9 @@ window.MISE_DATA = {
 "Beat the ricotta, sugar and vanilla until smooth and fold in the chocolate.",
 "Pipe into the cooled shells from both ends and dip the ends in pistachios. Serve at once."
 ],
-"te": [],
+"te": [
+"fry"
+],
 "q": "Sicilian cannoli recipe",
 "src": [],
 "nu": [
@@ -3243,7 +3743,9 @@ window.MISE_DATA = {
 "Drain and serve hot."
 ],
 "te": [
-"risotto"
+"risotto",
+"fry",
+"breading"
 ],
 "q": "arancini Sicilian rice balls",
 "src": [],
@@ -3284,7 +3786,8 @@ window.MISE_DATA = {
 "Bake 40 to 45 minutes until the top is cracked and a skewer has moist crumbs. Cool completely and dust with powdered sugar."
 ],
 "te": [
-"fold"
+"fold",
+"ganache"
 ],
 "q": "torta caprese recipe",
 "src": [],
@@ -3325,7 +3828,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "knife",
-"emulsion"
+"emulsion",
+"seasoning"
 ],
 "q": "traditional Greek salad horiatiki",
 "src": [
@@ -3367,7 +3871,8 @@ window.MISE_DATA = {
 "Spread on a plate, make a well and fill it with olive oil and paprika."
 ],
 "te": [
-"emulsion"
+"emulsion",
+"beans"
 ],
 "q": "smooth hummus recipe from scratch",
 "src": [
@@ -3453,7 +3958,8 @@ window.MISE_DATA = {
 "Serve in pita with tzatziki, tomato and onion."
 ],
 "te": [
-"sear"
+"sear",
+"grill"
 ],
 "q": "Greek chicken souvlaki tzatziki recipe",
 "src": [
@@ -3671,7 +4177,8 @@ window.MISE_DATA = {
 "Fry in 350°F oil, a few at a time, 3 to 4 minutes until deep brown. Drain and serve in pita."
 ],
 "te": [
-"mise"
+"mise",
+"fry"
 ],
 "q": "crispy falafel recipe from dried chickpeas",
 "src": [
@@ -3842,7 +4349,9 @@ window.MISE_DATA = {
 "Bake 2 or 3 at a time directly on the hot stone, 3 to 4 minutes, until fully puffed.",
 "Wrap in a towel while warm to keep them soft."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "homemade pita bread that puffs",
 "src": [],
 "nu": [
@@ -3879,7 +4388,9 @@ window.MISE_DATA = {
 "Fry in batches 3 to 4 minutes, turning, until deep golden. Drain. Never leave hot oil unattended.",
 "Pile on a plate, pour over the warm honey and finish with cinnamon and walnuts."
 ],
-"te": [],
+"te": [
+"fry"
+],
 "q": "loukoumades recipe Greek honey puffs",
 "src": [],
 "nu": [
@@ -4196,7 +4707,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "custard",
-"stock"
+"stock",
+"poach"
 ],
 "q": "avgolemono soup recipe",
 "src": [],
@@ -4276,7 +4788,9 @@ window.MISE_DATA = {
 "Spread the filling thinly down the middle, fold up the long edges and pinch the ends into points.",
 "Brush the edges with yolk and bake on the hot tray 12 to 15 minutes until golden and the meat is cooked. Finish with parsley and lemon."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "Turkish pide recipe kiymali",
 "src": [],
 "nu": [
@@ -4542,7 +5056,9 @@ window.MISE_DATA = {
 "Fry in 360°F oil, a few at a time, 1 to 1.5 minutes per side until puffed and golden.",
 "Drain and bury in powdered sugar. Eat hot."
 ],
-"te": [],
+"te": [
+"fry"
+],
 "q": "New Orleans beignets recipe",
 "src": [
 "nola",
@@ -4632,7 +5148,9 @@ window.MISE_DATA = {
 "Mash some beans against the side of the pot to make it creamy. Season and serve over rice with hot sauce."
 ],
 "te": [
-"saute"
+"saute",
+"rice",
+"beans"
 ],
 "q": "red beans and rice New Orleans recipe",
 "src": [
@@ -4810,7 +5328,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "saute",
-"risotto"
+"risotto",
+"rice"
 ],
 "q": "dirty rice recipe Louisiana",
 "src": [
@@ -4945,7 +5464,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "emulsion",
-"mise"
+"mise",
+"fry"
 ],
 "q": "shrimp po boy recipe New Orleans",
 "src": [
@@ -5155,7 +5675,8 @@ window.MISE_DATA = {
 "te": [
 "roux",
 "braise",
-"sear"
+"sear",
+"chicken"
 ],
 "q": "chicken sauce piquante Cajun",
 "src": [],
@@ -5195,7 +5716,10 @@ window.MISE_DATA = {
 "Roll into 1.5-inch balls and coat in flour, egg and breadcrumbs.",
 "Fry at 350°F for 3 to 4 minutes until deep golden. Never leave hot oil unattended. Serve with mustard."
 ],
-"te": [],
+"te": [
+"fry",
+"breading"
+],
 "q": "boudin balls recipe",
 "src": [],
 "nu": [
@@ -5235,7 +5759,8 @@ window.MISE_DATA = {
 "te": [
 "eggs",
 "emulsion",
-"mother"
+"mother",
+"poach"
 ],
 "q": "eggs Sardou recipe",
 "src": [],
@@ -5353,7 +5878,9 @@ window.MISE_DATA = {
 "Drop in tablespoons of batter and fry 2 to 3 minutes per side until deep golden. Never leave hot oil unattended.",
 "Drain and dust heavily with powdered sugar. Eat hot."
 ],
-"te": [],
+"te": [
+"fry"
+],
 "q": "calas rice fritters New Orleans",
 "src": [],
 "nu": [
@@ -5389,7 +5916,9 @@ window.MISE_DATA = {
 "Proof 45 minutes on a lined tray. Bake at 350°F for 25 to 30 minutes until golden.",
 "Cool, pour over the icing and sprinkle with bands of colored sugar. If you hide a trinket inside, tell your guests."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "Mardi Gras king cake recipe",
 "src": [],
 "nu": [
@@ -5427,7 +5956,8 @@ window.MISE_DATA = {
 "Cool completely; it firms up as it cools."
 ],
 "te": [
-"custard"
+"custard",
+"pastry"
 ],
 "q": "Southern sweet potato pie",
 "src": [],
@@ -5590,7 +6120,9 @@ window.MISE_DATA = {
 "Simmer the remaining coconut milk with the cornstarch and 1/4 tsp salt until slightly thick.",
 "Serve the rice with mango, the coconut sauce and sesame seeds."
 ],
-"te": [],
+"te": [
+"steam"
+],
 "q": "Thai mango sticky rice recipe authentic",
 "src": [],
 "nu": [
@@ -5839,7 +6371,9 @@ window.MISE_DATA = {
 "Serve with cabbage, rice, lemon and the sauce."
 ],
 "te": [
-"mise"
+"mise",
+"fry",
+"breading"
 ],
 "q": "tonkatsu recipe Japanese",
 "src": [],
@@ -5880,7 +6414,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "mise",
-"wok"
+"wok",
+"steam"
 ],
 "q": "pan fried gyoza recipe",
 "src": [],
@@ -5925,7 +6460,8 @@ window.MISE_DATA = {
 "te": [
 "mise",
 "wok",
-"knife"
+"knife",
+"blanch"
 ],
 "q": "bibimbap recipe",
 "src": [],
@@ -6004,7 +6540,9 @@ window.MISE_DATA = {
 "Proof 45 to 60 minutes until the dough crests the pan. Brush with milk.",
 "Bake at 350°F for 30 to 35 minutes until golden. Cool before slicing."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "Japanese milk bread shokupan tangzhong",
 "src": [],
 "nu": [
@@ -6079,7 +6617,8 @@ window.MISE_DATA = {
 "Bake at 400°F for 10 minutes, then lower to 350°F for 10 to 12 minutes, until the custard is just set and still wobbles. If it starts to puff, crack the oven door."
 ],
 "te": [
-"custard"
+"custard",
+"pastry"
 ],
 "q": "Hong Kong egg tarts recipe",
 "src": [],
@@ -6280,7 +6819,9 @@ window.MISE_DATA = {
 "Carve the chicken and serve over the rice with cucumber, the sauces and a bowl of broth."
 ],
 "te": [
-"stock"
+"stock",
+"poach",
+"rice"
 ],
 "q": "Hainanese chicken rice recipe",
 "src": [],
@@ -6319,7 +6860,8 @@ window.MISE_DATA = {
 "Fill with pork, drained pickles, cucumber, cilantro and chiles. Add a few drops of Maggi."
 ],
 "te": [
-"sear"
+"sear",
+"pickle"
 ],
 "q": "banh mi sandwich lemongrass pork",
 "src": [],
@@ -6395,7 +6937,8 @@ window.MISE_DATA = {
 "Serve with the peanut sauce, cucumber and onion."
 ],
 "te": [
-"sear"
+"sear",
+"grill"
 ],
 "q": "chicken satay peanut sauce",
 "src": [],
@@ -6438,7 +6981,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "wok",
-"knife"
+"knife",
+"blanch"
 ],
 "q": "japchae Korean glass noodles",
 "src": [],
@@ -6473,7 +7017,9 @@ window.MISE_DATA = {
 "Roll the topping into 12 thin disks and drape one over each bun. Brush with yolk and score a crosshatch pattern.",
 "Bake at 375°F for 15 to 18 minutes until golden. Split and fill with a cold slab of butter, if you like."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "Hong Kong pineapple buns bolo bao",
 "src": [],
 "nu": [
@@ -6513,7 +7059,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "braise",
-"sear"
+"sear",
+"bbq"
 ],
 "q": "carnitas recipe authentic crispy",
 "src": [],
@@ -6556,7 +7103,10 @@ window.MISE_DATA = {
 "Drain and roll in cinnamon sugar.",
 "Heat the cream, pour over the chocolate and stir smooth for dipping."
 ],
-"te": [],
+"te": [
+"fry",
+"choux"
+],
 "q": "churros recipe with chocolate sauce",
 "src": [],
 "nu": [
@@ -6756,7 +7306,9 @@ window.MISE_DATA = {
 "Slice thin across the grain and serve on warm tortillas with onion, cilantro, salsa and lime."
 ],
 "te": [
-"sear"
+"sear",
+"grill",
+"brine"
 ],
 "q": "carne asada tacos recipe",
 "src": [],
@@ -6834,7 +7386,9 @@ window.MISE_DATA = {
 "Score the topping in a shell pattern with a knife, without cutting the dough.",
 "Proof 1 hour until puffy. Bake at 350°F for 18 to 20 minutes until lightly golden underneath."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "conchas Mexican sweet bread recipe",
 "src": [],
 "nu": [
@@ -7061,7 +7615,9 @@ window.MISE_DATA = {
 "Roll or sprinkle with cotija, then chile powder.",
 "Serve with lime and cilantro."
 ],
-"te": [],
+"te": [
+"grill"
+],
 "q": "elote Mexican street corn",
 "src": [],
 "nu": [
@@ -7099,7 +7655,9 @@ window.MISE_DATA = {
 "Drain on a rack and salt lightly.",
 "Warm the tortillas and fill with fish, cabbage, crema and pico. Serve with lime."
 ],
-"te": [],
+"te": [
+"fry"
+],
 "q": "Baja fish tacos beer battered",
 "src": [],
 "nu": [
@@ -7139,7 +7697,9 @@ window.MISE_DATA = {
 "Shred in its juices and serve on tortillas with the pickled onion."
 ],
 "te": [
-"braise"
+"braise",
+"bbq",
+"pickle"
 ],
 "q": "cochinita pibil recipe",
 "src": [],
@@ -7176,7 +7736,9 @@ window.MISE_DATA = {
 "Heat the oven to 450°F with a metal pan on the bottom rack. Slash each roll once lengthwise.",
 "Slide the rolls in and pour a cup of hot water into the pan for steam. Bake 18 to 22 minutes until golden and crisp."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "bolillos Mexican bread rolls",
 "src": [],
 "nu": [
@@ -7374,7 +7936,8 @@ window.MISE_DATA = {
 "Finish with garam masala, amchur and cilantro."
 ],
 "te": [
-"wok"
+"wok",
+"beans"
 ],
 "q": "chana masala recipe",
 "src": [],
@@ -7414,7 +7977,8 @@ window.MISE_DATA = {
 "Pour the sizzling tadka over the dal. Finish with cilantro and lemon."
 ],
 "te": [
-"wok"
+"wok",
+"beans"
 ],
 "q": "dal tadka recipe",
 "src": [],
@@ -7457,7 +8021,8 @@ window.MISE_DATA = {
 "Stir in the spinach and simmer 5 minutes. Add the paneer, cream and methi and heat through."
 ],
 "te": [
-"wok"
+"wok",
+"blanch"
 ],
 "q": "palak paneer recipe",
 "src": [],
@@ -7500,7 +8065,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "saute",
-"wok"
+"wok",
+"rice"
 ],
 "q": "chicken dum biryani recipe",
 "src": [],
@@ -7623,7 +8189,9 @@ window.MISE_DATA = {
 "Cook 1 to 2 minutes until bubbled and charred underneath, flip and cook 1 minute more (or hold the top under a broiler).",
 "Brush with the garlic butter and scatter with cilantro."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "garlic naan recipe skillet",
 "src": [],
 "nu": [
@@ -7699,7 +8267,8 @@ window.MISE_DATA = {
 "Fry slowly at 300 to 325°F for 10 to 12 minutes until golden and blistered. Never leave hot oil unattended. Serve with chutney."
 ],
 "te": [
-"wok"
+"wok",
+"fry"
 ],
 "q": "samosa recipe punjabi",
 "src": [],
@@ -8019,7 +8588,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "wok",
-"risotto"
+"risotto",
+"rice"
 ],
 "q": "vegetable pulao recipe",
 "src": [],
@@ -8060,7 +8630,8 @@ window.MISE_DATA = {
 "Drop into the warm syrup 30 seconds, turn and lift out. Eat warm."
 ],
 "te": [
-"caramel"
+"caramel",
+"fry"
 ],
 "q": "jalebi recipe crispy",
 "src": [],
@@ -8190,7 +8761,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "braise",
-"sear"
+"sear",
+"beans"
 ],
 "q": "feijoada recipe Brazilian",
 "src": [],
@@ -8233,7 +8805,9 @@ window.MISE_DATA = {
 ],
 "te": [
 "roast",
-"sear"
+"sear",
+"grill",
+"brine"
 ],
 "q": "authentic Jamaican jerk chicken",
 "src": [],
@@ -8433,7 +9007,9 @@ window.MISE_DATA = {
 "Fill each with 2 tbsp filling, wet the edge, fold and crimp with a fork or a rope-style pleat.",
 "Brush with egg and bake at 400°F for 20 to 25 minutes until golden."
 ],
-"te": [],
+"te": [
+"pastry"
+],
 "q": "Argentine beef empanadas baked",
 "src": [],
 "nu": [
@@ -8551,7 +9127,8 @@ window.MISE_DATA = {
 "Spoon over grilled steak, chicken, sausage or vegetables. Keeps 3 days."
 ],
 "te": [
-"knife"
+"knife",
+"seasoning"
 ],
 "q": "authentic Argentine chimichurri",
 "src": [],
@@ -8593,7 +9170,8 @@ window.MISE_DATA = {
 "Stir in the vinegar and sugar. Serve over rice with raw onion."
 ],
 "te": [
-"saute"
+"saute",
+"beans"
 ],
 "q": "Cuban black bean soup frijoles negros",
 "src": [],
@@ -8635,7 +9213,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "sear",
-"risotto"
+"risotto",
+"chicken"
 ],
 "q": "arroz con pollo recipe",
 "src": [],
@@ -8675,7 +9254,9 @@ window.MISE_DATA = {
 "Raise the heat to 450°F for 15 to 20 minutes to blister the skin. Rest 20 minutes."
 ],
 "te": [
-"roast"
+"roast",
+"bbq",
+"brine"
 ],
 "q": "pernil Puerto Rican roast pork",
 "src": [],
@@ -8751,7 +9332,9 @@ window.MISE_DATA = {
 "Fry again at 375°F for 2 to 3 minutes until crisp. Never leave hot oil unattended.",
 "Salt at once and serve with the mojo."
 ],
-"te": [],
+"te": [
+"fry"
+],
 "q": "tostones fried plantains",
 "src": [],
 "nu": [
@@ -8787,7 +9370,9 @@ window.MISE_DATA = {
 "Pat gently into a 4-inch disk about 1/2 inch thick.",
 "Cook on a dry or lightly oiled griddle over medium heat 4 to 5 minutes per side until browned in spots. Serve with curtido."
 ],
-"te": [],
+"te": [
+"pickle"
+],
 "q": "pupusas recipe Salvadoran",
 "src": [],
 "nu": [
@@ -8828,7 +9413,8 @@ window.MISE_DATA = {
 "Serve with fried eggs and tortillas."
 ],
 "te": [
-"saute"
+"saute",
+"rice"
 ],
 "q": "gallo pinto Costa Rican",
 "src": [],
@@ -8868,7 +9454,9 @@ window.MISE_DATA = {
 "Fill half of each, fold over and crimp with a fork.",
 "Brush with egg and bake at 375°F for 25 to 30 minutes until golden."
 ],
-"te": [],
+"te": [
+"pastry"
+],
 "q": "Jamaican beef patties recipe",
 "src": [],
 "nu": [
@@ -8909,7 +9497,9 @@ window.MISE_DATA = {
 "Boil the syrup butter, sugar and water 5 minutes; off the heat stir in the rum.",
 "Poke the hot cake all over and pour on half the syrup. After 10 minutes invert and brush with the rest."
 ],
-"te": [],
+"te": [
+"creaming"
+],
 "q": "Caribbean rum cake recipe",
 "src": [],
 "nu": [
@@ -8950,7 +9540,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "saute",
-"risotto"
+"risotto",
+"rice"
 ],
 "q": "Nigerian jollof rice recipe",
 "src": [],
@@ -9080,7 +9671,8 @@ window.MISE_DATA = {
 "Serve with the reserved sauce and fries, rice or salad."
 ],
 "te": [
-"roast"
+"roast",
+"grill"
 ],
 "q": "peri peri chicken recipe",
 "src": [],
@@ -9163,7 +9755,9 @@ window.MISE_DATA = {
 "Heat the sauce ingredients until the butter melts and the sugar dissolves.",
 "Poke holes in the hot pudding and pour over all the sauce. Let it soak 10 minutes and serve warm."
 ],
-"te": [],
+"te": [
+"creaming"
+],
 "q": "malva pudding recipe South African",
 "src": [],
 "nu": [
@@ -9199,7 +9793,8 @@ window.MISE_DATA = {
 "Dust with the reserved rub and serve with onion and tomato."
 ],
 "te": [
-"sear"
+"sear",
+"grill"
 ],
 "q": "Nigerian suya recipe",
 "src": [],
@@ -9314,7 +9909,8 @@ window.MISE_DATA = {
 "Serve with the reserved chermoula and lemon."
 ],
 "te": [
-"sear"
+"sear",
+"grill"
 ],
 "q": "chermoula fish Moroccan",
 "src": [],
@@ -9393,7 +9989,9 @@ window.MISE_DATA = {
 "Pour 2 cups boiling salted water over the couscous with the butter, cover 5 minutes and fluff with a fork.",
 "Mound the couscous, arrange the vegetables on top and ladle over the broth."
 ],
-"te": [],
+"te": [
+"steam"
+],
 "q": "Moroccan couscous seven vegetables",
 "src": [],
 "nu": [
@@ -9435,7 +10033,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "wok",
-"braise"
+"braise",
+"chicken"
 ],
 "q": "Cape Malay chicken curry",
 "src": [],
@@ -9473,7 +10072,8 @@ window.MISE_DATA = {
 "Drop in spoonfuls and fry 4 to 5 minutes, turning, until deep golden. Never leave hot oil unattended."
 ],
 "te": [
-"fold"
+"fold",
+"fry"
 ],
 "q": "akara Nigerian bean fritters",
 "src": [],
@@ -9515,7 +10115,8 @@ window.MISE_DATA = {
 "Season with salt."
 ],
 "te": [
-"saute"
+"saute",
+"beans"
 ],
 "q": "misir wat Ethiopian lentils",
 "src": [],
@@ -9554,7 +10155,9 @@ window.MISE_DATA = {
 "Cover and rise 1 hour until puffy. Prick the tops with a fork.",
 "Bake at 425°F for 20 to 25 minutes until golden and hollow-sounding."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "khobz Moroccan bread recipe",
 "src": [],
 "nu": [
@@ -9591,7 +10194,10 @@ window.MISE_DATA = {
 "Drain on a rack and sprinkle with salt."
 ],
 "te": [
-"sear"
+"sear",
+"fry",
+"breading",
+"brine"
 ],
 "q": "southern buttermilk fried chicken",
 "src": [],
@@ -9628,7 +10234,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "roast",
-"braise"
+"braise",
+"bbq"
 ],
 "q": "oven pulled pork recipe",
 "src": [],
@@ -9752,7 +10359,8 @@ window.MISE_DATA = {
 "Keep warm in a 200°F oven and serve with butter and syrup."
 ],
 "te": [
-"mise"
+"mise",
+"creaming"
 ],
 "q": "fluffy buttermilk pancakes",
 "src": [],
@@ -9793,7 +10401,9 @@ window.MISE_DATA = {
 "Bake at 425°F for 20 minutes, then 375°F for 40 to 50 minutes until the juices bubble thickly through the vents. Cover the edges with foil if they darken.",
 "Cool at least 3 hours so the filling sets before slicing."
 ],
-"te": [],
+"te": [
+"pastry"
+],
 "q": "classic apple pie from scratch",
 "src": [],
 "nu": [
@@ -9904,7 +10514,9 @@ window.MISE_DATA = {
 "Pour into the pan.",
 "Bake 55 to 65 minutes until a toothpick comes out clean. Cool 10 minutes in the pan, then on a rack."
 ],
-"te": [],
+"te": [
+"creaming"
+],
 "q": "best banana bread recipe",
 "src": [],
 "nu": [
@@ -9943,7 +10555,9 @@ window.MISE_DATA = {
 "Bake at 350°F for 22 to 25 minutes until lightly golden. Do not overbake.",
 "Beat the icing and spread it over the warm rolls."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "soft cinnamon rolls recipe",
 "src": [],
 "nu": [
@@ -9981,7 +10595,9 @@ window.MISE_DATA = {
 "Boil the bagels 1 minute per side. Drain and press the tops into the seeds.",
 "Bake 18 to 22 minutes until deep golden brown."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "New York bagels recipe homemade",
 "src": [],
 "nu": [
@@ -10020,7 +10636,9 @@ window.MISE_DATA = {
 "Fill the cups to the top and sprinkle with coarse sugar.",
 "Bake 5 minutes at 425°F, then lower to 375°F and bake 15 to 18 minutes more."
 ],
-"te": [],
+"te": [
+"creaming"
+],
 "q": "bakery style blueberry muffins",
 "src": [],
 "nu": [
@@ -10058,7 +10676,9 @@ window.MISE_DATA = {
 "Arrange in rows in a buttered 9 by 13 inch pan, slightly overlapping. Proof 45 minutes.",
 "Bake at 350°F for 20 to 25 minutes until golden. Brush with more butter and sprinkle with salt."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "Parker House rolls recipe",
 "src": [],
 "nu": [
@@ -10093,7 +10713,9 @@ window.MISE_DATA = {
 "Lower the dough on its parchment into the hot pot and cover. The pot is extremely hot; use thick mitts.",
 "Bake 30 minutes covered, then 12 to 15 minutes uncovered until deep brown. Cool fully on a rack before cutting."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "no knead bread Dutch oven",
 "src": [],
 "nu": [
@@ -10130,7 +10752,9 @@ window.MISE_DATA = {
 "Fold in the flour, cocoa and salt.",
 "Bake 25 to 30 minutes, until a toothpick has moist crumbs. Cool completely before cutting."
 ],
-"te": [],
+"te": [
+"ganache"
+],
 "q": "fudgy brownies recipe",
 "src": [],
 "nu": [
@@ -10169,7 +10793,9 @@ window.MISE_DATA = {
 "Chill at least 1 hour; overnight is better.",
 "Scoop 2-tbsp balls onto lined trays, well apart. Bake at 350°F for 11 to 13 minutes until the edges are golden and the centers look soft. Sprinkle with flaky salt."
 ],
-"te": [],
+"te": [
+"creaming"
+],
 "q": "best chocolate chip cookies brown butter",
 "src": [],
 "nu": [
@@ -10287,7 +10913,8 @@ window.MISE_DATA = {
 "Cool at least 3 hours so the filling sets."
 ],
 "te": [
-"custard"
+"custard",
+"pastry"
 ],
 "q": "classic pecan pie recipe",
 "src": [],
@@ -10528,7 +11155,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "roux",
-"mother"
+"mother",
+"pastry"
 ],
 "q": "chicken pot pie from scratch",
 "src": [],
@@ -10611,7 +11239,8 @@ window.MISE_DATA = {
 "te": [
 "eggs",
 "emulsion",
-"mother"
+"mother",
+"poach"
 ],
 "q": "eggs Benedict hollandaise",
 "src": [],
@@ -10652,7 +11281,8 @@ window.MISE_DATA = {
 "Return the chicken and season with salt, herbs and a squeeze of lemon."
 ],
 "te": [
-"stock"
+"stock",
+"chicken"
 ],
 "q": "homemade chicken noodle soup",
 "src": [],
@@ -10729,7 +11359,8 @@ window.MISE_DATA = {
 "Wrap in warm pita with the vegetables, pickles and sauce."
 ],
 "te": [
-"roast"
+"roast",
+"grill"
 ],
 "q": "chicken shawarma at home",
 "src": [],
@@ -10771,7 +11402,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "knife",
-"emulsion"
+"emulsion",
+"seasoning"
 ],
 "q": "Lebanese tabbouleh recipe",
 "src": [],
@@ -10811,7 +11443,8 @@ window.MISE_DATA = {
 "Serve with rice, grilled tomatoes and a sprinkle of sumac."
 ],
 "te": [
-"sear"
+"sear",
+"grill"
 ],
 "q": "joojeh kabab Persian saffron chicken",
 "src": [],
@@ -10853,7 +11486,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "saute",
-"risotto"
+"risotto",
+"rice"
 ],
 "q": "mujaddara lentils and rice",
 "src": [],
@@ -10928,7 +11562,9 @@ window.MISE_DATA = {
 "Spread with the za'atar oil, leaving the edge bare.",
 "Bake on the hot tray 7 to 9 minutes until the edges are golden. Serve warm with vegetables and labneh."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "manakish zaatar recipe",
 "src": [],
 "nu": [
@@ -11006,7 +11642,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "emulsion",
-"knife"
+"knife",
+"seasoning"
 ],
 "q": "fattoush salad Lebanese",
 "src": [],
@@ -11123,7 +11760,8 @@ window.MISE_DATA = {
 "Serve with a thread of olive oil, pepper and extra lemon."
 ],
 "te": [
-"saute"
+"saute",
+"seasoning"
 ],
 "q": "Middle Eastern red lentil soup",
 "src": [],
@@ -11163,7 +11801,8 @@ window.MISE_DATA = {
 "Serve in flatbread with tahini sauce and sumac onions."
 ],
 "te": [
-"sear"
+"sear",
+"grill"
 ],
 "q": "kofta kebab recipe",
 "src": [],
@@ -11206,7 +11845,8 @@ window.MISE_DATA = {
 ],
 "te": [
 "saute",
-"sear"
+"sear",
+"rice"
 ],
 "q": "sayadieh Lebanese fish and rice",
 "src": [],
@@ -11245,7 +11885,8 @@ window.MISE_DATA = {
 "Set the pot in cold water 1 minute, then invert onto a platter."
 ],
 "te": [
-"risotto"
+"risotto",
+"rice"
 ],
 "q": "Persian tahdig rice recipe",
 "src": [],
@@ -11284,7 +11925,9 @@ window.MISE_DATA = {
 "Spoon into bowls and top with tomato, parsley, onion and the remaining oil.",
 "Serve with eggs and pita."
 ],
-"te": [],
+"te": [
+"beans"
+],
 "q": "ful medames Egyptian fava beans",
 "src": [],
 "nu": [
@@ -11322,7 +11965,9 @@ window.MISE_DATA = {
 "Roll the dough into 6 very thin 10-inch rounds. Spread a thin layer of topping right to the edges.",
 "Bake 5 to 7 minutes until the edges crisp. Squeeze over lemon, add herbs and onion, and roll up."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "lahmacun recipe",
 "src": [],
 "nu": [
@@ -11402,7 +12047,9 @@ window.MISE_DATA = {
 "Drain briefly and serve right away with lemon."
 ],
 "te": [
-"saute"
+"saute",
+"fry",
+"breading"
 ],
 "q": "Wiener schnitzel recipe",
 "src": [],
@@ -11482,7 +12129,8 @@ window.MISE_DATA = {
 "Serve with malt vinegar, lemon and tartar sauce. Never leave hot oil unattended."
 ],
 "te": [
-"mise"
+"mise",
+"fry"
 ],
 "q": "beer battered fish and chips",
 "src": [],
@@ -11712,7 +12360,9 @@ window.MISE_DATA = {
 "Boil each pretzel 30 seconds, lift out with a slotted spatula and set on oiled parchment.",
 "Brush with yolk, sprinkle with coarse salt and bake 12 to 14 minutes until deep brown."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "soft pretzels recipe baking soda bath",
 "src": [],
 "nu": [
@@ -11790,7 +12440,9 @@ window.MISE_DATA = {
 "Set on a lined tray, brush with egg and proof 45 to 60 minutes.",
 "Brush again, sprinkle with seeds and bake at 350°F for 30 to 35 minutes until deep golden (190°F inside)."
 ],
-"te": [],
+"te": [
+"yeast"
+],
 "q": "challah bread recipe braid",
 "src": [],
 "nu": [
@@ -11829,7 +12481,8 @@ window.MISE_DATA = {
 "Bake on the top rack 12 to 16 minutes until the pastry is crisp and the custard has dark blistered spots. Dust with cinnamon."
 ],
 "te": [
-"custard"
+"custard",
+"laminate"
 ],
 "q": "pasteis de nata recipe",
 "src": [],
@@ -11874,7 +12527,8 @@ window.MISE_DATA = {
 "Heat the cream, pour over the chocolate with the butter and stir smooth. Pour over the cake in one go and let it set."
 ],
 "te": [
-"fold"
+"fold",
+"ganache"
 ],
 "q": "Sachertorte recipe original",
 "src": [],
@@ -11959,7 +12613,8 @@ window.MISE_DATA = {
 "Poke holes in the hot pudding and pour over half the sauce. Serve with the rest."
 ],
 "te": [
-"caramel"
+"caramel",
+"creaming"
 ],
 "q": "sticky toffee pudding recipe",
 "src": [],
@@ -12083,7 +12738,10 @@ window.MISE_DATA = {
 "Fry at 340°F for 3 to 4 minutes until golden. Never leave hot oil unattended.",
 "Finish in a 375°F oven 12 to 15 minutes until 165°F. Rest 5 minutes."
 ],
-"te": [],
+"te": [
+"fry",
+"breading"
+],
 "q": "chicken Kiev recipe",
 "src": [],
 "nu": [
@@ -12196,7 +12854,9 @@ window.MISE_DATA = {
 "Whisk the mustard, sugar and vinegar, then the oil in a stream, then the dill. Serve with bread."
 ],
 "te": [
-"emulsion"
+"emulsion",
+"brine",
+"pickle"
 ],
 "q": "gravlax recipe mustard dill sauce",
 "src": [],
@@ -12271,7 +12931,9 @@ window.MISE_DATA = {
 "Pile filling on one half, fold over and crimp the curved edge by folding it over itself in a rope.",
 "Brush with egg, cut a small vent and bake at 400°F for 15 minutes, then at 350°F for 35 to 40 minutes."
 ],
-"te": [],
+"te": [
+"pastry"
+],
 "q": "Cornish pasty traditional recipe",
 "src": [],
 "nu": [
@@ -12618,6 +13280,58 @@ window.MISE_DATA = {
 "mousse",
 "tatin"
 ]
+],
+[
+"Week 6: Seasoning and prep",
+[
+"seasoning",
+"brine",
+"blanch",
+"pickle",
+"chicken"
+],
+[
+"caesar",
+"nicoise",
+"pouletroti"
+]
+],
+[
+"Week 7: Fire, water and oil",
+[
+"poach",
+"steam",
+"fry",
+"breading",
+"grill",
+"bbq",
+"confit"
+],
+[
+"benedict",
+"schnitzel",
+"souvlaki",
+"pulledpork"
+]
+],
+[
+"Week 8: Grains and baking",
+[
+"rice",
+"beans",
+"yeast",
+"pastry",
+"laminate",
+"choux",
+"creaming",
+"ganache"
+],
+[
+"tahdig",
+"focaccia",
+"applepie",
+"profiteroles"
+]
 ]
 ],
 "GROUPS": [
@@ -12625,7 +13339,7 @@ window.MISE_DATA = {
 "Heat",
 "Sauces",
 "Starch and spice",
-"Pastry and desserts"
+"Baking, pastry and desserts"
 ],
 "K": {
 "breakfast": "Breakfast & brunch",
