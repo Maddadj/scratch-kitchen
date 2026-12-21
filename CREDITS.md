@@ -1,5 +1,7 @@
 # Photo credits
 
+Photos are resized and cropped to fit. The lesson videos in `www/video/` also show the lesson and dish photos listed here, cropped, under the same licenses; the drawings in the videos are original.
+
 Every dish photo is a freely licensed image from Wikimedia Commons, cropped and resized to 800 by 600 pixels. Each shows a typical version of the dish, not necessarily this app's exact recipe.
 
 - **Coq au vin**: [Gourmet_coq_au_vin.jpg](https://commons.wikimedia.org/wiki/File:Gourmet_coq_au_vin.jpg) by Beck from East Midlands, United Kingdon, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
