@@ -179,7 +179,7 @@
     if (k === "r") {
       const p = P[id];
       $("#shInner").innerHTML = `<div class="shero">${photo(x)}<div class="tt"><h2 id="shTitle">${esc(x.n)}</h2><div class="meta"><span>${CU[x.cu].n}</span><span>${x.t}</span><span>${LV[x.lv]}</span><span>Serves ${x.sv}</span></div></div></div>
-        <div class="sbody">${p ? `<div class="credit">Photo: <a href="${p.page}" target="_blank" rel="noopener">${esc(p.by || "Wikimedia Commons")}</a>, ${esc(p.lic)}. A typical version of the dish.</div>` : ""}
+        <div class="sbody">${p ? `<div class="credit">Photo: <a href="${p.page}" target="_blank" rel="noopener">${esc(p.by || "Wikimedia Commons")}</a>, ${esc(p.lic)}. ${esc(p.note || "A typical version of the dish.")}</div>` : ""}
           <p class="lead" style="margin-top:12px">${esc(x.b)}</p>${links}
           <div class="cols"><div><div class="stick"><h3>Ingredients</h3><ul class="ing">${x.ing.map((s, i) => `<li><label><input type="checkbox" data-ing="${id}:${i}"${ticks[id + ":" + i] ? " checked" : ""}><span>${esc(s)}</span></label></li>`).join("")}</ul></div></div><div><h3>Method</h3><ol class="steps">${x.st.map((s) => `<li><span>${esc(s)}</span></li>`).join("")}</ol></div></div>
           ${x.nu ? `<h3>Nutrition per serving</h3><div class="nutri"><div><b>${x.nu[0]}</b>calories</div><div><b>${x.nu[1]} g</b>protein</div><div><b>${x.nu[2]} g</b>carbs</div><div><b>${x.nu[3]} g</b>fat</div></div><div class="credit">Estimate for 1 of ${x.sv} servings${x.nu[4] ? ", " + esc(x.nu[4]) : ""}. Actual values vary with ingredients and portion size.</div>` : ""}

@@ -2287,5 +2287,64 @@ window.MISE_PHOTOS = {
 "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Soupe_au_Pistou.jpg",
 "file": "Soupe_au_Pistou.jpg"
+},
+"stjacques": {
+"f": "img/stjacques.jpg",
+"by": "Dr. Bernd Gross",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%9Cberbackene_Jakobsmuschel.JPG",
+"file": "Überbackene_Jakobsmuschel.JPG"
+},
+"plaki": {
+"f": "img/plaki.jpg",
+"by": "adamansel52",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Fish_meal_in_Therma.jpg",
+"file": "Fish_meal_in_Therma.jpg",
+"note": "A similar dish: fish in tomato sauce at a taverna on Ikaria, Greece."
+},
+"piquante": {
+"f": "img/piquante.jpg",
+"by": "Olgatladi2020",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:A_pot_of_chicken_stew_on_the_stove.jpg",
+"file": "A_pot_of_chicken_stew_on_the_stove.jpg",
+"note": "A similar dish: another spicy chicken and tomato stew."
+},
+"kingcake": {
+"f": "img/kingcake.jpg",
+"by": "Infrogmation of New Orleans",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:King_Cake_%2832195932124%29.jpg",
+"file": "King_Cake_(32195932124).jpg"
+},
+"chocoflan": {
+"f": "img/chocoflan.jpg",
+"by": "Obsidian Soul",
+"lic": "CC0",
+"licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Flan_cake_%28Philippines%29.jpg",
+"file": "Flan_cake_(Philippines).jpg",
+"note": "A close cousin: flan on plain sponge. Yours will have a chocolate cake layer."
+},
+"blackbeansoup": {
+"f": "img/blackbeansoup.jpg",
+"by": "newton64",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Black_bean_soup.jpg",
+"file": "Black_bean_soup.jpg"
+},
+"misirwat": {
+"f": "img/misirwat.jpg",
+"by": "Andy Li",
+"lic": "CC0",
+"licurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Misir_Wot_and_Gomen_Besiga_-_Abyssinia%2C_Brighton.jpg",
+"file": "Misir_Wot_and_Gomen_Besiga_-_Abyssinia,_Brighton.jpg"
 }
 };

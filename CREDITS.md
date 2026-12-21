@@ -38,3 +38,298 @@ Photos are resized and cropped to fit. The lesson videos in `www/video/` also sh
 - **Roasting**: [Roast_Pig_1.JPG](https://commons.wikimedia.org/wiki/File:Roast_Pig_1.JPG) by Elias Tomaras, Public domain
 - **Pie and tart pastry**: [Vegan_Meat_Pie_01_Pengo.jpg](https://commons.wikimedia.org/wiki/File:Vegan_Meat_Pie_01_Pengo.jpg) by Pengo, CC BY-SA 3.0
 
+## Dish photos
+
+- **Coq au vin**: [Gourmet_coq_au_vin.jpg](https://commons.wikimedia.org/wiki/File:Gourmet_coq_au_vin.jpg) by Beck from East Midlands, United Kingdon, CC BY 2.0
+- **Boeuf bourguignon**: [Beef_bourguignon_NYT.jpg](https://commons.wikimedia.org/wiki/File:Beef_bourguignon_NYT.jpg) by Slayschips, CC BY-SA 4.0
+- **Classic French omelet**: [FoodOmelete.jpg](https://commons.wikimedia.org/wiki/File:FoodOmelete.jpg) by Renee Comet (photographer), Public domain
+- **French onion soup**: [Soupe_à_l'oignon.jpg](https://commons.wikimedia.org/wiki/File:Soupe_%C3%A0_l%27oignon.jpg) by Ludovic Péron, CC BY-SA 3.0
+- **Ratatouille**: [Ratatouille_home_cooked.jpg](https://commons.wikimedia.org/wiki/File:Ratatouille_home_cooked.jpg) by Jack145945, CC0
+- **Sole meunière**: [Sole_meuniere_(4689490702).jpg](https://commons.wikimedia.org/wiki/File:Sole_meuniere_%284689490702%29.jpg) by Jay Cross from Berkeley, California, US, CC BY 2.0
+- **Steak au poivre**: [Steak_au_poivre_2025.jpg](https://commons.wikimedia.org/wiki/File:Steak_au_poivre_2025.jpg) by Cullen328, CC BY-SA 4.0
+- **Crème brûlée**: [2014_0531_Crème_brûlée_Doi_Mae_Salong_(cropped).jpg](https://commons.wikimedia.org/wiki/File:2014_0531_Cr%C3%A8me_br%C3%BBl%C3%A9e_Doi_Mae_Salong_%28cropped%29.jpg) by Takeaway, CC BY-SA 3.0
+- **Classic demi-glace**: [Côte_de_Porc_Fermière.jpg](https://commons.wikimedia.org/wiki/File:C%C3%B4te_de_Porc_Fermi%C3%A8re.jpg) by Edward Russell, CC BY 2.0
+- **Weeknight demi-glace**: [Demiglace.jpg](https://commons.wikimedia.org/wiki/File:Demiglace.jpg) by Moongroow, CC BY-SA 4.0
+- **Steak with sauce bordelaise**: [Steak_Frites_with_Bordelaise,_July_2020.jpg](https://commons.wikimedia.org/wiki/File:Steak_Frites_with_Bordelaise%2C_July_2020.jpg) by Davidwbaker, GFDL
+- **Chocolate mousse**: [Chocolate_coffee_mousse.jpg](https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg) by Lu from Seattle, USA, CC BY 2.0
+- **Tarte Tatin**: [Franse_tarte_tatin.jpg](https://commons.wikimedia.org/wiki/File:Franse_tarte_tatin.jpg) by Djenghisz, CC BY-SA 3.0
+- **Crêpes Suzette**: [Crépe_Suzette_001.jpg](https://commons.wikimedia.org/wiki/File:Cr%C3%A9pe_Suzette_001.jpg) by Ocdp, CC0
+- **Chocolate soufflé**: [Souffle_au_chocolate.jpg](https://commons.wikimedia.org/wiki/File:Souffle_au_chocolate.jpg) by Alpha from Melbourne, Australia, CC BY-SA 2.0
+- **Quiche Lorraine**: [Quiche.jpg](https://commons.wikimedia.org/wiki/File:Quiche.jpg) by Ghouston, CC0
+- **Gratin dauphinois**: [Gratin_dauphinois.jpg](https://commons.wikimedia.org/wiki/File:Gratin_dauphinois.jpg) by Ludovic Péron, CC BY-SA 3.0
+- **Moules marinières**: [Moules-frites_at_Chez_Leon_in_Brussels.jpg](https://commons.wikimedia.org/wiki/File:Moules-frites_at_Chez_Leon_in_Brussels.jpg) by Edward, CC BY-SA 4.0
+- **Chicken fricassée with mushrooms**: [18-10-20_MG_4656.jpg](https://commons.wikimedia.org/wiki/File:18-10-20_MG_4656.jpg) by ©  Daniela Kloth .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-siz, GFDL 1.2
+- **Cassoulet**: [Bowl_of_cassoulet.JPG](https://commons.wikimedia.org/wiki/File:Bowl_of_cassoulet.JPG) by BrokenSphere, GFDL
+- **Bouillabaisse**: [Bullabessa.jpg](https://commons.wikimedia.org/wiki/File:Bullabessa.jpg) by Slastic, CC BY 3.0
+- **Duck confit**: [Duck_confit_-_the_girl_and_the_fig_-_2021-11-10_-_Sarah_Stierch.jpg](https://commons.wikimedia.org/wiki/File:Duck_confit_-_the_girl_and_the_fig_-_2021-11-10_-_Sarah_Stierch.jpg) by Missvain, CC BY 4.0
+- **Croque monsieur**: [Croque_monsieur.jpg](https://commons.wikimedia.org/wiki/File:Croque_monsieur.jpg) by Michael Brewer, CC BY-SA 2.5
+- **Salade niçoise**: [Nizza-Salat_an_der_F_Mittelmeerküste.JPG](https://commons.wikimedia.org/wiki/File:Nizza-Salat_an_der_F_Mittelmeerk%C3%BCste.JPG) by Wusel007, GFDL
+- **Cherry clafoutis**: [Clafoutis3.jpg](https://commons.wikimedia.org/wiki/File:Clafoutis3.jpg) by Rotem Danzig, Attribution
+- **Madeleines**: [Madeleines_pic.jpg](https://commons.wikimedia.org/wiki/File:Madeleines_pic.jpg) by Ruth, CC BY-SA 4.0
+- **Baguettes**: [Baguettes,_Paris,_France_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:Baguettes%2C_Paris%2C_France_-_panoramio.jpg) by Nick Thweatt, CC BY-SA 3.0
+- **Brioche**: [Brioche.jpg](https://commons.wikimedia.org/wiki/File:Brioche.jpg) by Wikimedia Commons contributor, GFDL
+- **Croissants**: [Croissant-Petr_Kratochvil.jpg](https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg) by Petr Kratochvil, CC0
+- **Gougères**: [Gruyère_Cheese_Gougères.jpg](https://commons.wikimedia.org/wiki/File:Gruy%C3%A8re_Cheese_Goug%C3%A8res.jpg) by Luigi Anzivino, CC BY-SA 2.0
+- **Tarte au citron**: [Lemon_tart_-_star5112.jpg](https://commons.wikimedia.org/wiki/File:Lemon_tart_-_star5112.jpg) by John, CC BY-SA 2.0
+- **Profiteroles**: [Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg](https://commons.wikimedia.org/wiki/File:Paris_2e_-_Rue_Vivienne_-_Restaurant_Le_Vaudeville_-_Profiteroles_au_chocolat.jpg) by Romainbehar, CC0
+- **Soupe au pistou**: [Soupe_au_Pistou.jpg](https://commons.wikimedia.org/wiki/File:Soupe_au_Pistou.jpg) by Fefe0406, CC BY-SA 3.0
+- **Salade lyonnaise**: [Salade_lyonnaise_(9_June_2018).jpg](https://commons.wikimedia.org/wiki/File:Salade_lyonnaise_%289_June_2018%29.jpg) by Kjetil Ree, CC BY-SA 3.0
+- **Sauce béarnaise**: [Béarnaise_sauce_with_Tarragon_garnish.jpeg](https://commons.wikimedia.org/wiki/File:B%C3%A9arnaise_sauce_with_Tarragon_garnish.jpeg) by Alexander Guy, CC BY-SA 4.0
+- **Beurre blanc**: [Bali_Hai_seared_ahi.jpg](https://commons.wikimedia.org/wiki/File:Bali_Hai_seared_ahi.jpg) by Eric Lin from San Francisco, USA, CC BY-SA 2.0
+- **Blanquette de veau**: [Blanquette_de_veau_à_l'ancienne_04.jpg](https://commons.wikimedia.org/wiki/File:Blanquette_de_veau_%C3%A0_l%27ancienne_04.jpg) by Arnaud 25, CC BY-SA 4.0
+- **Poulet rôti**: [Max's_Roasted_Chicken_-_Evan_Swigart.jpg](https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg) by Evan Swigart from Chicago, USA, CC BY 2.0
+- **Coquilles Saint-Jacques**: [Überbackene_Jakobsmuschel.JPG](https://commons.wikimedia.org/wiki/File:%C3%9Cberbackene_Jakobsmuschel.JPG) by Dr. Bernd Gross, CC BY-SA 3.0
+- **Pain perdu**: [FrenchToast.JPG](https://commons.wikimedia.org/wiki/File:FrenchToast.JPG) by Jonathunder, CC BY-SA 3.0
+- **Pissaladière**: [Pissaladière.jpg](https://commons.wikimedia.org/wiki/File:Pissaladi%C3%A8re.jpg) by Cdg83, CC BY-SA 4.0
+- **Île flottante**: [Ujuvad_saarekesed.jpg](https://commons.wikimedia.org/wiki/File:Ujuvad_saarekesed.jpg) by Juhan Harm ., CC BY 2.0
+- **Cacio e pepe**: [Cacio_e_pepe.jpg](https://commons.wikimedia.org/wiki/File:Cacio_e_pepe.jpg) by Popo le Chien, CC BY-SA 3.0
+- **Spaghetti alla carbonara**: [Espaguetis_carbonara.jpg](https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg) by Javier Somoza, CC BY-SA 4.0
+- **Ragù alla bolognese**: [Tagliatelle_al_ragù_(image_modified).jpg](https://commons.wikimedia.org/wiki/File:Tagliatelle_al_rag%C3%B9_%28image_modified%29.jpg) by Ivan Vighetto, GFDL
+- **Penne alla vodka**: [PenneAllaVodka.jpg](https://commons.wikimedia.org/wiki/File:PenneAllaVodka.jpg) by Joseph O'Connell - https://www.flickr.com/photos/joconnell/, CC BY-SA 2.0
+- **Mushroom risotto**: [Risotto_with_speck_and_goat_cheese_(6101067436).jpg](https://commons.wikimedia.org/wiki/File:Risotto_with_speck_and_goat_cheese_%286101067436%29.jpg) by Luca Nebuloni from Milan, Italy, CC BY 2.0
+- **Pesto alla genovese**: [BasilPesto.JPG](https://commons.wikimedia.org/wiki/File:BasilPesto.JPG) by Ɱ, CC BY-SA 3.0
+- **Tiramisù**: [Tiramisu_-_Raffaele_Diomede.jpg](https://commons.wikimedia.org/wiki/File:Tiramisu_-_Raffaele_Diomede.jpg) by Raffaele Diomede from Pordenone, ITALIA, CC BY 2.0
+- **Panna cotta**: [Panna_Cotta_with_cream_and_garnish.jpg](https://commons.wikimedia.org/wiki/File:Panna_Cotta_with_cream_and_garnish.jpg) by hiro, CC BY-SA 2.0
+- **Bucatini all'amatriciana**: [Bucatini_allamatriciana.jpg](https://commons.wikimedia.org/wiki/File:Bucatini_allamatriciana.jpg) by Popo le Chien, CC0
+- **Osso buco alla milanese**: [Ossobuco.jpg](https://commons.wikimedia.org/wiki/File:Ossobuco.jpg) by Mogens Engelund, CC BY-SA 3.0
+- **Chicken piccata**: [Chicken_piccata_dinner_cooking_food.jpg](https://commons.wikimedia.org/wiki/File:Chicken_piccata_dinner_cooking_food.jpg) by Jon Sullivan, Public domain
+- **Eggplant parmigiana**: [Parmigiana_di_melanzane.jpg](https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg) by Schellenberg, CC BY-SA 4.0
+- **Spaghetti aglio e olio**: [Aglio_e_olio.jpg](https://commons.wikimedia.org/wiki/File:Aglio_e_olio.jpg) by Spaghetti_aglio_olio_e_peperoncino_by_matsuyuki_retouched.jpg derivative work: Jbarta ( ta, CC BY-SA 2.0
+- **Focaccia**: [Focaccia_with_Crumb.jpg](https://commons.wikimedia.org/wiki/File:Focaccia_with_Crumb.jpg) by Fred Benenson, CC BY-SA 4.0
+- **Pizza margherita**: [Neapolitan_pizza_at_Trappica_(48701940197).jpg](https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_%2848701940197%29.jpg) by Bex Walton from London, England, CC BY 2.0
+- **Sicilian cannoli**: [Cannoli_siciliani_al_Caffè_Impero,_ad_Alcamo.jpg](https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg) by Ensahequ, CC BY-SA 4.0
+- **Minestrone**: [Minestrone_soup_(5).jpg](https://commons.wikimedia.org/wiki/File:Minestrone_soup_%285%29.jpg) by Daniel Ziegener, CC BY-SA 2.0
+- **Panzanella**: [Italian_Panzanella.jpg](https://commons.wikimedia.org/wiki/File:Italian_Panzanella.jpg) by Heather Katsoulis, CC BY-SA 2.0
+- **Lasagne alla bolognese**: [Lasagne_-_stonesoup.jpg](https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg) by jules / stonesoup, CC BY 2.0
+- **Potato gnocchi with sage butter**: [Gnocchi_di_ricotta_burro_e_salvia.jpg](https://commons.wikimedia.org/wiki/File:Gnocchi_di_ricotta_burro_e_salvia.jpg) by Paoletta S., CC BY 2.0
+- **Linguine alle vongole**: [Spaghetti_vongole_2.jpg](https://commons.wikimedia.org/wiki/File:Spaghetti_vongole_2.jpg) by Popo le Chien, CC BY-SA 4.0
+- **Pasta alla Norma**: [Pasta_alla_Norma_(2563876877).jpg](https://commons.wikimedia.org/wiki/File:Pasta_alla_Norma_%282563876877%29.jpg) by Paoletta S., CC BY 2.0
+- **Spaghetti and meatballs**: [Spaghetti_and_meatballs_1.jpg](https://commons.wikimedia.org/wiki/File:Spaghetti_and_meatballs_1.jpg) by jeffreyw, CC BY 2.0
+- **Risotto alla milanese**: [Risotto_alla_Milanese.JPG](https://commons.wikimedia.org/wiki/File:Risotto_alla_Milanese.JPG) by Number55, CC BY-SA 3.0
+- **Arancini**: [Arancini_002.jpg](https://commons.wikimedia.org/wiki/File:Arancini_002.jpg) by No machine-readable author provided. Gmelfi assumed (based on copyright claims)., Public domain
+- **Torta caprese**: [Torta_caprese_with_confectioner's_sugar_and_chocolate_sauce_(7830104492)_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Torta_caprese_with_confectioner%27s_sugar_and_chocolate_sauce_%287830104492%29_%28cropped%29.jpg) by Fabrizio Pucci, CC BY 2.0
+- **Horiatiki (Greek salad)**: [Greece_Food_Horiatiki.JPG](https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG) by User:Jpatokal, GFDL
+- **Hummus**: [Lebanese_style_hummus.jpg](https://commons.wikimedia.org/wiki/File:Lebanese_style_hummus.jpg) by Beyrouthhh at English Wikipedia, CC BY 3.0
+- **Shakshuka**: [Shakshuka_by_Calliopejen1.jpg](https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg) by Calliopejen1, GFDL
+- **Chicken souvlaki with tzatziki**: [Ελληνικό_Σουβλάκι_-_panoramio.jpg](https://commons.wikimedia.org/wiki/File:%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg) by EntaXoyas, CC BY-SA 3.0
+- **Chicken and shrimp paella**: [01_Paella_Valenciana_original.jpg](https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg) by Jan Harenburg, CC BY-SA 4.0
+- **Baklava**: [Baklava(1).png](https://commons.wikimedia.org/wiki/File:Baklava%281%29.png) by Sakaman, CC BY-SA 4.0
+- **Basque burnt cheesecake**: [San_Sebastian_Cheesecake.jpg](https://commons.wikimedia.org/wiki/File:San_Sebastian_Cheesecake.jpg) by Stolbovsky, CC BY-SA 3.0
+- **Moussaka**: [MussakasMeMelitsanesKePatates01.JPG](https://commons.wikimedia.org/wiki/File:MussakasMeMelitsanesKePatates01.JPG) by Robert Kindermann aka RobertK, CC BY-SA 2.5
+- **Falafel**: [Falafels_2.jpg](https://commons.wikimedia.org/wiki/File:Falafels_2.jpg) by Popo le Chien, CC BY-SA 3.0
+- **Chicken tagine with lemon and olives**: [Tajine-marocain-un-plat-varie-et-sain_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Tajine-marocain-un-plat-varie-et-sain_%28cropped%29.jpg) by BBouchra00, CC BY-SA 4.0
+- **Gambas al ajillo**: [Gambas_al_ajillo.jpg](https://commons.wikimedia.org/wiki/File:Gambas_al_ajillo.jpg) by Javier Lastras from España/Spain, CC BY 2.0
+- **Spanakopita**: [Spanakopita.jpg](https://commons.wikimedia.org/wiki/File:Spanakopita.jpg) by Alpha, CC BY-SA 2.0
+- **Pita bread**: [Pita_Bread.jpg](https://commons.wikimedia.org/wiki/File:Pita_Bread.jpg) by Azure Dragon of the East, CC BY-SA 3.0
+- **Loukoumades**: [Sam'dan_lokma_tatlisi.jpg](https://commons.wikimedia.org/wiki/File:Sam%27dan_lokma_tatlisi.jpg) by elif ayse, CC BY 2.0
+- **Crema catalana**: [Creme_catalane.jpg](https://commons.wikimedia.org/wiki/File:Creme_catalane.jpg) by Popo le Chien, CC0
+- **Gazpacho**: [Gazpacho_Malagueño_con_su_“picaíto”_-_Moreno,_Playa_Burriana_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno%2C_Playa_Burriana_%28cropped%29.jpg) by Haydn Blackey, CC BY-SA 2.0
+- **Tortilla española**: [Tortilla_de_patata_-_San_Sebastián.jpg](https://commons.wikimedia.org/wiki/File:Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg) by Kent Wang, CC BY-SA 2.0
+- **Patatas bravas**: [Patatas_bravas_madrid.jpg](https://commons.wikimedia.org/wiki/File:Patatas_bravas_madrid.jpg) by Krista, CC BY 2.0
+- **Tzatziki**: [Cacik-1.jpg](https://commons.wikimedia.org/wiki/File:Cacik-1.jpg) by Rainer Zenz, GFDL
+- **Romesco sauce**: [Romesco_i_ingredients.jpg](https://commons.wikimedia.org/wiki/File:Romesco_i_ingredients.jpg) by Slastic, Public domain
+- **Psari plaki**: [Fish_meal_in_Therma.jpg](https://commons.wikimedia.org/wiki/File:Fish_meal_in_Therma.jpg) by adamansel52, CC BY 2.0
+- **Avgolemono**: [Avgolemono_soup.jpg](https://commons.wikimedia.org/wiki/File:Avgolemono_soup.jpg) by robin.norwood, CC BY-SA 2.0
+- **Dolmades**: [Speca_te_mbushura_me_mish.JPG](https://commons.wikimedia.org/wiki/File:Speca_te_mbushura_me_mish.JPG) by Violetamyftari, CC BY-SA 3.0
+- **Turkish pide**: [Türkisches_Pide_mit_Hackfleisch_(hier_Sojahack_und_Paprika).jpg](https://commons.wikimedia.org/wiki/File:T%C3%BCrkisches_Pide_mit_Hackfleisch_%28hier_Sojahack_und_Paprika%29.jpg) by HeftigVegan, CC BY-SA 4.0
+- **Galaktoboureko**: [Galaktoboureko.jpg](https://commons.wikimedia.org/wiki/File:Galaktoboureko.jpg) by Badseed, GFDL
+- **Chicken and andouille gumbo**: [Gumbo.JPG](https://commons.wikimedia.org/wiki/File:Gumbo.JPG) by Amadscientist, CC BY-SA 3.0
+- **Shrimp étouffée**: [Crawfish_etouffee.jpg](https://commons.wikimedia.org/wiki/File:Crawfish_etouffee.jpg) by jeffreyw, CC BY 2.0
+- **Lobster Newberg**: [Lobster_Newburg.jpg](https://commons.wikimedia.org/wiki/File:Lobster_Newburg.jpg) by stu_spivack, CC0
+- **Bananas Foster**: [Brennan's_Bananas_Foster_-_2011.jpg](https://commons.wikimedia.org/wiki/File:Brennan%27s_Bananas_Foster_-_2011.jpg) by Kimberly Vardeman, CC BY 2.0
+- **New Orleans beignets**: [Beignet_good_for_mouth.jpg](https://commons.wikimedia.org/wiki/File:Beignet_good_for_mouth.jpg) by Zoe from Seattle, USA, CC BY 2.0
+- **Creole jambalaya**: [Homemade_Jambalaya.JPG](https://commons.wikimedia.org/wiki/File:Homemade_Jambalaya.JPG) by Amadscientist, CC BY-SA 3.0
+- **Red beans and rice**: [Red_beans.jpg](https://commons.wikimedia.org/wiki/File:Red_beans.jpg) by Will7777 at en.wikipedia, Public domain
+- **Shrimp and grits**: [Shrimp_and_grits_at_the_Green_Goddess.jpg](https://commons.wikimedia.org/wiki/File:Shrimp_and_grits_at_the_Green_Goddess.jpg) by Jason Riedy, CC BY 2.0
+- **Shrimp Creole**: [Shrimp_creole.jpg](https://commons.wikimedia.org/wiki/File:Shrimp_creole.jpg) by Scott, Public domain
+- **Bread pudding with bourbon sauce**: [Rew13c05-745a_Bread_Pudding.JPG](https://commons.wikimedia.org/wiki/File:Rew13c05-745a_Bread_Pudding.JPG) by Roly Williams, CC BY-SA 3.0
+- **Dirty rice**: [Pork_chop_and_dirty_rice.jpg](https://commons.wikimedia.org/wiki/File:Pork_chop_and_dirty_rice.jpg) by Kent Wang, CC BY-SA 2.0
+- **Grillades and grits**: [GreenGoddessGritsGrillades.JPG](https://commons.wikimedia.org/wiki/File:GreenGoddessGritsGrillades.JPG) by Infrogmation of New Orleans, GFDL 1.2
+- **Oysters Rockefeller**: [Oysters_Rockefeller_at_Galatoires.jpg](https://commons.wikimedia.org/wiki/File:Oysters_Rockefeller_at_Galatoires.jpg) by David Veksler, CC BY-SA 2.0
+- **Fried shrimp po' boy**: [Shrimppoboy.jpg](https://commons.wikimedia.org/wiki/File:Shrimppoboy.jpg) by The original uploader was Perlow at English Wikipedia ., Public domain
+- **Maque choux**: [Maque_choux_and_zesty_dill_mashed_potatoes.jpg](https://commons.wikimedia.org/wiki/File:Maque_choux_and_zesty_dill_mashed_potatoes.jpg) by Craig Dugas from Bozeman, Montana,   United States, CC BY-SA 2.0
+- **Pecan pralines**: [Lemon_Pralines,_New_Orleans.jpg](https://commons.wikimedia.org/wiki/File:Lemon_Pralines%2C_New_Orleans.jpg) by edenpictures, CC BY 2.0
+- **Shrimp bisque**: [Lobster_bisque.jpg](https://commons.wikimedia.org/wiki/File:Lobster_bisque.jpg) by Wikimedia Commons contributor, CC BY-SA 2.0
+- **Blackened redfish**: [The_Food_at_Davids_Kitchen_090.jpg](https://commons.wikimedia.org/wiki/File:The_Food_at_Davids_Kitchen_090.jpg) by David Reber from Kansas City, USA, CC BY-SA 2.0
+- **Chicken sauce piquante**: [A_pot_of_chicken_stew_on_the_stove.jpg](https://commons.wikimedia.org/wiki/File:A_pot_of_chicken_stew_on_the_stove.jpg) by Olgatladi2020, CC BY-SA 4.0
+- **Boudin balls**: [Boudin_Balls.jpg](https://commons.wikimedia.org/wiki/File:Boudin_Balls.jpg) by Sphilbrick, CC BY-SA 4.0
+- **Eggs Sardou**: [Eggs_Sardou_Red_Dog_Diner.jpg](https://commons.wikimedia.org/wiki/File:Eggs_Sardou_Red_Dog_Diner.jpg) by Guinnevere Courvoisier, CC BY-SA 4.0
+- **Creole rémoulade**: [Remoulade_frisch.jpg](https://commons.wikimedia.org/wiki/File:Remoulade_frisch.jpg) by Alupus, CC BY-SA 3.0
+- **Creole potato salad**: [Potato_salad_(1).jpg](https://commons.wikimedia.org/wiki/File:Potato_salad_%281%29.jpg) by SajjadF, CC BY-SA 3.0
+- **Calas**: [Elizabeths_6Ap2015_Bel_Calas.jpg](https://commons.wikimedia.org/wiki/File:Elizabeths_6Ap2015_Bel_Calas.jpg) by Infrogmation of New Orleans, CC BY 2.0
+- **King cake**: [King_Cake_(32195932124).jpg](https://commons.wikimedia.org/wiki/File:King_Cake_%2832195932124%29.jpg) by Infrogmation of New Orleans, CC BY 2.0
+- **Sweet potato pie**: [Sweet_Potato_Pie_(26196501606).jpg](https://commons.wikimedia.org/wiki/File:Sweet_Potato_Pie_%2826196501606%29.jpg) by Stephanie Clifford from Arlington, VA, USA, CC BY 2.0
+- **Chicken teriyaki**: [Chicken_teriyaki.jpg](https://commons.wikimedia.org/wiki/File:Chicken_teriyaki.jpg) by Flickr.com user "Blue Lotus", CC BY 2.0
+- **Egg fried rice**: [Koh_Mak,_Thailand,_Fried_rice_with_seafood,_Thai_fried_rice.jpg](https://commons.wikimedia.org/wiki/File:Koh_Mak%2C_Thailand%2C_Fried_rice_with_seafood%2C_Thai_fried_rice.jpg) by Vyacheslav Argenberg, CC BY 4.0
+- **Thai green curry with chicken**: [Thai_green_chicken_curry_and_roti.jpg](https://commons.wikimedia.org/wiki/File:Thai_green_chicken_curry_and_roti.jpg) by Takeaway, CC BY-SA 3.0
+- **Mango sticky rice**: [Mango_sticy_rice_(3859549574).jpg](https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_%283859549574%29.jpg) by Dennis Wong from Hong Kong, Hong Kong, CC BY 2.0
+- **Pad Thai**: [Phat_Thai_kung_Chang_Khien_street_stall.jpg](https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg) by Takeaway, CC BY-SA 3.0
+- **Mapo tofu**: [Chen_Mapo_Tofu.jpg](https://commons.wikimedia.org/wiki/File:Chen_Mapo_Tofu.jpg) by ZhengZhou, CC BY-SA 4.0
+- **Beef bulgogi**: [Bulgogi_2.jpg](https://commons.wikimedia.org/wiki/File:Bulgogi_2.jpg) by 국립국어원, CC BY-SA 2.0 kr
+- **Chicken pho (phở gà)**: [Chicken_Pho,_Pho_21,_Montparnasse,_Paris_001.jpg](https://commons.wikimedia.org/wiki/File:Chicken_Pho%2C_Pho_21%2C_Montparnasse%2C_Paris_001.jpg) by Guilhem Vellut from Paris, France, CC BY 2.0
+- **Kung pao chicken**: [Kung-pao-shanghai.jpg](https://commons.wikimedia.org/wiki/File:Kung-pao-shanghai.jpg) by Steven G. Johnson, CC BY-SA 3.0
+- **Tonkatsu**: [Nagoya_20210305-04.jpg](https://commons.wikimedia.org/wiki/File:Nagoya_20210305-04.jpg) by 円周率３パーセント, CC BY-SA 4.0
+- **Pan-fried gyoza**: [台灣南投草屯水餃Nantou,_Taiwan_Caotun_dumplings.jpg](https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou%2C_Taiwan_Caotun_dumplings.jpg) by Yeepunchmen, CC BY-SA 4.0
+- **Bibimbap**: [Dolsot-bibimbap.jpg](https://commons.wikimedia.org/wiki/File:Dolsot-bibimbap.jpg) by Sous Chef, CC BY 2.0
+- **Shoyu ramen**: [Shoyu_Ramen（Tokyo_Ramen）_-_01.jpg](https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg) by Quercus acuta, CC BY-SA 4.0
+- **Japanese milk bread**: [Shokupan.jpg](https://commons.wikimedia.org/wiki/File:Shokupan.jpg) by 午後紅茶, GFDL
+- **Strawberry daifuku mochi**: [Daifuku_1.jpg](https://commons.wikimedia.org/wiki/File:Daifuku_1.jpg) by No machine-readable author provided. Lyzzy assumed (based on copyright claims)., GFDL
+- **Hong Kong egg tarts**: [HK_SSP_長沙灣_Cheung_Sha_Wan_深盛路_Sham_Shing_Road_泓景滙商場_Banyan_Mall_shop_蛋撻王_King_Bakery_Studio_December_2019_SS2_egg_tarts.jpg](https://commons.wikimedia.org/wiki/File:HK_SSP_%E9%95%B7%E6%B2%99%E7%81%A3_Cheung_Sha_Wan_%E6%B7%B1%E7%9B%9B%E8%B7%AF_Sham_Shing_Road_%E6%B3%93%E6%99%AF%E6%BB%99%E5%95%86%E5%A0%B4_Banyan_Mall_shop_%E8%9B%8B%E6%92%BB%E7%8E%8B_King_Bakery_Studio_December_2019_SS2_egg_tarts.jpg) by LNAM Haoi, CC BY-SA 4.0
+- **Dan dan noodles**: [Dan-dan_noodles,_Shanghai.jpg](https://commons.wikimedia.org/wiki/File:Dan-dan_noodles%2C_Shanghai.jpg) by Steven G. Johnson, CC BY-SA 3.0
+- **Tom yum goong**: [Tom_yam_kung_maenam.jpg](https://commons.wikimedia.org/wiki/File:Tom_yam_kung_maenam.jpg) by Takeaway, CC BY-SA 3.0
+- **Som tam**: [Papaya_Salad.jpg](https://commons.wikimedia.org/wiki/File:Papaya_Salad.jpg) by Raul, CC BY-SA 2.0
+- **Pad see ew**: [Pad_see_ew.jpg](https://commons.wikimedia.org/wiki/File:Pad_see_ew.jpg) by stu_spivack, CC BY-SA 2.0
+- **Hainanese chicken rice**: [Hainanese_Chicken_Rice.jpg](https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice.jpg) by No machine-readable author provided. Terence assumed (based on copyright claims)., GFDL
+- **Bánh mì**: [Bánh_mì_thịt_nướng.png](https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png) by nsaum75 ¡שיחת! ‎, CC BY-SA 3.0
+- **Chicken congee**: [Chinese_rice_congee.jpg](https://commons.wikimedia.org/wiki/File:Chinese_rice_congee.jpg) by Daiju Azuma, CC BY-SA 2.5
+- **Chicken satay**: [Sate_Udang.JPG](https://commons.wikimedia.org/wiki/File:Sate_Udang.JPG) by Gunawan Kartapranata, CC BY-SA 4.0
+- **Japchae**: [Polish_Korean_Cuisine_and_Culture_Exchanges_Gradmother’s_Recipes_05.jpg](https://commons.wikimedia.org/wiki/File:Polish_Korean_Cuisine_and_Culture_Exchanges_Gradmother%E2%80%99s_Recipes_05.jpg) by korea.net, CC BY-SA 2.0
+- **Hong Kong pineapple buns**: [Pineapple_buns.jpg](https://commons.wikimedia.org/wiki/File:Pineapple_buns.jpg) by Party Lin, CC BY 2.0
+- **Carnitas tacos**: [Carnitas.jpg](https://commons.wikimedia.org/wiki/File:Carnitas.jpg) by Mike McCune, CC BY 2.0
+- **Churros with chocolate**: [Chocolate_con_churros_(27343655726).jpg](https://commons.wikimedia.org/wiki/File:Chocolate_con_churros_%2827343655726%29.jpg) by Joy, CC BY 2.0
+- **Chicken tinga tostadas**: [Tinga_de_pollo.JPG](https://commons.wikimedia.org/wiki/File:Tinga_de_pollo.JPG) by Axochilt, CC BY-SA 4.0
+- **Pozole rojo**: [Pozole.jpg](https://commons.wikimedia.org/wiki/File:Pozole.jpg) by Meutia Chaerani / Indradi Soemardjan http://www.indrani.net, GFDL
+- **Guacamole**: [Guacamole_IMGP1271.jpg](https://commons.wikimedia.org/wiki/File:Guacamole_IMGP1271.jpg) by Nikodem Nijaki, CC BY-SA 3.0
+- **Enchiladas verdes**: [Enchilada_Rice_Beans.jpg](https://commons.wikimedia.org/wiki/File:Enchilada_Rice_Beans.jpg) by Jon Sullivan, Public domain
+- **Carne asada tacos**: [Carne_asada_(4472586086).jpg](https://commons.wikimedia.org/wiki/File:Carne_asada_%284472586086%29.jpg) by Daniel R. Blume from Toledo, Ohio, USA, CC BY-SA 2.0
+- **Pastel de tres leches**: [Pastel_de_Tres_Leches.jpg](https://commons.wikimedia.org/wiki/File:Pastel_de_Tres_Leches.jpg) by @joefoodie, CC BY 2.0
+- **Conchas**: [Concha_(pan_dulce_mexicano)_02.JPG](https://commons.wikimedia.org/wiki/File:Concha_%28pan_dulce_mexicano%29_02.JPG) by ProtoplasmaKid, CC BY-SA 4.0
+- **Arroz con leche**: [Kheer_with_condensed_milk..JPG](https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG) by Shivangisj, CC BY-SA 4.0
+- **Salsa verde**: [Salsa_verde.jpg](https://commons.wikimedia.org/wiki/File:Salsa_verde.jpg) by stu_spivack, CC BY-SA 2.0
+- **Chilaquiles rojos**: [Chilaquiles_at_the_Grand_Cantina,_Windsor,_Ontario,_2025-09-01_04.jpg](https://commons.wikimedia.org/wiki/File:Chilaquiles_at_the_Grand_Cantina%2C_Windsor%2C_Ontario%2C_2025-09-01_04.jpg) by Chris Woodrich, CC BY-SA 4.0
+- **Huevos rancheros**: [Mmm...huevos_rancheros.jpg](https://commons.wikimedia.org/wiki/File:Mmm...huevos_rancheros.jpg) by jeffreyw, CC BY 2.0
+- **Sopa de tortilla**: [Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg](https://commons.wikimedia.org/wiki/File:Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg) by Elizabethcasasola, CC BY-SA 4.0
+- **Elote**: [Mexican_elote.jpg](https://commons.wikimedia.org/wiki/File:Mexican_elote.jpg) by David Zarco, CC BY-SA 4.0
+- **Baja fish tacos**: [05_Fish_Tacos_-_Mesa_Coyoacan.jpg](https://commons.wikimedia.org/wiki/File:05_Fish_Tacos_-_Mesa_Coyoacan.jpg) by jasonlam, CC BY-SA 2.0
+- **Cochinita pibil**: [Cochinita_pibil_2.jpg](https://commons.wikimedia.org/wiki/File:Cochinita_pibil_2.jpg) by Popo le Chien, CC BY-SA 3.0
+- **Bolillos**: [Bolillos_rolls.JPG](https://commons.wikimedia.org/wiki/File:Bolillos_rolls.JPG) by Glane23, CC BY-SA 3.0
+- **Caesar salad**: [Caesar_salad_(2).jpg](https://commons.wikimedia.org/wiki/File:Caesar_salad_%282%29.jpg) by Geoff Peters from Vancouver, BC, Canada, CC BY 2.0
+- **Chocoflan**: [Flan_cake_(Philippines).jpg](https://commons.wikimedia.org/wiki/File:Flan_cake_%28Philippines%29.jpg) by Obsidian Soul, CC0
+- **Butter chicken**: [2020-02-22_20_57_16_Butter_chicken_in_tomato_sauce_with_fenugreek_at_Karma_Modern_Indian_in_Washington,_D.C.jpg](https://commons.wikimedia.org/wiki/File:2020-02-22_20_57_16_Butter_chicken_in_tomato_sauce_with_fenugreek_at_Karma_Modern_Indian_in_Washington%2C_D.C.jpg) by Famartin, CC BY-SA 4.0
+- **Kheer (rice pudding)**: [Kheer.jpg](https://commons.wikimedia.org/wiki/File:Kheer.jpg) by stu spivack, CC BY-SA 2.0
+- **Chana masala**: [Chana_masala.jpg](https://commons.wikimedia.org/wiki/File:Chana_masala.jpg) by Simon Law (sfllaw) from Montréal , QC , Canada, CC BY-SA 2.0
+- **Dal tadka**: [3_types_of_lentil.png](https://commons.wikimedia.org/wiki/File:3_types_of_lentil.png) by User:Justinc, CC BY-SA 2.5
+- **Palak paneer**: [Palakpaneer_Rayagada_Odisha_0009.jpg](https://commons.wikimedia.org/wiki/File:Palakpaneer_Rayagada_Odisha_0009.jpg) by Lopanayak, CC BY-SA 4.0
+- **Chicken biryani**: [Chicken_biryani_02-06-2015_(India).jpg](https://commons.wikimedia.org/wiki/File:Chicken_biryani_02-06-2015_%28India%29.jpg) by Shivani shipra, CC BY-SA 4.0
+- **Lamb rogan josh**: [Rogan_Josh_Kashmiri.jpg](https://commons.wikimedia.org/wiki/File:Rogan_Josh_Kashmiri.jpg) by Spice Eats, CC BY 3.0
+- **Gulab jamun**: [Gulab-jamun-wallpaper-1.jpg](https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg) by Sapra5379, CC BY-SA 4.0
+- **Garlic naan**: [Annapurna_Naan.jpg](https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg) by snowpea&bokchoi, CC BY 2.0
+- **Gajar ka halwa**: [Cuisine_(268)_44.jpg](https://commons.wikimedia.org/wiki/File:Cuisine_%28268%29_44.jpg) by AmanAgrahari01, CC BY-SA 4.0
+- **Samosas**: [Samosas,_snack_food_at_Wikipedia's_16th_Birthday_celebration_in_Chittagong_(01).jpg](https://commons.wikimedia.org/wiki/File:Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg) by .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;fo, Attribution
+- **Chicken tikka masala**: [Chicken_tikka_masala_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Chicken_tikka_masala_%28cropped%29.jpg) by Michael Hays, CC BY 2.0
+- **Sambar**: [Pumpkin_sambar.JPG](https://commons.wikimedia.org/wiki/File:Pumpkin_sambar.JPG) by Kalaiselvi Murugesan, CC BY-SA 4.0
+- **Masala dosa**: [Masala_Dosa_2023.jpg](https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg) by Yakshitha, CC BY-SA 4.0
+- **Cucumber raita**: [Cucumber-raita.jpg](https://commons.wikimedia.org/wiki/File:Cucumber-raita.jpg) by Sonia Goyal, CC BY-SA 2.0
+- **Mint-cilantro chutney**: [Chutneykarnataka.jpg](https://commons.wikimedia.org/wiki/File:Chutneykarnataka.jpg) by Charles Haynes, CC BY-SA 2.0
+- **Kachumber**: [Kachumber_Salad.JPG](https://commons.wikimedia.org/wiki/File:Kachumber_Salad.JPG) by Miansari66, CC0
+- **Goan fish curry**: [Ilish_fish_curry_in_Bangladesh_.jpg](https://commons.wikimedia.org/wiki/File:Ilish_fish_curry_in_Bangladesh_.jpg) by Ferdous, CC BY-SA 4.0
+- **Vegetable pulao**: [Afghan_Palo.jpg](https://commons.wikimedia.org/wiki/File:Afghan_Palo.jpg) by Jost Wagner, CC BY-SA 1.0
+- **Jalebi**: [Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(86).jpg](https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%2886%29.jpg) by Gpkp, CC BY-SA 4.0
+- **Peruvian ceviche**: [Cebiche_de_corvina.JPG](https://commons.wikimedia.org/wiki/File:Cebiche_de_corvina.JPG) by Picanteria karol, CC BY-SA 4.0
+- **Lomo saltado**: [Lomo_Saltado_-_Lima,_Peru_Miraflores_(Tiendecita_Blanca).jpg](https://commons.wikimedia.org/wiki/File:Lomo_Saltado_-_Lima%2C_Peru_Miraflores_%28Tiendecita_Blanca%29.jpg) by Chasqui (Luis Tamayo), CC BY-SA 2.0
+- **Feijoada**: [Feijoada_à_transmontada.jpg](https://commons.wikimedia.org/wiki/File:Feijoada_%C3%A0_transmontada.jpg) by Adrião, GFDL
+- **Jamaican jerk chicken**: [BBQJerk_Chicken.jpg](https://commons.wikimedia.org/wiki/File:BBQJerk_Chicken.jpg) by OUTography.com from Gilbert, AZ, USA, CC BY 2.0
+- **Ropa vieja**: [RealRopaVieja.jpg](https://commons.wikimedia.org/wiki/File:RealRopaVieja.jpg) by TGrey89, CC0
+- **Arepas reina pepiada**: [Arepitas_Food_Macro.jpg](https://commons.wikimedia.org/wiki/File:Arepitas_Food_Macro.jpg) by Steven Depolo from Grand Rapids, MI, USA, CC BY 2.0
+- **Flan de leche**: [Cremecaramel.jpg](https://commons.wikimedia.org/wiki/File:Cremecaramel.jpg) by Popo le Chien, CC BY-SA 3.0
+- **Pão de queijo**: [Cheesebread.jpg](https://commons.wikimedia.org/wiki/File:Cheesebread.jpg) by Murilo manzini, CC BY-SA 4.0
+- **Baked beef empanadas**: [Tapa_de_empanadillitas.JPG](https://commons.wikimedia.org/wiki/File:Tapa_de_empanadillitas.JPG) by Tamorlan, CC BY 3.0
+- **Alfajores**: [AlfajoresP1115215_02.jpg](https://commons.wikimedia.org/wiki/File:AlfajoresP1115215_02.jpg) by Alex Lozupone, CC BY 4.0
+- **Brigadeiros**: [Brigadeiro.jpg](https://commons.wikimedia.org/wiki/File:Brigadeiro.jpg) by User Mayra (Maych) on Flickr, CC BY-SA 2.0
+- **Chimichurri**: [Chimichurri_Sauce_Recipe_(13294574784).jpg](https://commons.wikimedia.org/wiki/File:Chimichurri_Sauce_Recipe_%2813294574784%29.jpg) by Dominic Lockyer, CC BY 2.0
+- **Cuban black bean soup**: [Black_bean_soup.jpg](https://commons.wikimedia.org/wiki/File:Black_bean_soup.jpg) by newton64, CC BY-SA 2.0
+- **Arroz con pollo**: [Arroz-con-Pollo.jpg](https://commons.wikimedia.org/wiki/File:Arroz-con-Pollo.jpg) by Kobako, CC BY-SA 2.5
+- **Pernil**: [Pernil.1.jpg](https://commons.wikimedia.org/wiki/File:Pernil.1.jpg) by Ekem, CC BY-SA 4.0
+- **Moqueca**: [Moqueca.jpg](https://commons.wikimedia.org/wiki/File:Moqueca.jpg) by BR, CC BY-SA 4.0
+- **Tostones**: [Tostones.JPG](https://commons.wikimedia.org/wiki/File:Tostones.JPG) by AMartiniouk, CC BY-SA 3.0
+- **Pupusas**: [Pupusas_El_Salvador_Centro_America.JPG](https://commons.wikimedia.org/wiki/File:Pupusas_El_Salvador_Centro_America.JPG) by JMRAFFi, CC BY-SA 4.0
+- **Gallo pinto**: [Gallo_Pinto.jpg](https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg) by Gmasmcal, CC BY 4.0
+- **Jamaican beef patties**: [Jamaican_patties_and_redstripe.jpg](https://commons.wikimedia.org/wiki/File:Jamaican_patties_and_redstripe.jpg) by ritcharnd moskow from Toshi Station, USA, CC BY-SA 2.0
+- **Caribbean rum cake**: [Rum_cake.jpg](https://commons.wikimedia.org/wiki/File:Rum_cake.jpg) by Kent Wang, CC BY-SA 2.0
+- **Jollof rice**: [Jollof_Rice_with_Stew.jpg](https://commons.wikimedia.org/wiki/File:Jollof_Rice_with_Stew.jpg) by Noahalorwu, CC BY-SA 4.0
+- **Doro wat**: [Ethiopian_wat.jpg](https://commons.wikimedia.org/wiki/File:Ethiopian_wat.jpg) by stu_spivack, CC BY-SA 2.0
+- **Bobotie**: [Bobotie,_South_African_dish.jpg](https://commons.wikimedia.org/wiki/File:Bobotie%2C_South_African_dish.jpg) by Olga Ernst, CC BY-SA 4.0
+- **Peri-peri chicken**: [African_Piri_Piri_Chicken.jpg](https://commons.wikimedia.org/wiki/File:African_Piri_Piri_Chicken.jpg) by Valeva1010, CC BY-SA 4.0
+- **Maafe (peanut stew)**: [Mafe.malien.jpg](https://commons.wikimedia.org/wiki/File:Mafe.malien.jpg) by Marshiayers, CC0
+- **Malva pudding**: [Malva_Pudding.jpg](https://commons.wikimedia.org/wiki/File:Malva_Pudding.jpg) by Jon Mountjoy, CC BY 2.0
+- **Beef suya**: [SuyavarietiesTX.JPG](https://commons.wikimedia.org/wiki/File:SuyavarietiesTX.JPG) by WhisperToMe, CC0
+- **Chakalaka**: [Chakalaka.jpg](https://commons.wikimedia.org/wiki/File:Chakalaka.jpg) by philipp from cape town, south africa, CC BY 2.0
+- **Harira**: [Harira.png](https://commons.wikimedia.org/wiki/File:Harira.png) by Kattusa24, Public domain
+- **Chermoula grilled fish**: [Yakizakana.jpg](https://commons.wikimedia.org/wiki/File:Yakizakana.jpg) by Yaco*, CC BY 2.0
+- **Harissa**: [هريسة_دياري.JPG](https://commons.wikimedia.org/wiki/File:%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG) by Ovva olfa, CC BY-SA 4.0
+- **Couscous with seven vegetables**: [Moroccan_cuscus,_from_Casablanca,_September_2018.jpg](https://commons.wikimedia.org/wiki/File:Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg) by Lmmima, CC BY-SA 4.0
+- **Cape Malay chicken curry**: [Indian_Curry_Chicken.jpg](https://commons.wikimedia.org/wiki/File:Indian_Curry_Chicken.jpg) by Chowtimes.com, Attribution
+- **Akara**: [Acaraje-Baiana.jpg](https://commons.wikimedia.org/wiki/File:Acaraje-Baiana.jpg) by Claudia Baiana, Public domain
+- **Misir wat**: [Misir_Wot_and_Gomen_Besiga_-_Abyssinia,_Brighton.jpg](https://commons.wikimedia.org/wiki/File:Misir_Wot_and_Gomen_Besiga_-_Abyssinia%2C_Brighton.jpg) by Andy Li, CC0
+- **Moroccan khobz**: [مسمن.jpg](https://commons.wikimedia.org/wiki/File:%D9%85%D8%B3%D9%85%D9%86.jpg) by إيان, CC BY-SA 4.0
+- **Southern buttermilk fried chicken**: [Fried-Chicken-Set.jpg](https://commons.wikimedia.org/wiki/File:Fried-Chicken-Set.jpg) by Evan-Amos, CC0
+- **Pulled pork**: [Pulled_pork_while_pulling.JPG](https://commons.wikimedia.org/wiki/File:Pulled_pork_while_pulling.JPG) by Thogru, CC BY-SA 3.0
+- **New England clam chowder**: [Quail_07_bg_041506.jpg](https://commons.wikimedia.org/wiki/File:Quail_07_bg_041506.jpg) by Jon Sullivan The original uploader was Y6y6y6 at English Wikipedia ., Public domain
+- **Baked macaroni and cheese**: [Original_Mac_n_Cheese_.jpg](https://commons.wikimedia.org/wiki/File:Original_Mac_n_Cheese_.jpg) by Texasfoodgawker, CC BY-SA 4.0
+- **Buttermilk pancakes**: [Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg](https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg) by Mae Mu, CC0
+- **Apple pie**: [Apple_pie_14.jpg](https://commons.wikimedia.org/wiki/File:Apple_pie_14.jpg) by Shisma, CC BY 4.0
+- **Buttermilk biscuits**: [Loveless_Cafe_Biscuits.jpg](https://commons.wikimedia.org/wiki/File:Loveless_Cafe_Biscuits.jpg) by Dale Cruse, CC BY 2.0
+- **Skillet cornbread**: [Skillet_cornbread_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Skillet_cornbread_%28cropped%29.jpg) by Zankopedia, CC BY-SA 3.0
+- **Banana bread**: [Banana_bread_slices.jpg](https://commons.wikimedia.org/wiki/File:Banana_bread_slices.jpg) by Shisma, CC BY 4.0
+- **Cinnamon rolls**: [Cinnamon_roll_in_Stockholm.jpg](https://commons.wikimedia.org/wiki/File:Cinnamon_roll_in_Stockholm.jpg) by Kritzolina, CC BY-SA 4.0
+- **New York-style bagels**: [Bagel_with_sesame_3.jpg](https://commons.wikimedia.org/wiki/File:Bagel_with_sesame_3.jpg) by Shisma, CC BY 4.0
+- **Blueberry muffins**: [NCI_Visuals_Food_Muffins.jpg](https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Muffins.jpg) by Unknown photographer/artist, Public domain
+- **Parker House rolls**: [Parker_House_Rolls_--_2026-05-31.jpg](https://commons.wikimedia.org/wiki/File:Parker_House_Rolls_--_2026-05-31.jpg) by Davidwbaker, CC0
+- **No-knead crusty bread**: [Bread_baked_in_my_home_using_the_'no-knead'_baking_method.jpg](https://commons.wikimedia.org/wiki/File:Bread_baked_in_my_home_using_the_%27no-knead%27_baking_method.jpg) by Kbedell, GFDL
+- **Fudgy brownies**: [Chocolatebrownie.JPG](https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG) by Ɱ, CC BY-SA 3.0
+- **Chocolate chip cookies**: [Choco_chip_cookie.png](https://commons.wikimedia.org/wiki/File:Choco_chip_cookie.png) by brainloc on sxc.hu (Bob Smith), CC BY 2.5
+- **New York cheesecake**: [Baked_cheesecake_with_raspberries_and_blueberries.jpg](https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg) by zingyyellow, CC BY 2.0
+- **Key lime pie**: [Slice_of_Key_Lime_Pie.jpg](https://commons.wikimedia.org/wiki/File:Slice_of_Key_Lime_Pie.jpg) by Louiemantia, CC BY-SA 4.0
+- **Pecan pie**: [My_first_pecan_pie!.jpg](https://commons.wikimedia.org/wiki/File:My_first_pecan_pie%21.jpg) by Librarygroover, CC BY 4.0
+- **Cobb salad**: [Cobb_salad,_15_October_2010.jpg](https://commons.wikimedia.org/wiki/File:Cobb_salad%2C_15_October_2010.jpg) by Jodimichelle, CC BY-SA 2.0
+- **Kansas City barbecue sauce**: [Pork_steaks_cooking-1.jpg](https://commons.wikimedia.org/wiki/File:Pork_steaks_cooking-1.jpg) by Wikipedian Kbh3rd, GFDL
+- **Buffalo wings**: [Buffalo_wings-01.jpg](https://commons.wikimedia.org/wiki/File:Buffalo_wings-01.jpg) by Clotee Pridgen Allochuku, CC BY 2.0
+- **Smash burgers**: [Cheeseburger.jpg](https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg) by Renee Comet (photographer), Public domain
+- **Maine lobster rolls**: [Lobster_Roll.png](https://commons.wikimedia.org/wiki/File:Lobster_Roll.png) by Maguy23, CC BY-SA 4.0
+- **Chicken pot pie**: [ChickenpotpieswholeFeb09.jpg](https://commons.wikimedia.org/wiki/File:ChickenpotpieswholeFeb09.jpg) by avlxyz at https://www.flickr.com/photos/avlxyz/, CC BY-SA 2.0
+- **Texas-style chili con carne**: [Bowl_of_chili.jpg](https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg) by Carstor, CC BY-SA 2.5
+- **Eggs Benedict**: [Traditional_Eggs_Benedict.jpg](https://commons.wikimedia.org/wiki/File:Traditional_Eggs_Benedict.jpg) by Mark Miller, CC BY-SA 4.0
+- **Chicken noodle soup**: [Chicken_Noodle_Soup.jpg](https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup.jpg) by Hoyabird8, GFDL
+- **Strawberry shortcake**: [Strawberry_Shortcake_(13917733299).jpg](https://commons.wikimedia.org/wiki/File:Strawberry_Shortcake_%2813917733299%29.jpg) by Ralph Daily from Birmingham, United States, CC BY 2.0
+- **Chicken shawarma**: [Shawarma_2.jpg](https://commons.wikimedia.org/wiki/File:Shawarma_2.jpg) by Vis M, CC BY-SA 4.0
+- **Tabbouleh**: [Flickr_-_cyclonebill_-_Tabbouleh.jpg](https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg) by cyclonebill, CC BY-SA 2.0
+- **Joojeh kabab**: [Chicken_and_beef_kebabs_with_tomatos_and_rice,_Moby_Dick's_House_of_Kebabs.jpg](https://commons.wikimedia.org/wiki/File:Chicken_and_beef_kebabs_with_tomatos_and_rice%2C_Moby_Dick%27s_House_of_Kebabs.jpg) by Ser Amantio di Nicolao, CC BY-SA 4.0
+- **Mujaddara**: [Mujaddara.jpg](https://commons.wikimedia.org/wiki/File:Mujaddara.jpg) by Bazel, GFDL
+- **Knafeh**: [Künefe.jpg](https://commons.wikimedia.org/wiki/File:K%C3%BCnefe.jpg) by elif ayse, CC BY 2.0
+- **Manakish za'atar**: [Zaatar_Mankousheh.jpg](https://commons.wikimedia.org/wiki/File:Zaatar_Mankousheh.jpg) by Elie.ghob, CC BY-SA 4.0
+- **Basbousa**: [Basboosa.jpg](https://commons.wikimedia.org/wiki/File:Basboosa.jpg) by stu_spivack, CC BY-SA 2.0
+- **Fattoush**: [Fattoush_mixed-salad.jpg](https://commons.wikimedia.org/wiki/File:Fattoush_mixed-salad.jpg) by Arousing Appetites, CC BY-SA 3.0
+- **Baba ganoush**: [Baba_Ganoush_05of05_(8735238183).jpg](https://commons.wikimedia.org/wiki/File:Baba_Ganoush_05of05_%288735238183%29.jpg) by Breville USA, CC BY 2.0
+- **Toum**: [Toum.jpg](https://commons.wikimedia.org/wiki/File:Toum.jpg) by No machine-readable author provided. Charbel assumed (based on copyright claims)., GFDL
+- **Shorbat adas**: [EgFoodLentilSoup.jpg](https://commons.wikimedia.org/wiki/File:EgFoodLentilSoup.jpg) by Roland Unger, GFDL
+- **Kofta kebabs**: [Koofteh_tabrizi.jpg](https://commons.wikimedia.org/wiki/File:Koofteh_tabrizi.jpg) by Fabienkhan, CC BY-SA 2.5
+- **Sayadieh**: [Fish_Sayadieh.jpg](https://commons.wikimedia.org/wiki/File:Fish_Sayadieh.jpg) by young shanahan, CC BY 2.0
+- **Persian rice with tahdig**: [Persianmom's_mother's_(persiangrandma)_perfect_tahdig_rice.png](https://commons.wikimedia.org/wiki/File:Persianmom%27s_mother%27s_%28persiangrandma%29_perfect_tahdig_rice.png) by AninnymouseEditor, CC BY-SA 4.0
+- **Ful medames**: [Ful_medames_(arabic_meal).jpg](https://commons.wikimedia.org/wiki/File:Ful_medames_%28arabic_meal%29.jpg) by Abdullah Geelah, GFDL
+- **Lahmacun**: [Lahmacun.jpg](https://commons.wikimedia.org/wiki/File:Lahmacun.jpg) by No machine-readable author provided. Rainer Zenz assumed (based on copyright claims)., GFDL
+- **Muhallebi**: [Mhallabiyyeh_(Arabic_milk_pudding).jpg](https://commons.wikimedia.org/wiki/File:Mhallabiyyeh_%28Arabic_milk_pudding%29.jpg) by Jktab, CC BY-SA 4.0
+- **Wiener schnitzel**: [Wiener-Schnitzel02.jpg](https://commons.wikimedia.org/wiki/File:Wiener-Schnitzel02.jpg) by Kobako, CC BY-SA 2.5
+- **Hungarian goulash**: [Gulyas080.jpg](https://commons.wikimedia.org/wiki/File:Gulyas080.jpg) by Lily15, GFDL
+- **Fish and chips**: [Fish_and_chips_blackpool.jpg](https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg) by Matthias Meckel, CC BY-SA 4.0
+- **Shepherd's pie**: [Homerton_College_-_Shepherd's_pie_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Homerton_College_-_Shepherd%27s_pie_%28cropped%29.jpg) by Oxfordian Kissuth, CC BY-SA 3.0
+- **Swedish meatballs**: [DSC00045-swedish_meatballs.jpg](https://commons.wikimedia.org/wiki/File:DSC00045-swedish_meatballs.jpg) by Øyvind Holmstad, CC BY-SA 4.0
+- **Potato and cheese pierogi**: [Pierogi_z_masłem_-_2023.03.31.jpg](https://commons.wikimedia.org/wiki/File:Pierogi_z_mas%C5%82em_-_2023.03.31.jpg) by Aw58, CC BY-SA 4.0
+- **Apple strudel**: [Strudel.jpg](https://commons.wikimedia.org/wiki/File:Strudel.jpg) by che, CC BY-SA 2.5
+- **Irish soda bread**: [Ben_W_Bell_Soda_Bread_Farl_05_June_2007.jpg](https://commons.wikimedia.org/wiki/File:Ben_W_Bell_Soda_Bread_Farl_05_June_2007.jpg) by w:en:User:Canterbury Tail, GFDL
+- **Soft pretzels**: [BrezelnSalz02_(cropped).JPG](https://commons.wikimedia.org/wiki/File:BrezelnSalz02_%28cropped%29.JPG) by Sundar1, CC BY-SA 3.0
+- **British scones**: [Scone_varieties.jpg](https://commons.wikimedia.org/wiki/File:Scone_varieties.jpg) by User:Dave souza, CC BY-SA 2.5
+- **Challah**: [Challah_Bread_Six_Braid_1.JPG](https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG) by Aviv Hod, CC BY 3.0
+- **Pastéis de nata**: [Pasteis_de_Belem.jpg](https://commons.wikimedia.org/wiki/File:Pasteis_de_Belem.jpg) by Mon Œil, CC BY 2.0
+- **Sachertorte**: [Sachertorte_DSC03027.JPG](https://commons.wikimedia.org/wiki/File:Sachertorte_DSC03027.JPG) by David Monniaux, GFDL
+- **Black Forest cake**: [Black_Forest_gateau.jpg](https://commons.wikimedia.org/wiki/File:Black_Forest_gateau.jpg) by Mikelo, CC BY-SA 2.0
+- **Sticky toffee pudding**: [Sticky_toffee_pudding_at_the_Black_Swan_-_Stierch.jpg](https://commons.wikimedia.org/wiki/File:Sticky_toffee_pudding_at_the_Black_Swan_-_Stierch.jpg) by Sarah Stierch, CC BY 2.0
+- **Borscht**: [Borscht_served.jpg](https://commons.wikimedia.org/wiki/File:Borscht_served.jpg) by liz west from Boxborough, MA, CC BY 2.0
+- **Beef Stroganoff**: [Moscow_(8351271825).jpg](https://commons.wikimedia.org/wiki/File:Moscow_%288351271825%29.jpg) by jimmyweee, CC BY 2.0
+- **Chicken Kiev**: [Chicken_Kiev_-_Ukrainian_East_Village_restaurant.jpg](https://commons.wikimedia.org/wiki/File:Chicken_Kiev_-_Ukrainian_East_Village_restaurant.jpg) by Jason Lam, CC BY-SA 2.0
+- **Rösti**: [Roesti.jpg](https://commons.wikimedia.org/wiki/File:Roesti.jpg) by Benutzer:Mussklprozz, GFDL
+- **Käsespätzle**: [Berggasthof_Haldenhof_-_Käsknöpfle_(1).jpg](https://commons.wikimedia.org/wiki/File:Berggasthof_Haldenhof_-_K%C3%A4skn%C3%B6pfle_%281%29.jpg) by © 1971markus, CC BY-SA 4.0
+- **Gravlax with mustard-dill sauce**: [Laxrätter.jpg](https://commons.wikimedia.org/wiki/File:Laxr%C3%A4tter.jpg) by Esquilo, CC BY-SA 3.0
+- **German potato salad**: [Kartoffelsalat.jpg](https://commons.wikimedia.org/wiki/File:Kartoffelsalat.jpg) by Kobako, CC BY-SA 2.5
+- **Cornish pasties**: [Cornish_Pasty_(cropped).jpeg](https://commons.wikimedia.org/wiki/File:Cornish_Pasty_%28cropped%29.jpeg) by David Johnson [1], CC BY-SA 3.0
+- **Bangers and mash with onion gravy**: [Sausage_and_mash_with_peas.jpg](https://commons.wikimedia.org/wiki/File:Sausage_and_mash_with_peas.jpg) by anokarina, CC BY-SA 2.0
+- **Eton mess**: [Eton_Mess_2025-2_(cropped).jpg](https://commons.wikimedia.org/wiki/File:Eton_Mess_2025-2_%28cropped%29.jpg) by Exx8, CC0
