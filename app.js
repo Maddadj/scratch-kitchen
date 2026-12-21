@@ -87,6 +87,7 @@
     const tile = (attr, n, list, cover) => { const f = byId(R, cover) || faces(list, 99).find((r) => !used.has(r.id)) || faces(list, 1)[0]; if (f) used.add(f.id); return `<button class="tile" ${attr} data-go="1">${f ? photo(f, "bare") : ""}<span class="lb"><b>${n}</b><span class="n">${list.length} recipes</span></span></button>`; };
     const lane = (ids, d) => `<div class="lane"><div class="track" style="--d:${d}s">${[0, 1].map((c) => ids.map((id) => { const r = byId(R, id); return `<button data-open="r:${id}" tabindex="-1"${c ? ' aria-hidden="true"' : ""} aria-label="${esc(r.n)}"><img src="img/w/${id}.jpg" alt="" decoding="async"><span>${esc(r.n)}</span></button>`; }).join("")).join("")}</div></div>`;
     $("#v-home").innerHTML = `
+      <div class="start"><canvas id="startFx" aria-hidden="true"></canvas><div class="mark"><span class="rule"></span><div class="word">Scratch<br>Kitchen</div><div class="sub">Recipes &amp; technique</div><div class="est">${R.length} classic dishes · ${T.length} techniques</div><span class="rule"></span></div></div>
       <div class="hero"><div class="wrap"><div class="copy enter"><h1 style="--i:0">Cook it from <em>scratch.</em></h1><p style="--i:2">${R.length} recipes from ${Object.keys(CU).length} cuisines and ${T.length} video lessons that teach the technique behind them.</p><div class="btns" style="--i:3"><a class="btn primary" href="#cook">Find a recipe</a><a class="btn ghost" href="#learn">Learn a technique</a></div></div>
         <div class="wall">${lane(WALL.slice(0, 6), 46)}${lane(WALL.slice(6, 12), 58)}${lane(WALL.slice(12), 50)}</div></div>
         <button class="pause" data-motion="${off ? "on" : "off"}" aria-label="${off ? "Play animations" : "Pause animations"}">${off ? PLAY : PAUSE}</button></div>
@@ -99,6 +100,7 @@
       <div class="wrap">
         <div class="sec rv"><div class="sec-h"><h2>Cook around the world</h2><a class="more" href="#cuisines">About each cuisine</a></div><div class="tiles">${Object.entries(CU).map(([k, c]) => tile(`data-cu="${k}"`, c.n, R.filter((r) => r.cu === k))).join("")}</div></div>
       </div>`;
+    startFx();
   }
 
   function renderLearn() {
@@ -108,6 +110,54 @@
   }
 
   const still = () => prefs.motion === "off" || matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let fxStop = null;
+  function startFx() {
+    if (fxStop) fxStop();
+    const c = $("#startFx"); if (!c) return;
+    const x = c.getContext("2d"); let W = 0, Hh = 0, raf = 0, on = true, last = 0;
+    const rnd = ((s) => () => (s = (s * 16807) % 2147483647) / 2147483647)(7919);
+    const orbs = Array.from({ length: 16 }, () => ({ x: rnd(), y: rnd(), r: 0.05 + rnd() * 0.11, v: 0.006 + rnd() * 0.012, p: rnd() * 6.28, a: 0.07 + rnd() * 0.13, w: rnd() > 0.6 }));
+    const size = () => { const d = Math.min(devicePixelRatio || 1, 2), b = c.getBoundingClientRect(); W = Math.max(1, b.width); Hh = Math.max(1, b.height); c.width = W * d; c.height = Hh * d; x.setTransform(d, 0, 0, d, 0, 0); };
+    const draw = (t) => {
+      const g = x.createRadialGradient(W / 2, Hh * 0.52, 0, W / 2, Hh * 0.52, Math.max(W, Hh) * 0.75);
+      g.addColorStop(0, "#3a2416"); g.addColorStop(0.55, "#1d140e"); g.addColorStop(1, "#0d0a08");
+      x.globalCompositeOperation = "source-over"; x.fillStyle = g; x.fillRect(0, 0, W, Hh);
+      x.globalCompositeOperation = "lighter";
+      for (const o of orbs) {
+        const oy = (((o.y - t * o.v) % 1.2) + 1.2) % 1.2 - 0.1, ox = o.x + Math.sin(t * 0.25 + o.p) * 0.03, r = o.r * Math.max(W, Hh) * 0.5, a = o.a * (0.75 + 0.25 * Math.sin(t * 1.3 + o.p));
+        const b = x.createRadialGradient(ox * W, oy * Hh, 0, ox * W, oy * Hh, r);
+        b.addColorStop(0, o.w ? `rgba(255,214,150,${a})` : `rgba(255,150,70,${a})`); b.addColorStop(1, "rgba(255,150,70,0)");
+        x.fillStyle = b; x.beginPath(); x.arc(ox * W, oy * Hh, r, 0, 6.2832); x.fill();
+      }
+      const R0 = Math.min(W, Hh) * 0.5; x.lineWidth = 1;
+      for (let j = 0; j < 7; j++) {
+        const base = R0 * (0.66 + j * 0.075), ph = j * 0.52 + t * 0.07 * (j % 2 ? 1 : -1), k = j % 2 ? 16 : 12;
+        x.strokeStyle = `rgba(214,176,104,${0.3 - j * 0.03})`; x.beginPath();
+        for (let i = 0; i <= 240; i++) { const th = (i / 240) * 6.2832, rr = base * (1 + 0.045 * Math.sin(k * th + ph)); const px = W / 2 + Math.cos(th + ph * 0.2) * rr, py = Hh * 0.5 + Math.sin(th + ph * 0.2) * rr; i ? x.lineTo(px, py) : x.moveTo(px, py); }
+        x.stroke();
+      }
+      x.lineCap = "round";
+      for (let s = 0; s < 3; s++) {
+        const sx = W * (0.3 + s * 0.2);
+        for (const [lw, al] of [[26, 0.018], [14, 0.028], [5, 0.04]]) {
+          x.strokeStyle = `rgba(255,244,228,${al})`; x.lineWidth = lw; x.beginPath();
+          for (let i = 0; i <= 24; i++) { const f = i / 24, py = Hh * (1.05 - f * 0.95), px = sx + Math.sin(f * 5 + t * 0.6 + s * 2.1) * (10 + f * 34) + Math.sin(t * 0.23 + s) * 12; i ? x.lineTo(px, py) : x.moveTo(px, py); }
+          x.stroke();
+        }
+      }
+    };
+    const loop = (ms) => { if (!on) return; raf = requestAnimationFrame(loop); if (ms - last < 33) return; last = ms; draw(ms / 1000); };
+    size(); draw(still() ? 4 : performance.now() / 1000);
+    const onRes = () => { size(); draw(still() ? 4 : performance.now() / 1000); };
+    addEventListener("resize", onRes);
+    let io = null;
+    if (!still()) {
+      raf = requestAnimationFrame(loop);
+      io = new IntersectionObserver(([e]) => { const vis = e.isIntersecting && !document.hidden; if (vis && !on) { on = true; raf = requestAnimationFrame(loop); } else if (!vis) { on = false; cancelAnimationFrame(raf); } });
+      io.observe(c);
+    }
+    fxStop = () => { on = false; cancelAnimationFrame(raf); removeEventListener("resize", onRes); io && io.disconnect(); fxStop = null; };
+  }
 
   const filtered = () => st.cu !== "all" || st.ty !== "all" || st.tm !== "0" || st.lv !== "0" || !!st.q;
   function renderCook() {
