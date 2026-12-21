@@ -801,6 +801,790 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "demiglace",
+"cu": "french",
+"n": "Classic demi-glace",
+"t": "9 hr mostly unattended",
+"sv": 12,
+"lv": 3,
+"b": "The full method: roasted-bone brown stock, espagnole, and a long reduction. Makes about 1 quart; freeze it in cubes.",
+"ing": [
+"5 lb veal or beef bones, with some knuckle or shin",
+"1 large onion, 2 carrots, 2 celery stalks, in chunks",
+"2 tbsp tomato paste",
+"1 cup dry red wine",
+"5 quarts cold water",
+"Bouquet garni: parsley stems, thyme, 2 bay leaves, 10 peppercorns",
+"3 tbsp butter",
+"3 tbsp flour"
+],
+"st": [
+"Roast the bones at 425°F for 45 minutes. Add the vegetables, smear on the tomato paste and roast 20 minutes more until deep brown.",
+"Move everything to a stockpot. Pour off the fat, then deglaze the roasting pan with the wine and scrape it into the pot.",
+"Add the water and bouquet garni. Simmer very gently 6 to 8 hours, skimming. Strain; you should have about 2 quarts of brown stock.",
+"Espagnole: cook the butter and flour to a brown roux. Whisk in half the stock and simmer 45 minutes, skimming.",
+"Add the remaining stock and reduce by half, skimming, until it coats a spoon.",
+"Strain through a fine sieve. Cool, then refrigerate up to 1 week or freeze in ice cube trays."
+],
+"te": [
+"demi",
+"stock",
+"roux",
+"mother"
+],
+"q": "classic demi-glace recipe from scratch veal stock",
+"src": [
+"cjp"
+],
+"nu": [
+70,
+6,
+4,
+3,
+"about 1/3 cup"
+],
+"k": [
+"sauces"
+]
+},
+{
+"id": "quickdemi",
+"cu": "french",
+"n": "Weeknight demi-glace",
+"t": "45 min",
+"sv": 4,
+"lv": 1,
+"b": "A shortcut from boxed stock. Gelatin supplies the body that roasted bones would. Makes about 3/4 cup.",
+"ing": [
+"4 cups unsalted beef stock",
+"1 packet (2.25 tsp) unflavored gelatin",
+"1 tbsp butter",
+"1 shallot, minced",
+"1 tbsp tomato paste",
+"1/2 cup dry red wine",
+"1 thyme sprig, 1 bay leaf"
+],
+"st": [
+"Sprinkle the gelatin over 1/2 cup of the cold stock and let it soften.",
+"Brown the shallot in butter. Add the tomato paste and cook until it darkens.",
+"Add the wine and reduce to a syrup.",
+"Add all the stock, the gelatin and the herbs. Boil steadily, skimming, until reduced to about 3/4 cup and glossy, 30 to 35 minutes.",
+"Strain. Season only now."
+],
+"te": [
+"demi",
+"pansauce"
+],
+"q": "quick demi-glace with store bought stock and gelatin",
+"src": [],
+"nu": [
+60,
+5,
+4,
+3,
+"about 3 tbsp"
+],
+"k": [
+"sauces"
+]
+},
+{
+"id": "bordelaise",
+"cu": "french",
+"n": "Steak with sauce bordelaise",
+"t": "35 min",
+"sv": 2,
+"lv": 2,
+"b": "Red wine and shallot reduced, then finished with demi-glace and butter. The classic use for demi-glace.",
+"ing": [
+"2 ribeye or strip steaks",
+"2 shallots, minced",
+"1 cup dry red wine, ideally Bordeaux",
+"1 thyme sprig, 1 bay leaf",
+"1/2 cup demi-glace",
+"2 tbsp cold butter",
+"1 tbsp neutral oil"
+],
+"st": [
+"Simmer the shallots, wine, thyme and bay until reduced to about 1/4 cup.",
+"Add the demi-glace and simmer 5 minutes until it coats a spoon. Strain if you like it smooth.",
+"Salt the steaks and sear in a hot skillet, 3 to 4 minutes per side for medium-rare (130°F). Rest 5 minutes.",
+"Pour off the fat, add the sauce to the skillet and scrape up the fond.",
+"Off the heat, swirl in the cold butter. Season and spoon over the steaks."
+],
+"te": [
+"demi",
+"sear",
+"pansauce"
+],
+"q": "sauce bordelaise recipe with demi-glace",
+"src": [
+"cjp"
+],
+"nu": [
+820,
+50,
+8,
+58
+],
+"k": [
+"meat",
+"sauces"
+]
+},
+{
+"id": "mousse",
+"cu": "french",
+"d": 1,
+"n": "Chocolate mousse",
+"t": "25 min plus 4 hr chilling",
+"sv": 6,
+"lv": 2,
+"b": "Dark chocolate lightened with whipped egg whites and cream.",
+"ing": [
+"6 oz bittersweet chocolate (60 to 70%), chopped",
+"3 tbsp butter",
+"3 pasteurized eggs, separated",
+"2 tbsp sugar",
+"3/4 cup cold heavy cream",
+"Pinch of salt"
+],
+"st": [
+"Melt the chocolate and butter over barely simmering water. Cool 5 minutes, then stir in the yolks.",
+"Whip the cream to soft peaks.",
+"Whip the whites with the salt to soft peaks, add the sugar and whip until glossy.",
+"Stir one third of the whites into the chocolate, then fold in the rest, then the cream.",
+"Spoon into glasses and chill at least 4 hours."
+],
+"te": [
+"fold"
+],
+"q": "classic French chocolate mousse recipe",
+"src": [
+"gt"
+],
+"nu": [
+340,
+6,
+22,
+27
+],
+"k": [
+"dessert"
+]
+},
+{
+"id": "tatin",
+"cu": "french",
+"d": 1,
+"n": "Tarte Tatin",
+"t": "1 hr 15 min",
+"sv": 8,
+"lv": 2,
+"b": "Apples cooked in caramel under a pastry lid, then flipped.",
+"ing": [
+"6 to 7 firm apples such as Granny Smith or Golden Delicious",
+"3/4 cup sugar",
+"6 tbsp butter",
+"1 sheet (about 9 oz) all-butter puff pastry",
+"Pinch of salt",
+"Crème fraîche to serve"
+],
+"st": [
+"Peel, quarter and core the apples. Heat the oven to 400°F.",
+"In a 10-inch ovenproof skillet, melt the sugar and butter and cook to a light amber caramel.",
+"Pack the apples in tightly, rounded side down. Cook over medium heat 15 to 20 minutes until the caramel is deep amber and the apples begin to soften.",
+"Lay the pastry over the top, tuck the edges inside the pan and cut a few vents.",
+"Bake 25 to 30 minutes until the pastry is deep golden.",
+"Rest 10 minutes, then invert carefully onto a plate with a rim."
+],
+"te": [
+"caramel"
+],
+"q": "tarte tatin recipe technique",
+"src": [
+"gt"
+],
+"nu": [
+390,
+3,
+56,
+18
+],
+"k": [
+"dessert",
+"baking"
+]
+},
+{
+"id": "suzette",
+"cu": "french",
+"d": 1,
+"n": "Crêpes Suzette",
+"t": "1 hr",
+"sv": 4,
+"lv": 2,
+"b": "Thin crêpes warmed in orange butter caramel and flamed with Grand Marnier.",
+"ing": [
+"Crêpes: 1 cup flour, 2 eggs, 1.25 cups milk",
+"2 tbsp melted butter, 1 tbsp sugar, pinch of salt",
+"Sauce: 1/3 cup sugar",
+"6 tbsp butter",
+"Zest and juice of 2 oranges (about 2/3 cup juice)",
+"3 tbsp Grand Marnier, 2 tbsp cognac"
+],
+"st": [
+"Blend the crêpe ingredients until smooth. Rest 30 minutes.",
+"Cook 8 thin crêpes in a lightly buttered 8-inch pan, about 1 minute per side.",
+"Melt the sugar in a wide skillet to a light caramel. Add the butter, then the orange juice and zest; simmer until syrupy.",
+"Fold each crêpe in quarters and warm them in the sauce, turning to coat.",
+"Take the pan off the heat, add the liqueurs, return to the heat and carefully ignite. Serve when the flames die."
+],
+"te": [
+"caramel",
+"pansauce"
+],
+"q": "crepes suzette recipe flambe",
+"src": [
+"gt"
+],
+"nu": [
+480,
+9,
+56,
+23
+],
+"k": [
+"dessert"
+]
+},
+{
+"id": "souffle",
+"cu": "french",
+"d": 1,
+"n": "Chocolate soufflé",
+"t": "35 min",
+"sv": 4,
+"lv": 3,
+"b": "Rises on whipped egg whites alone. Serve the moment it leaves the oven.",
+"ing": [
+"Butter and sugar for four 6 oz ramekins",
+"4 oz bittersweet chocolate, chopped",
+"2 tbsp butter",
+"3 egg yolks",
+"4 egg whites",
+"1/4 cup sugar",
+"Pinch each of salt and cream of tartar"
+],
+"st": [
+"Heat the oven to 400°F. Butter the ramekins with upward strokes and coat with sugar.",
+"Melt the chocolate and butter; cool slightly and whisk in the yolks and salt.",
+"Whip the whites with cream of tartar to soft peaks. Add the sugar gradually and whip to glossy, medium-stiff peaks.",
+"Stir one third of the whites into the chocolate, then fold in the rest.",
+"Fill the ramekins to the top, level them and run a thumb around the rim.",
+"Bake 12 to 14 minutes until risen with a slight wobble. Serve at once."
+],
+"te": [
+"fold"
+],
+"q": "chocolate souffle recipe technique",
+"src": [
+"gt"
+],
+"nu": [
+300,
+8,
+30,
+18
+],
+"k": [
+"dessert",
+"baking"
+]
+},
+{
+"id": "quiche",
+"cu": "french",
+"n": "Quiche Lorraine",
+"t": "1 hr 30 min",
+"sv": 8,
+"lv": 2,
+"b": "Bacon and Gruyère in a just-set custard inside a crisp, blind-baked crust.",
+"ing": [
+"1 unbaked 9-inch deep pie crust",
+"6 oz thick bacon, diced",
+"1 cup grated Gruyère",
+"3 eggs plus 1 yolk",
+"1.5 cups heavy cream, or half cream and half milk",
+"1/2 tsp salt, pinch of nutmeg and white pepper"
+],
+"st": [
+"Heat the oven to 375°F. Line the crust with parchment, fill with pie weights or dried beans and bake 20 minutes. Remove the weights and bake 5 to 10 minutes more until dry and pale gold.",
+"Lower the oven to 325°F. Cook the bacon until just crisp; drain.",
+"Whisk the eggs, yolk, cream, salt, nutmeg and pepper.",
+"Scatter the bacon and cheese in the crust and pour in the custard.",
+"Bake 35 to 45 minutes until set at the edges with a slight wobble in the center. Rest 15 minutes before slicing."
+],
+"te": [
+"custard"
+],
+"q": "quiche lorraine recipe blind bake",
+"src": [
+"gt"
+],
+"nu": [
+430,
+13,
+19,
+34
+],
+"k": [
+"breakfast",
+"baking"
+]
+},
+{
+"id": "gratin",
+"cu": "french",
+"n": "Gratin dauphinois",
+"t": "1 hr 45 min",
+"sv": 6,
+"lv": 1,
+"b": "Thin potato slices baked slowly in garlicky cream until tender and browned on top.",
+"ing": [
+"2.5 lb Yukon Gold potatoes, peeled and sliced 1/8 inch thick",
+"2 cups heavy cream",
+"1 cup whole milk",
+"2 garlic cloves, 1 halved and 1 minced",
+"1 tbsp butter",
+"1.5 tsp salt, pinch of nutmeg, 2 thyme sprigs"
+],
+"st": [
+"Heat the oven to 325°F. Rub a 2-quart baking dish with the cut garlic, then the butter.",
+"Do not rinse the potato slices; their starch thickens the cream.",
+"Simmer the potatoes with the cream, milk, minced garlic, salt, nutmeg and thyme for 10 minutes, stirring gently, until the liquid starts to thicken.",
+"Pour into the dish and level the top.",
+"Bake 60 to 75 minutes until deeply browned and a knife slides through with no resistance. Rest 15 minutes."
+],
+"te": [
+"knife"
+],
+"q": "gratin dauphinois recipe",
+"src": [
+"gt"
+],
+"nu": [
+470,
+7,
+38,
+32
+],
+"k": [
+"salads",
+"veg"
+]
+},
+{
+"id": "moules",
+"cu": "french",
+"n": "Moules marinières",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Mussels steamed open in white wine, shallots and butter. Serve with bread or fries for the broth.",
+"ing": [
+"4 lb live mussels, scrubbed and debearded",
+"3 tbsp butter",
+"2 shallots, minced",
+"3 garlic cloves, minced",
+"1 cup dry white wine",
+"2 thyme sprigs, 1 bay leaf",
+"1/4 cup heavy cream (optional)",
+"Chopped parsley, crusty bread"
+],
+"st": [
+"Discard any mussels with cracked shells, and any open ones that do not close when tapped.",
+"Soften the shallots and garlic in the butter in a wide pot.",
+"Add the wine and herbs and bring to a boil.",
+"Add the mussels, cover and cook 4 to 6 minutes, shaking the pot, until they open. Throw away any that stay closed.",
+"Lift the mussels into bowls. Stir the cream into the broth, add parsley and pour over."
+],
+"te": [
+"saute",
+"pansauce"
+],
+"q": "moules marinieres recipe",
+"src": [
+"gt"
+],
+"nu": [
+330,
+28,
+12,
+14,
+"without bread"
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "pouletcreme",
+"cu": "french",
+"n": "Chicken fricassée with mushrooms",
+"t": "1 hr",
+"sv": 4,
+"lv": 1,
+"b": "Poulet à la crème: chicken simmered in white wine and stock, finished with crème fraîche. A lesson in velouté.",
+"ing": [
+"3 lb bone-in chicken thighs and drumsticks",
+"2 tbsp butter",
+"8 oz mushrooms, quartered",
+"1 onion, finely chopped",
+"2 tbsp flour",
+"1/2 cup dry white wine",
+"1.5 cups chicken stock",
+"1/2 cup crème fraîche or heavy cream",
+"Thyme, tarragon or parsley, squeeze of lemon"
+],
+"st": [
+"Salt the chicken. Cook it in butter over medium heat until the skin firms and turns lightly golden; it should not brown deeply. Set aside.",
+"Cook the onion and mushrooms in the same pan until soft.",
+"Stir in the flour for 1 minute, then add the wine and stock and scrape the pan.",
+"Return the chicken, add thyme, cover and simmer 30 to 35 minutes until it reaches 165°F.",
+"Lift out the chicken. Reduce the sauce until it coats a spoon, stir in the crème fraîche and lemon, and add the herbs. Spoon over the chicken."
+],
+"te": [
+"braise",
+"mother"
+],
+"q": "chicken fricassee French recipe",
+"src": [
+"gt"
+],
+"nu": [
+620,
+46,
+9,
+42
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "cassoulet",
+"cu": "french",
+"n": "Cassoulet",
+"t": "4 hr plus soaking",
+"sv": 8,
+"lv": 3,
+"b": "The great bean casserole of southwest France: white beans baked slowly with sausage, pork and duck under a dark crust.",
+"ing": [
+"1 lb dried white beans (tarbais, cannellini or great northern), soaked overnight",
+"8 oz salt pork or thick bacon, diced",
+"1.5 lb pork shoulder, in 2-inch chunks",
+"1 lb garlic pork sausage (Toulouse style)",
+"4 confit duck legs (or 4 browned chicken thighs)",
+"1 onion, 1 carrot, diced; 6 garlic cloves",
+"2 tbsp tomato paste",
+"6 cups chicken stock",
+"Thyme, 2 bay leaves",
+"1 cup coarse breadcrumbs (optional)"
+],
+"st": [
+"Simmer the drained beans in fresh water 45 minutes until just tender. Drain.",
+"Render the salt pork in a large Dutch oven. Brown the pork shoulder and sausages in the fat; set aside and slice the sausage.",
+"Soften the onion and carrot, then add the garlic and tomato paste.",
+"Layer in the beans and all the meats, tucking in the duck legs. Add the herbs and stock to barely cover.",
+"Bake uncovered at 300°F for 2.5 to 3 hours. Each time a crust forms, push it down into the beans; add stock if it looks dry.",
+"Scatter the breadcrumbs for the last 30 minutes if you like. Rest 20 minutes before serving."
+],
+"te": [
+"braise",
+"sear"
+],
+"q": "cassoulet recipe traditional",
+"src": [
+"gt"
+],
+"nu": [
+820,
+52,
+46,
+46
+],
+"k": [
+"meat",
+"poultry",
+"soups"
+]
+},
+{
+"id": "bouillabaisse",
+"cu": "french",
+"n": "Bouillabaisse",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 3,
+"b": "Marseille's saffron fish stew, served with toasts and garlicky rouille.",
+"ing": [
+"3 lb mixed firm white fish (snapper, sea bass, monkfish, cod), in large pieces; ask for the bones and heads for stock",
+"1 lb mussels and 12 large shrimp",
+"1/4 cup olive oil",
+"1 onion, 1 leek, 1 fennel bulb, sliced",
+"4 garlic cloves",
+"1 lb tomatoes, chopped",
+"Large pinch of saffron, strip of orange peel, thyme, bay leaf",
+"1/2 cup dry white wine, 6 cups fish stock",
+"Rouille: 1/2 cup mayonnaise, 2 garlic cloves, 1 roasted red pepper, pinch of cayenne and saffron",
+"Toasted baguette slices"
+],
+"st": [
+"If you have bones, simmer them 25 minutes with water, a little onion and fennel trimmings, then strain for stock.",
+"Soften the onion, leek and fennel in the olive oil. Add the garlic, tomatoes, saffron, orange peel and herbs.",
+"Add the wine and stock and boil hard 10 minutes; the rapid boil emulsifies the oil into the broth.",
+"Lower to a simmer. Add the firmest fish first, then the flakier fish after 3 minutes, then the shrimp and mussels. Cook until the mussels open, about 5 minutes more. Discard any that stay closed.",
+"Blend the rouille ingredients.",
+"Serve the broth and fish with toasts spread with rouille."
+],
+"te": [
+"stock",
+"emulsion",
+"saute"
+],
+"q": "bouillabaisse recipe Marseille",
+"src": [
+"gt"
+],
+"nu": [
+520,
+52,
+22,
+24,
+"with toasts and rouille"
+],
+"k": [
+"seafood",
+"soups"
+]
+},
+{
+"id": "duckconfit",
+"cu": "french",
+"n": "Duck confit",
+"t": "3 hr 30 min plus overnight cure",
+"sv": 4,
+"lv": 2,
+"b": "Duck legs salt-cured, then cooked gently in their own fat until meltingly tender and crisped to finish.",
+"ing": [
+"4 duck legs",
+"2 tbsp kosher salt",
+"4 thyme sprigs, 2 bay leaves, 4 garlic cloves, 1 tsp cracked pepper",
+"About 4 cups duck fat (or enough to cover)",
+"Frisée salad or potatoes fried in duck fat, to serve"
+],
+"st": [
+"Rub the legs with the salt, herbs, garlic and pepper. Cover and refrigerate 12 to 24 hours.",
+"Rinse off the cure and pat the legs very dry.",
+"Pack them snugly in a baking dish and cover with melted duck fat.",
+"Cook at 225°F for 2.5 to 3 hours, until the meat pulls easily from the bone.",
+"Cool in the fat. Stored fully submerged in the fridge, they keep 2 weeks.",
+"To serve, crisp skin-side down in a skillet over medium heat, or at 425°F for 15 minutes."
+],
+"te": [
+"braise",
+"sear"
+],
+"q": "duck confit recipe",
+"src": [
+"gt"
+],
+"nu": [
+560,
+36,
+1,
+45
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "croque",
+"cu": "french",
+"n": "Croque monsieur",
+"t": "30 min",
+"sv": 2,
+"lv": 1,
+"b": "The Paris café sandwich: ham and Gruyère with béchamel, broiled until bubbling. Add a fried egg for a croque madame.",
+"ing": [
+"4 slices good white bread (pain de mie)",
+"4 oz sliced ham",
+"5 oz Gruyère, grated",
+"1 tbsp Dijon mustard",
+"Béchamel: 1.5 tbsp butter, 1.5 tbsp flour, 3/4 cup milk, pinch of nutmeg",
+"Butter, for the bread"
+],
+"st": [
+"Cook the butter and flour 1 minute, whisk in the milk and simmer until thick. Season with salt and nutmeg.",
+"Butter the bread on one side and toast those sides in a skillet.",
+"Spread mustard on the untoasted sides. Layer two slices with a spoonful of béchamel, the ham and half the cheese, and close the sandwiches.",
+"Spread the tops with the remaining béchamel and cover with the rest of the cheese.",
+"Bake at 425°F for 6 minutes, then broil 2 to 3 minutes until browned and bubbling."
+],
+"te": [
+"mother",
+"roux"
+],
+"q": "croque monsieur recipe",
+"src": [
+"gt"
+],
+"nu": [
+690,
+38,
+42,
+40
+],
+"k": [
+"breakfast",
+"street",
+"meat"
+]
+},
+{
+"id": "nicoise",
+"cu": "french",
+"n": "Salade niçoise",
+"t": "35 min",
+"sv": 4,
+"lv": 1,
+"b": "The composed salad of Nice: tuna, eggs, tomatoes, green beans, potatoes, olives and anchovies in a mustardy vinaigrette.",
+"ing": [
+"2 cans (5 oz each) good tuna in olive oil",
+"1 lb small waxy potatoes",
+"8 oz green beans, trimmed",
+"4 eggs",
+"4 ripe tomatoes, in wedges",
+"1/2 cup niçoise or kalamata olives",
+"8 anchovy fillets",
+"1 head butter lettuce",
+"Vinaigrette: 1 tbsp Dijon, 2 tbsp red wine vinegar, 1 small shallot, minced, 6 tbsp olive oil"
+],
+"st": [
+"Boil the potatoes until tender, 15 minutes. Halve them and toss warm with a spoonful of vinaigrette.",
+"Blanch the green beans 3 minutes and chill in ice water.",
+"Boil the eggs 8 minutes, chill, peel and quarter.",
+"Whisk the vinaigrette: mustard, vinegar, shallot and salt first, then the oil in a stream.",
+"Arrange the lettuce on a platter and compose everything on top in sections. Drizzle with the vinaigrette."
+],
+"te": [
+"emulsion",
+"knife"
+],
+"q": "salade nicoise recipe classic",
+"src": [
+"gt"
+],
+"nu": [
+520,
+30,
+26,
+33
+],
+"k": [
+"salads",
+"seafood"
+]
+},
+{
+"id": "clafoutis",
+"cu": "french",
+"d": 1,
+"n": "Cherry clafoutis",
+"t": "55 min",
+"sv": 6,
+"lv": 1,
+"b": "A rustic dessert from the Limousin: sweet cherries baked in a simple custardy batter.",
+"ing": [
+"1 lb sweet cherries, pitted",
+"3 eggs",
+"1/2 cup sugar, plus 1 tbsp for the dish",
+"1/2 cup flour",
+"1 cup whole milk, 1/4 cup heavy cream",
+"1 tsp vanilla, pinch of salt",
+"Butter, for the dish; powdered sugar"
+],
+"st": [
+"Heat the oven to 350°F. Butter a 9-inch baking dish and dust it with sugar.",
+"Spread the cherries in the dish.",
+"Whisk the eggs and sugar, then the flour and salt, then the milk, cream and vanilla until smooth.",
+"Pour the batter over the cherries.",
+"Bake 35 to 40 minutes until puffed and golden and a knife comes out clean. Serve warm, dusted with powdered sugar."
+],
+"te": [
+"custard"
+],
+"q": "cherry clafoutis recipe",
+"src": [
+"gt"
+],
+"nu": [
+250,
+7,
+42,
+7
+],
+"k": [
+"dessert",
+"baking"
+]
+},
+{
+"id": "madeleines",
+"cu": "french",
+"d": 1,
+"n": "Madeleines",
+"t": "30 min plus 1 hr chilling",
+"sv": 12,
+"lv": 2,
+"b": "Little shell-shaped sponge cakes with brown butter and lemon. Chilling the batter gives them their bump. Makes 24.",
+"ing": [
+"3/4 cup (1.5 sticks) butter, plus more for the pan",
+"3 eggs",
+"2/3 cup sugar",
+"1 cup flour, 1 tsp baking powder, pinch of salt",
+"Zest of 1 lemon, 1 tsp vanilla, 1 tbsp honey"
+],
+"st": [
+"Cook the butter until it smells nutty and turns golden brown. Cool slightly.",
+"Whisk the eggs and sugar 3 to 4 minutes until pale and thick. Add the zest, vanilla and honey.",
+"Fold in the flour, baking powder and salt, then the brown butter.",
+"Chill the batter at least 1 hour. Butter and flour a madeleine pan and chill it too.",
+"Fill each shell three-quarters full. Bake at 400°F for 9 to 11 minutes until the edges are golden and the centers have domed.",
+"Turn out at once. Best eaten the day they are made."
+],
+"te": [
+"fold"
+],
+"q": "French madeleines recipe hump",
+"src": [
+"gt"
+],
+"nu": [
+210,
+3,
+24,
+12,
+"2 madeleines"
+],
+"k": [
+"dessert",
+"baking"
+]
+},
+{
 "id": "cacio",
 "cu": "italian",
 "n": "Cacio e pepe",
@@ -1108,6 +1892,259 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "pannacotta",
+"cu": "italian",
+"d": 1,
+"n": "Panna cotta",
+"t": "15 min plus 4 hr chilling",
+"sv": 6,
+"lv": 1,
+"b": "Barely set vanilla cream from Piedmont. The goal is a gentle wobble.",
+"ing": [
+"2 cups heavy cream",
+"1 cup whole milk",
+"1/3 cup sugar",
+"1 packet (2.25 tsp) unflavored gelatin",
+"3 tbsp cold water",
+"1 tsp vanilla extract or 1/2 vanilla bean",
+"Berries or fruit sauce to serve"
+],
+"st": [
+"Sprinkle the gelatin over the cold water; let it soften 5 minutes.",
+"Warm the cream, milk and sugar until steaming and the sugar dissolves. Do not boil.",
+"Off the heat, whisk in the gelatin until dissolved, then the vanilla.",
+"Pour into 6 lightly oiled ramekins or glasses.",
+"Chill at least 4 hours. Unmold by dipping briefly in hot water, or serve in the glass with berries."
+],
+"te": [],
+"q": "panna cotta recipe perfect wobble",
+"src": [
+"savit"
+],
+"nu": [
+350,
+4,
+17,
+30
+],
+"k": [
+"dessert"
+]
+},
+{
+"id": "amatriciana",
+"cu": "italian",
+"n": "Bucatini all'amatriciana",
+"t": "35 min",
+"sv": 4,
+"lv": 1,
+"b": "Rome's tomato pasta with crisp guanciale, chili and Pecorino.",
+"ing": [
+"12 oz bucatini or spaghetti",
+"5 oz guanciale (or pancetta), in strips",
+"1/4 cup dry white wine",
+"28 oz can whole tomatoes, crushed by hand",
+"Pinch of red pepper flakes",
+"2 oz Pecorino Romano, finely grated"
+],
+"st": [
+"Cook the guanciale slowly from a cold pan until the fat renders and the edges crisp.",
+"Add the chili, then the wine; let it bubble off.",
+"Add the tomatoes and simmer 15 minutes until thick. Season lightly; the guanciale and cheese are salty.",
+"Cook the pasta 2 minutes short of al dente and move it to the sauce with a ladle of pasta water.",
+"Toss over the heat until glossy. Off the heat, toss in most of the Pecorino and serve with the rest."
+],
+"te": [
+"pasta"
+],
+"q": "amatriciana recipe authentic Roman",
+"src": [
+"rome"
+],
+"nu": [
+600,
+22,
+70,
+24
+],
+"k": [
+"pasta"
+]
+},
+{
+"id": "ossobuco",
+"cu": "italian",
+"n": "Osso buco alla milanese",
+"t": "3 hr",
+"sv": 4,
+"lv": 2,
+"b": "Veal shanks braised in white wine until falling from the bone, topped with lemony gremolata.",
+"ing": [
+"4 veal shanks, 1.5 inches thick",
+"Flour for dredging",
+"3 tbsp olive oil, 2 tbsp butter",
+"1 onion, 1 carrot, 1 celery stalk, diced",
+"3 garlic cloves",
+"1 cup dry white wine",
+"14 oz can diced tomatoes",
+"2 cups chicken or veal stock",
+"Thyme, 1 bay leaf",
+"Gremolata: zest of 1 lemon, 3 tbsp chopped parsley, 1 garlic clove, minced"
+],
+"st": [
+"Heat the oven to 325°F. Tie each shank around its middle with string so it holds its shape. Season and dredge in flour.",
+"Sear the shanks in oil until well browned on both sides. Set aside.",
+"Add the butter and cook the onion, carrot and celery until soft. Add the garlic.",
+"Add the wine and reduce by half. Add tomatoes, stock and herbs; return the shanks.",
+"Cover and braise in the oven about 2 hours until the meat pulls away from the bone.",
+"Mix the gremolata and scatter it over just before serving. Serve with risotto or polenta."
+],
+"te": [
+"sear",
+"braise"
+],
+"q": "osso buco recipe milanese",
+"src": [
+"savit"
+],
+"nu": [
+560,
+52,
+16,
+28
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "piccata",
+"cu": "italian",
+"n": "Chicken piccata",
+"t": "30 min",
+"sv": 4,
+"lv": 1,
+"b": "Thin chicken cutlets in a bright pan sauce of lemon, capers and butter.",
+"ing": [
+"2 large chicken breasts, halved horizontally and pounded 1/4 inch thick",
+"1/2 cup flour, seasoned with salt and pepper",
+"2 tbsp olive oil",
+"4 tbsp cold butter",
+"1/2 cup dry white wine",
+"1/2 cup chicken stock",
+"3 tbsp lemon juice",
+"2 tbsp capers, rinsed",
+"Chopped parsley"
+],
+"st": [
+"Dredge the cutlets in flour and shake off the excess.",
+"Cook in oil over medium-high heat, 2 to 3 minutes per side, until golden and 165°F inside. Set aside.",
+"Add the wine, stock, lemon juice and capers; scrape the pan and reduce by half.",
+"Off the heat, swirl in the cold butter until the sauce is creamy.",
+"Return the chicken to warm through and finish with parsley."
+],
+"te": [
+"saute",
+"pansauce"
+],
+"q": "chicken piccata recipe",
+"src": [
+"savit"
+],
+"nu": [
+390,
+38,
+13,
+19
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "eggplantparm",
+"cu": "italian",
+"n": "Eggplant parmigiana",
+"t": "1 hr 45 min",
+"sv": 6,
+"lv": 2,
+"b": "Melanzane alla parmigiana: layers of golden eggplant, tomato, mozzarella and Parmigiano.",
+"ing": [
+"2 large eggplants, sliced 1/3 inch thick",
+"Salt and olive oil",
+"28 oz can whole tomatoes, crushed",
+"2 garlic cloves, smashed",
+"Fresh basil",
+"8 oz fresh mozzarella, drained and torn",
+"1 cup grated Parmigiano Reggiano"
+],
+"st": [
+"Salt the eggplant slices and let them sit 30 minutes. Pat very dry.",
+"Fry in olive oil until golden on both sides, or brush with oil and roast at 425°F for 20 to 25 minutes, flipping once.",
+"Simmer the tomatoes with garlic, basil and salt for 15 minutes.",
+"In a baking dish, layer sauce, eggplant, mozzarella, Parmigiano and basil. Repeat 3 or 4 times, ending with sauce and cheese.",
+"Bake at 375°F for 35 to 40 minutes until bubbling. Rest 20 minutes before cutting."
+],
+"te": [
+"saute"
+],
+"q": "eggplant parmigiana authentic Italian recipe",
+"src": [
+"savit"
+],
+"nu": [
+420,
+19,
+20,
+30
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "aglio",
+"cu": "italian",
+"n": "Spaghetti aglio e olio",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "Garlic, olive oil and chili. The pantry pasta that teaches the pasta-water emulsion.",
+"ing": [
+"1 lb spaghetti",
+"1/2 cup extra-virgin olive oil",
+"6 garlic cloves, thinly sliced",
+"1/2 tsp red pepper flakes",
+"1/4 cup chopped parsley",
+"Parmigiano (optional)"
+],
+"st": [
+"Start the garlic in the cold oil and warm over medium-low until pale golden, 3 to 4 minutes. Add the chili and take it off the heat.",
+"Cook the pasta in less water than usual until 1 minute short of al dente.",
+"Move the pasta to the garlic oil with a generous ladle of pasta water.",
+"Toss hard over medium heat until the oil and water turn into a creamy, clinging sauce.",
+"Toss in the parsley and serve."
+],
+"te": [
+"pasta",
+"emulsion"
+],
+"q": "spaghetti aglio e olio technique",
+"src": [
+"rome"
+],
+"nu": [
+670,
+15,
+86,
+29
+],
+"k": [
+"pasta",
+"veg"
+]
+},
+{
 "id": "greek",
 "cu": "med",
 "n": "Horiatiki (Greek salad)",
@@ -1328,739 +2365,6 @@ window.MISE_DATA = {
 ]
 },
 {
-"id": "gumbo",
-"cu": "creole",
-"n": "Chicken and andouille gumbo",
-"t": "2 hr 30 min",
-"sv": 8,
-"lv": 3,
-"b": "Louisiana's signature stew, built on a dark roux the color of chocolate.",
-"ing": [
-"1/2 cup neutral oil",
-"1/2 cup flour",
-"1 large onion, 1 green bell pepper, 2 celery stalks, diced",
-"4 garlic cloves, minced",
-"1 lb andouille sausage, sliced",
-"2 lb boneless chicken thighs",
-"6 cups chicken stock",
-"2 bay leaves, 1 tsp thyme, 1/2 tsp cayenne",
-"1 cup sliced okra or 1 tbsp filé powder",
-"Cooked white rice, scallions"
-],
-"st": [
-"Brown the sausage; set aside. Brown the chicken in the same pot; set aside.",
-"Add the oil and flour. Stir constantly over medium-low heat 30 to 45 minutes until dark brown.",
-"Add onion, pepper and celery right away to stop the roux cooking; stir 5 minutes. Add garlic.",
-"Whisk in the stock gradually. Add bay, thyme, cayenne, sausage and chicken.",
-"Simmer 1 to 1.5 hours, skimming fat. Add okra for the last 30 minutes.",
-"Shred the chicken back in and season. If using filé, stir it in off the heat. Serve over rice with scallions."
-],
-"te": [
-"roux",
-"sear",
-"braise"
-],
-"q": "chicken andouille gumbo dark roux",
-"src": [
-"nola",
-"fw"
-],
-"nu": [
-520,
-34,
-30,
-29,
-"with rice"
-],
-"k": [
-"soups",
-"poultry"
-]
-},
-{
-"id": "etouffee",
-"cu": "creole",
-"n": "Shrimp étouffée",
-"t": "45 min",
-"sv": 4,
-"lv": 2,
-"b": "Shrimp smothered in a buttery blond-roux gravy over rice.",
-"ing": [
-"4 tbsp butter",
-"1/4 cup flour",
-"1 onion, 1/2 green bell pepper, 1 celery stalk, finely diced",
-"3 garlic cloves",
-"1 tbsp tomato paste",
-"1.5 cups shrimp or seafood stock",
-"2 tsp Creole seasoning",
-"1.5 lb shrimp, peeled",
-"Scallions, parsley, hot sauce, rice"
-],
-"st": [
-"Melt butter, whisk in flour and cook, stirring, to a peanut-butter color, 6 to 8 minutes.",
-"Add onion, pepper and celery; cook 5 minutes. Add garlic and tomato paste.",
-"Whisk in the stock and seasoning. Simmer 15 minutes until thick.",
-"Add the shrimp and cook 3 to 4 minutes until just pink.",
-"Finish with scallions, parsley and hot sauce. Serve over rice."
-],
-"te": [
-"roux",
-"saute"
-],
-"q": "shrimp etouffee recipe New Orleans",
-"src": [
-"nola",
-"fw"
-],
-"nu": [
-430,
-38,
-38,
-14,
-"with rice"
-],
-"k": [
-"seafood"
-]
-},
-{
-"id": "newberg",
-"cu": "creole",
-"n": "Lobster Newberg",
-"t": "25 min",
-"sv": 4,
-"lv": 2,
-"b": "A Gilded Age New York dish from Delmonico's: lobster in sherry cream thickened with egg yolks.",
-"ing": [
-"1 lb cooked lobster meat, in chunks",
-"3 tbsp butter",
-"1/4 cup dry sherry or cognac",
-"1 cup heavy cream",
-"3 egg yolks",
-"Pinch each of cayenne and nutmeg",
-"Toast points or puff pastry shells"
-],
-"st": [
-"Warm the lobster gently in butter for 2 minutes.",
-"Add the sherry and simmer 1 minute.",
-"Add 3/4 cup cream and bring to a bare simmer.",
-"Whisk the yolks with the remaining cream. Temper with a ladle of the hot cream, then stir back into the pan.",
-"Cook on low, stirring, until it coats a spoon. Do not boil. Season with cayenne, nutmeg and salt. Serve over toast."
-],
-"te": [
-"custard",
-"mother"
-],
-"q": "lobster Newberg classic recipe",
-"src": [
-"nola"
-],
-"nu": [
-460,
-26,
-14,
-33,
-"with toast"
-],
-"k": [
-"seafood"
-]
-},
-{
-"id": "foster",
-"d": 1,
-"cu": "creole",
-"n": "Bananas Foster",
-"t": "10 min",
-"sv": 4,
-"lv": 1,
-"b": "Created in New Orleans in the 1950s. Bananas in rum caramel over vanilla ice cream.",
-"ing": [
-"4 tbsp butter",
-"1/2 cup dark brown sugar",
-"1/2 tsp cinnamon",
-"3 firm-ripe bananas, halved lengthwise",
-"1/4 cup dark rum",
-"Vanilla ice cream"
-],
-"st": [
-"Melt butter, sugar and cinnamon in a skillet until bubbling.",
-"Add the bananas and cook 1 to 2 minutes per side.",
-"Take the pan off the heat and add the rum.",
-"Return to the heat and carefully ignite with a long lighter, away from anything overhead. Let the flames die down.",
-"Spoon over ice cream right away."
-],
-"te": [
-"pansauce"
-],
-"q": "bananas foster recipe flambe",
-"src": [
-"nola"
-],
-"nu": [
-430,
-3,
-62,
-18,
-"with ice cream"
-],
-"k": [
-"dessert"
-]
-},
-{
-"id": "teriyaki",
-"cu": "asian",
-"n": "Chicken teriyaki",
-"t": "25 min",
-"sv": 4,
-"lv": 1,
-"b": "Japanese home cooking: crisp-skinned thighs glazed in soy, mirin and sake.",
-"ing": [
-"1.5 lb boneless, skin-on chicken thighs",
-"1/4 cup soy sauce",
-"1/4 cup mirin",
-"1/4 cup sake",
-"2 tbsp sugar",
-"Steamed rice, scallions"
-],
-"st": [
-"Stir together soy, mirin, sake and sugar.",
-"Dry the chicken. Start it skin-side down in a cold skillet over medium heat; cook 8 to 10 minutes until the skin is crisp.",
-"Flip and cook 3 minutes. Pour off the fat.",
-"Add the sauce and simmer, turning the chicken, until it reduces to a shiny glaze and the chicken reaches 165°F.",
-"Slice and serve over rice with the glaze."
-],
-"te": [
-"sear",
-"pansauce"
-],
-"q": "authentic chicken teriyaki recipe Japanese",
-"src": [],
-"nu": [
-560,
-34,
-52,
-21,
-"with rice"
-],
-"k": [
-"poultry"
-]
-},
-{
-"id": "friedrice",
-"cu": "asian",
-"n": "Egg fried rice",
-"t": "15 min",
-"sv": 4,
-"lv": 1,
-"b": "Chinese weeknight classic. Cold day-old rice and a very hot pan.",
-"ing": [
-"4 cups cold cooked rice, clumps broken up",
-"3 eggs, beaten",
-"4 scallions, whites and greens separated",
-"2 garlic cloves, minced",
-"3 tbsp neutral oil",
-"1 tbsp soy sauce",
-"1 tsp toasted sesame oil",
-"Salt and white pepper"
-],
-"st": [
-"Heat a wok or large skillet until smoking. Add 1 tbsp oil and scramble the eggs just until set; remove.",
-"Add the remaining oil, scallion whites and garlic for 10 seconds.",
-"Add the rice and press and toss for 3 minutes until each grain is hot and separate.",
-"Pour soy sauce around the edge of the pan. Season with salt and white pepper.",
-"Return the eggs with the scallion greens and sesame oil; toss and serve."
-],
-"te": [
-"mise",
-"wok"
-],
-"q": "egg fried rice technique",
-"src": [],
-"nu": [
-370,
-10,
-47,
-15
-],
-"k": [
-"rice",
-"veg"
-]
-},
-{
-"id": "greencurry",
-"cu": "asian",
-"n": "Thai green curry with chicken",
-"t": "30 min",
-"sv": 4,
-"lv": 1,
-"b": "Curry paste fried in coconut cream, then simmered with chicken and vegetables.",
-"ing": [
-"13.5 oz can full-fat coconut milk, unshaken",
-"3 tbsp green curry paste",
-"1 lb boneless chicken thighs, sliced",
-"1 cup chicken stock",
-"2 cups vegetables: Thai eggplant, green beans or bamboo shoots",
-"1 tbsp fish sauce",
-"2 tsp palm or brown sugar",
-"Thai basil, lime, jasmine rice"
-],
-"st": [
-"Spoon the thick cream from the top of the can into a pot and cook until it sizzles and the oil separates.",
-"Fry the curry paste in it for 2 minutes until fragrant.",
-"Add the chicken and stir to coat.",
-"Add the remaining coconut milk, stock and vegetables; simmer 10 minutes.",
-"Season with fish sauce and sugar. Finish with basil and lime; serve with rice."
-],
-"te": [
-"wok"
-],
-"q": "Thai green curry recipe authentic",
-"src": [],
-"nu": [
-560,
-28,
-50,
-28,
-"with rice"
-],
-"k": [
-"poultry"
-]
-},
-{
-"id": "carnitas",
-"cu": "mexican",
-"n": "Carnitas tacos",
-"t": "3 hr 30 min",
-"sv": 8,
-"lv": 2,
-"b": "Pork shoulder braised until it falls apart, then crisped. Served with onion, cilantro and lime.",
-"ing": [
-"3 lb boneless pork shoulder, in 2-inch chunks",
-"1 tbsp kosher salt",
-"1 orange, halved",
-"1 onion, quartered",
-"6 garlic cloves",
-"2 bay leaves, 1 tsp cumin, 1 tsp Mexican oregano",
-"2 tbsp lard or oil",
-"Corn tortillas, diced onion, cilantro, salsa verde, limes"
-],
-"st": [
-"Heat the oven to 300°F. Toss the pork with salt, cumin and oregano.",
-"Pack it in a baking dish with the onion, garlic, bay and squeezed orange halves. Add the lard and 1/2 cup water.",
-"Cover tightly and braise 3 hours until very tender.",
-"Shred into large pieces and moisten with some of the cooking juices.",
-"Broil or pan-fry until the edges are crisp. Serve on warm tortillas with onion, cilantro, salsa and lime."
-],
-"te": [
-"braise",
-"sear"
-],
-"q": "carnitas recipe authentic crispy",
-"src": [],
-"nu": [
-520,
-36,
-26,
-30,
-"about 3 tacos"
-],
-"k": [
-"meat",
-"street"
-]
-},
-{
-"id": "butterchicken",
-"cu": "indian",
-"n": "Butter chicken",
-"t": "50 min plus marinating",
-"sv": 4,
-"lv": 2,
-"b": "Murgh makhani: charred yogurt-marinated chicken in a smooth tomato, butter and cream sauce.",
-"ing": [
-"1.5 lb boneless chicken thighs, in chunks",
-"1/2 cup plain yogurt",
-"1 tbsp each grated ginger and garlic",
-"2 tsp garam masala, 1 tsp turmeric, 2 tsp Kashmiri chili powder",
-"4 tbsp butter",
-"1 onion, finely chopped",
-"14 oz can crushed tomatoes",
-"1/2 cup heavy cream",
-"1 tsp dried fenugreek leaves (kasuri methi), 1 tsp sugar",
-"Basmati rice or naan"
-],
-"st": [
-"Marinate the chicken in yogurt, half the ginger and garlic, half the spices and salt for 1 to 8 hours.",
-"Broil or sear the chicken on high heat until charred at the edges.",
-"Melt the butter; cook the onion until golden. Add the remaining ginger, garlic and spices for 30 seconds.",
-"Add tomatoes and simmer 15 minutes. Blend smooth if you like.",
-"Stir in cream, sugar and fenugreek. Add the chicken and simmer 5 to 10 minutes until it reaches 165°F."
-],
-"te": [
-"wok",
-"sear"
-],
-"q": "butter chicken murgh makhani recipe",
-"src": [],
-"nu": [
-640,
-38,
-48,
-33,
-"with rice"
-],
-"k": [
-"poultry"
-]
-},
-{
-"id": "demiglace",
-"cu": "french",
-"n": "Classic demi-glace",
-"t": "9 hr mostly unattended",
-"sv": 12,
-"lv": 3,
-"b": "The full method: roasted-bone brown stock, espagnole, and a long reduction. Makes about 1 quart; freeze it in cubes.",
-"ing": [
-"5 lb veal or beef bones, with some knuckle or shin",
-"1 large onion, 2 carrots, 2 celery stalks, in chunks",
-"2 tbsp tomato paste",
-"1 cup dry red wine",
-"5 quarts cold water",
-"Bouquet garni: parsley stems, thyme, 2 bay leaves, 10 peppercorns",
-"3 tbsp butter",
-"3 tbsp flour"
-],
-"st": [
-"Roast the bones at 425°F for 45 minutes. Add the vegetables, smear on the tomato paste and roast 20 minutes more until deep brown.",
-"Move everything to a stockpot. Pour off the fat, then deglaze the roasting pan with the wine and scrape it into the pot.",
-"Add the water and bouquet garni. Simmer very gently 6 to 8 hours, skimming. Strain; you should have about 2 quarts of brown stock.",
-"Espagnole: cook the butter and flour to a brown roux. Whisk in half the stock and simmer 45 minutes, skimming.",
-"Add the remaining stock and reduce by half, skimming, until it coats a spoon.",
-"Strain through a fine sieve. Cool, then refrigerate up to 1 week or freeze in ice cube trays."
-],
-"te": [
-"demi",
-"stock",
-"roux",
-"mother"
-],
-"q": "classic demi-glace recipe from scratch veal stock",
-"src": [
-"cjp"
-],
-"nu": [
-70,
-6,
-4,
-3,
-"about 1/3 cup"
-],
-"k": [
-"sauces"
-]
-},
-{
-"id": "quickdemi",
-"cu": "french",
-"n": "Weeknight demi-glace",
-"t": "45 min",
-"sv": 4,
-"lv": 1,
-"b": "A shortcut from boxed stock. Gelatin supplies the body that roasted bones would. Makes about 3/4 cup.",
-"ing": [
-"4 cups unsalted beef stock",
-"1 packet (2.25 tsp) unflavored gelatin",
-"1 tbsp butter",
-"1 shallot, minced",
-"1 tbsp tomato paste",
-"1/2 cup dry red wine",
-"1 thyme sprig, 1 bay leaf"
-],
-"st": [
-"Sprinkle the gelatin over 1/2 cup of the cold stock and let it soften.",
-"Brown the shallot in butter. Add the tomato paste and cook until it darkens.",
-"Add the wine and reduce to a syrup.",
-"Add all the stock, the gelatin and the herbs. Boil steadily, skimming, until reduced to about 3/4 cup and glossy, 30 to 35 minutes.",
-"Strain. Season only now."
-],
-"te": [
-"demi",
-"pansauce"
-],
-"q": "quick demi-glace with store bought stock and gelatin",
-"src": [],
-"nu": [
-60,
-5,
-4,
-3,
-"about 3 tbsp"
-],
-"k": [
-"sauces"
-]
-},
-{
-"id": "bordelaise",
-"cu": "french",
-"n": "Steak with sauce bordelaise",
-"t": "35 min",
-"sv": 2,
-"lv": 2,
-"b": "Red wine and shallot reduced, then finished with demi-glace and butter. The classic use for demi-glace.",
-"ing": [
-"2 ribeye or strip steaks",
-"2 shallots, minced",
-"1 cup dry red wine, ideally Bordeaux",
-"1 thyme sprig, 1 bay leaf",
-"1/2 cup demi-glace",
-"2 tbsp cold butter",
-"1 tbsp neutral oil"
-],
-"st": [
-"Simmer the shallots, wine, thyme and bay until reduced to about 1/4 cup.",
-"Add the demi-glace and simmer 5 minutes until it coats a spoon. Strain if you like it smooth.",
-"Salt the steaks and sear in a hot skillet, 3 to 4 minutes per side for medium-rare (130°F). Rest 5 minutes.",
-"Pour off the fat, add the sauce to the skillet and scrape up the fond.",
-"Off the heat, swirl in the cold butter. Season and spoon over the steaks."
-],
-"te": [
-"demi",
-"sear",
-"pansauce"
-],
-"q": "sauce bordelaise recipe with demi-glace",
-"src": [
-"cjp"
-],
-"nu": [
-820,
-50,
-8,
-58
-],
-"k": [
-"meat",
-"sauces"
-]
-},
-{
-"id": "mousse",
-"cu": "french",
-"d": 1,
-"n": "Chocolate mousse",
-"t": "25 min plus 4 hr chilling",
-"sv": 6,
-"lv": 2,
-"b": "Dark chocolate lightened with whipped egg whites and cream.",
-"ing": [
-"6 oz bittersweet chocolate (60 to 70%), chopped",
-"3 tbsp butter",
-"3 pasteurized eggs, separated",
-"2 tbsp sugar",
-"3/4 cup cold heavy cream",
-"Pinch of salt"
-],
-"st": [
-"Melt the chocolate and butter over barely simmering water. Cool 5 minutes, then stir in the yolks.",
-"Whip the cream to soft peaks.",
-"Whip the whites with the salt to soft peaks, add the sugar and whip until glossy.",
-"Stir one third of the whites into the chocolate, then fold in the rest, then the cream.",
-"Spoon into glasses and chill at least 4 hours."
-],
-"te": [
-"fold"
-],
-"q": "classic French chocolate mousse recipe",
-"src": [
-"gt"
-],
-"nu": [
-340,
-6,
-22,
-27
-],
-"k": [
-"dessert"
-]
-},
-{
-"id": "tatin",
-"cu": "french",
-"d": 1,
-"n": "Tarte Tatin",
-"t": "1 hr 15 min",
-"sv": 8,
-"lv": 2,
-"b": "Apples cooked in caramel under a pastry lid, then flipped.",
-"ing": [
-"6 to 7 firm apples such as Granny Smith or Golden Delicious",
-"3/4 cup sugar",
-"6 tbsp butter",
-"1 sheet (about 9 oz) all-butter puff pastry",
-"Pinch of salt",
-"Crème fraîche to serve"
-],
-"st": [
-"Peel, quarter and core the apples. Heat the oven to 400°F.",
-"In a 10-inch ovenproof skillet, melt the sugar and butter and cook to a light amber caramel.",
-"Pack the apples in tightly, rounded side down. Cook over medium heat 15 to 20 minutes until the caramel is deep amber and the apples begin to soften.",
-"Lay the pastry over the top, tuck the edges inside the pan and cut a few vents.",
-"Bake 25 to 30 minutes until the pastry is deep golden.",
-"Rest 10 minutes, then invert carefully onto a plate with a rim."
-],
-"te": [
-"caramel"
-],
-"q": "tarte tatin recipe technique",
-"src": [
-"gt"
-],
-"nu": [
-390,
-3,
-56,
-18
-],
-"k": [
-"dessert",
-"baking"
-]
-},
-{
-"id": "suzette",
-"cu": "french",
-"d": 1,
-"n": "Crêpes Suzette",
-"t": "1 hr",
-"sv": 4,
-"lv": 2,
-"b": "Thin crêpes warmed in orange butter caramel and flamed with Grand Marnier.",
-"ing": [
-"Crêpes: 1 cup flour, 2 eggs, 1.25 cups milk",
-"2 tbsp melted butter, 1 tbsp sugar, pinch of salt",
-"Sauce: 1/3 cup sugar",
-"6 tbsp butter",
-"Zest and juice of 2 oranges (about 2/3 cup juice)",
-"3 tbsp Grand Marnier, 2 tbsp cognac"
-],
-"st": [
-"Blend the crêpe ingredients until smooth. Rest 30 minutes.",
-"Cook 8 thin crêpes in a lightly buttered 8-inch pan, about 1 minute per side.",
-"Melt the sugar in a wide skillet to a light caramel. Add the butter, then the orange juice and zest; simmer until syrupy.",
-"Fold each crêpe in quarters and warm them in the sauce, turning to coat.",
-"Take the pan off the heat, add the liqueurs, return to the heat and carefully ignite. Serve when the flames die."
-],
-"te": [
-"caramel",
-"pansauce"
-],
-"q": "crepes suzette recipe flambe",
-"src": [
-"gt"
-],
-"nu": [
-480,
-9,
-56,
-23
-],
-"k": [
-"dessert"
-]
-},
-{
-"id": "souffle",
-"cu": "french",
-"d": 1,
-"n": "Chocolate soufflé",
-"t": "35 min",
-"sv": 4,
-"lv": 3,
-"b": "Rises on whipped egg whites alone. Serve the moment it leaves the oven.",
-"ing": [
-"Butter and sugar for four 6 oz ramekins",
-"4 oz bittersweet chocolate, chopped",
-"2 tbsp butter",
-"3 egg yolks",
-"4 egg whites",
-"1/4 cup sugar",
-"Pinch each of salt and cream of tartar"
-],
-"st": [
-"Heat the oven to 400°F. Butter the ramekins with upward strokes and coat with sugar.",
-"Melt the chocolate and butter; cool slightly and whisk in the yolks and salt.",
-"Whip the whites with cream of tartar to soft peaks. Add the sugar gradually and whip to glossy, medium-stiff peaks.",
-"Stir one third of the whites into the chocolate, then fold in the rest.",
-"Fill the ramekins to the top, level them and run a thumb around the rim.",
-"Bake 12 to 14 minutes until risen with a slight wobble. Serve at once."
-],
-"te": [
-"fold"
-],
-"q": "chocolate souffle recipe technique",
-"src": [
-"gt"
-],
-"nu": [
-300,
-8,
-30,
-18
-],
-"k": [
-"dessert",
-"baking"
-]
-},
-{
-"id": "pannacotta",
-"cu": "italian",
-"d": 1,
-"n": "Panna cotta",
-"t": "15 min plus 4 hr chilling",
-"sv": 6,
-"lv": 1,
-"b": "Barely set vanilla cream from Piedmont. The goal is a gentle wobble.",
-"ing": [
-"2 cups heavy cream",
-"1 cup whole milk",
-"1/3 cup sugar",
-"1 packet (2.25 tsp) unflavored gelatin",
-"3 tbsp cold water",
-"1 tsp vanilla extract or 1/2 vanilla bean",
-"Berries or fruit sauce to serve"
-],
-"st": [
-"Sprinkle the gelatin over the cold water; let it soften 5 minutes.",
-"Warm the cream, milk and sugar until steaming and the sugar dissolves. Do not boil.",
-"Off the heat, whisk in the gelatin until dissolved, then the vanilla.",
-"Pour into 6 lightly oiled ramekins or glasses.",
-"Chill at least 4 hours. Unmold by dipping briefly in hot water, or serve in the glass with berries."
-],
-"te": [],
-"q": "panna cotta recipe perfect wobble",
-"src": [
-"savit"
-],
-"nu": [
-350,
-4,
-17,
-30
-],
-"k": [
-"dessert"
-]
-},
-{
 "id": "baklava",
 "cu": "med",
 "d": 1,
@@ -2141,556 +2445,6 @@ window.MISE_DATA = {
 "k": [
 "dessert",
 "baking"
-]
-},
-{
-"id": "beignets",
-"cu": "creole",
-"d": 1,
-"n": "New Orleans beignets",
-"t": "45 min plus 2 hr rising",
-"sv": 8,
-"lv": 2,
-"b": "Pillows of fried yeast dough under a heap of powdered sugar. Makes about 24.",
-"ing": [
-"1/2 cup warm water",
-"2.25 tsp (1 packet) active dry yeast",
-"1/4 cup sugar",
-"1/2 cup evaporated milk",
-"1 egg",
-"3.5 cups flour",
-"1/2 tsp salt",
-"2 tbsp soft butter",
-"Oil for frying, powdered sugar"
-],
-"st": [
-"Stir the yeast and a pinch of the sugar into the warm water; wait 5 minutes until foamy.",
-"Mix in the remaining sugar, milk, egg, salt and half the flour. Add the butter and the rest of the flour; knead to a soft dough.",
-"Cover and let rise until doubled, about 2 hours.",
-"Roll to 1/4 inch thick and cut into 2.5-inch squares.",
-"Fry in 360°F oil, a few at a time, 1 to 1.5 minutes per side until puffed and golden.",
-"Drain and bury in powdered sugar. Eat hot."
-],
-"te": [],
-"q": "New Orleans beignets recipe",
-"src": [
-"nola",
-"fw"
-],
-"nu": [
-330,
-7,
-52,
-10,
-"about 3 beignets"
-],
-"k": [
-"dessert",
-"breakfast",
-"baking",
-"street"
-]
-},
-{
-"id": "mangorice",
-"cu": "asian",
-"d": 1,
-"n": "Mango sticky rice",
-"t": "40 min plus soaking",
-"sv": 4,
-"lv": 1,
-"b": "Thai steamed glutinous rice soaked in sweet-salty coconut milk, with ripe mango.",
-"ing": [
-"1.5 cups Thai glutinous (sticky) rice",
-"13.5 oz can coconut milk",
-"1/3 cup sugar",
-"3/4 tsp salt, divided",
-"1 tsp cornstarch",
-"2 ripe mangoes, sliced",
-"Toasted sesame seeds"
-],
-"st": [
-"Rinse the rice until the water runs clear and soak at least 4 hours. Drain.",
-"Steam in a cloth-lined steamer 20 to 25 minutes until tender and translucent.",
-"Warm 1 cup of the coconut milk with the sugar and 1/2 tsp salt until dissolved. Stir into the hot rice, cover and rest 20 minutes.",
-"Simmer the remaining coconut milk with the cornstarch and 1/4 tsp salt until slightly thick.",
-"Serve the rice with mango, the coconut sauce and sesame seeds."
-],
-"te": [],
-"q": "Thai mango sticky rice recipe authentic",
-"src": [],
-"nu": [
-520,
-7,
-92,
-15
-],
-"k": [
-"dessert",
-"street"
-]
-},
-{
-"id": "churros",
-"cu": "mexican",
-"d": 1,
-"n": "Churros with chocolate",
-"t": "40 min",
-"sv": 6,
-"lv": 2,
-"b": "Crisp ridged fritters rolled in cinnamon sugar, with a thick chocolate dip.",
-"ing": [
-"1 cup water",
-"2 tbsp butter",
-"1 tbsp sugar, 1/4 tsp salt",
-"1 cup flour",
-"1 egg",
-"Oil for frying",
-"1/2 cup sugar mixed with 1 tsp cinnamon",
-"Dip: 4 oz dark chocolate, 1/2 cup heavy cream"
-],
-"st": [
-"Boil the water, butter, sugar and salt. Add the flour all at once and stir hard until the dough pulls from the pan.",
-"Cool 5 minutes, then beat in the egg until smooth.",
-"Load into a piping bag with a large open star tip. The ridges help the churros cook evenly.",
-"Pipe 5-inch lengths into 360°F oil, snipping with scissors. Fry about 2 minutes per side until deep golden.",
-"Drain and roll in cinnamon sugar.",
-"Heat the cream, pour over the chocolate and stir smooth for dipping."
-],
-"te": [],
-"q": "churros recipe with chocolate sauce",
-"src": [],
-"nu": [
-380,
-5,
-44,
-21,
-"with chocolate dip"
-],
-"k": [
-"dessert",
-"street"
-]
-},
-{
-"id": "kheer",
-"cu": "indian",
-"d": 1,
-"n": "Kheer (rice pudding)",
-"t": "1 hr",
-"sv": 4,
-"lv": 1,
-"b": "Basmati rice simmered in milk with cardamom and saffron until thick and creamy.",
-"ing": [
-"1/4 cup basmati rice",
-"4 cups whole milk",
-"1/4 cup sugar",
-"4 green cardamom pods, crushed",
-"Pinch of saffron",
-"2 tbsp sliced almonds or pistachios",
-"1 tbsp raisins (optional)"
-],
-"st": [
-"Rinse the rice and soak it 20 minutes; drain.",
-"Bring the milk to a boil in a heavy pot, then lower to a simmer.",
-"Add the rice and cardamom. Simmer 40 to 45 minutes, stirring often and scraping the bottom, until thick and the rice is very soft.",
-"Stir in the sugar, saffron, nuts and raisins; cook 5 minutes more.",
-"Serve warm or chilled. It thickens as it cools."
-],
-"te": [],
-"q": "kheer recipe Indian rice pudding",
-"src": [],
-"nu": [
-260,
-9,
-36,
-9
-],
-"k": [
-"dessert"
-]
-},
-{
-"id": "quiche",
-"cu": "french",
-"n": "Quiche Lorraine",
-"t": "1 hr 30 min",
-"sv": 8,
-"lv": 2,
-"b": "Bacon and Gruyère in a just-set custard inside a crisp, blind-baked crust.",
-"ing": [
-"1 unbaked 9-inch deep pie crust",
-"6 oz thick bacon, diced",
-"1 cup grated Gruyère",
-"3 eggs plus 1 yolk",
-"1.5 cups heavy cream, or half cream and half milk",
-"1/2 tsp salt, pinch of nutmeg and white pepper"
-],
-"st": [
-"Heat the oven to 375°F. Line the crust with parchment, fill with pie weights or dried beans and bake 20 minutes. Remove the weights and bake 5 to 10 minutes more until dry and pale gold.",
-"Lower the oven to 325°F. Cook the bacon until just crisp; drain.",
-"Whisk the eggs, yolk, cream, salt, nutmeg and pepper.",
-"Scatter the bacon and cheese in the crust and pour in the custard.",
-"Bake 35 to 45 minutes until set at the edges with a slight wobble in the center. Rest 15 minutes before slicing."
-],
-"te": [
-"custard"
-],
-"q": "quiche lorraine recipe blind bake",
-"src": [
-"gt"
-],
-"nu": [
-430,
-13,
-19,
-34
-],
-"k": [
-"breakfast",
-"baking"
-]
-},
-{
-"id": "gratin",
-"cu": "french",
-"n": "Gratin dauphinois",
-"t": "1 hr 45 min",
-"sv": 6,
-"lv": 1,
-"b": "Thin potato slices baked slowly in garlicky cream until tender and browned on top.",
-"ing": [
-"2.5 lb Yukon Gold potatoes, peeled and sliced 1/8 inch thick",
-"2 cups heavy cream",
-"1 cup whole milk",
-"2 garlic cloves, 1 halved and 1 minced",
-"1 tbsp butter",
-"1.5 tsp salt, pinch of nutmeg, 2 thyme sprigs"
-],
-"st": [
-"Heat the oven to 325°F. Rub a 2-quart baking dish with the cut garlic, then the butter.",
-"Do not rinse the potato slices; their starch thickens the cream.",
-"Simmer the potatoes with the cream, milk, minced garlic, salt, nutmeg and thyme for 10 minutes, stirring gently, until the liquid starts to thicken.",
-"Pour into the dish and level the top.",
-"Bake 60 to 75 minutes until deeply browned and a knife slides through with no resistance. Rest 15 minutes."
-],
-"te": [
-"knife"
-],
-"q": "gratin dauphinois recipe",
-"src": [
-"gt"
-],
-"nu": [
-470,
-7,
-38,
-32
-],
-"k": [
-"salads",
-"veg"
-]
-},
-{
-"id": "moules",
-"cu": "french",
-"n": "Moules marinières",
-"t": "25 min",
-"sv": 4,
-"lv": 1,
-"b": "Mussels steamed open in white wine, shallots and butter. Serve with bread or fries for the broth.",
-"ing": [
-"4 lb live mussels, scrubbed and debearded",
-"3 tbsp butter",
-"2 shallots, minced",
-"3 garlic cloves, minced",
-"1 cup dry white wine",
-"2 thyme sprigs, 1 bay leaf",
-"1/4 cup heavy cream (optional)",
-"Chopped parsley, crusty bread"
-],
-"st": [
-"Discard any mussels with cracked shells, and any open ones that do not close when tapped.",
-"Soften the shallots and garlic in the butter in a wide pot.",
-"Add the wine and herbs and bring to a boil.",
-"Add the mussels, cover and cook 4 to 6 minutes, shaking the pot, until they open. Throw away any that stay closed.",
-"Lift the mussels into bowls. Stir the cream into the broth, add parsley and pour over."
-],
-"te": [
-"saute",
-"pansauce"
-],
-"q": "moules marinieres recipe",
-"src": [
-"gt"
-],
-"nu": [
-330,
-28,
-12,
-14,
-"without bread"
-],
-"k": [
-"seafood"
-]
-},
-{
-"id": "pouletcreme",
-"cu": "french",
-"n": "Chicken fricassée with mushrooms",
-"t": "1 hr",
-"sv": 4,
-"lv": 1,
-"b": "Poulet à la crème: chicken simmered in white wine and stock, finished with crème fraîche. A lesson in velouté.",
-"ing": [
-"3 lb bone-in chicken thighs and drumsticks",
-"2 tbsp butter",
-"8 oz mushrooms, quartered",
-"1 onion, finely chopped",
-"2 tbsp flour",
-"1/2 cup dry white wine",
-"1.5 cups chicken stock",
-"1/2 cup crème fraîche or heavy cream",
-"Thyme, tarragon or parsley, squeeze of lemon"
-],
-"st": [
-"Salt the chicken. Cook it in butter over medium heat until the skin firms and turns lightly golden; it should not brown deeply. Set aside.",
-"Cook the onion and mushrooms in the same pan until soft.",
-"Stir in the flour for 1 minute, then add the wine and stock and scrape the pan.",
-"Return the chicken, add thyme, cover and simmer 30 to 35 minutes until it reaches 165°F.",
-"Lift out the chicken. Reduce the sauce until it coats a spoon, stir in the crème fraîche and lemon, and add the herbs. Spoon over the chicken."
-],
-"te": [
-"braise",
-"mother"
-],
-"q": "chicken fricassee French recipe",
-"src": [
-"gt"
-],
-"nu": [
-620,
-46,
-9,
-42
-],
-"k": [
-"poultry"
-]
-},
-{
-"id": "amatriciana",
-"cu": "italian",
-"n": "Bucatini all'amatriciana",
-"t": "35 min",
-"sv": 4,
-"lv": 1,
-"b": "Rome's tomato pasta with crisp guanciale, chili and Pecorino.",
-"ing": [
-"12 oz bucatini or spaghetti",
-"5 oz guanciale (or pancetta), in strips",
-"1/4 cup dry white wine",
-"28 oz can whole tomatoes, crushed by hand",
-"Pinch of red pepper flakes",
-"2 oz Pecorino Romano, finely grated"
-],
-"st": [
-"Cook the guanciale slowly from a cold pan until the fat renders and the edges crisp.",
-"Add the chili, then the wine; let it bubble off.",
-"Add the tomatoes and simmer 15 minutes until thick. Season lightly; the guanciale and cheese are salty.",
-"Cook the pasta 2 minutes short of al dente and move it to the sauce with a ladle of pasta water.",
-"Toss over the heat until glossy. Off the heat, toss in most of the Pecorino and serve with the rest."
-],
-"te": [
-"pasta"
-],
-"q": "amatriciana recipe authentic Roman",
-"src": [
-"rome"
-],
-"nu": [
-600,
-22,
-70,
-24
-],
-"k": [
-"pasta"
-]
-},
-{
-"id": "ossobuco",
-"cu": "italian",
-"n": "Osso buco alla milanese",
-"t": "3 hr",
-"sv": 4,
-"lv": 2,
-"b": "Veal shanks braised in white wine until falling from the bone, topped with lemony gremolata.",
-"ing": [
-"4 veal shanks, 1.5 inches thick",
-"Flour for dredging",
-"3 tbsp olive oil, 2 tbsp butter",
-"1 onion, 1 carrot, 1 celery stalk, diced",
-"3 garlic cloves",
-"1 cup dry white wine",
-"14 oz can diced tomatoes",
-"2 cups chicken or veal stock",
-"Thyme, 1 bay leaf",
-"Gremolata: zest of 1 lemon, 3 tbsp chopped parsley, 1 garlic clove, minced"
-],
-"st": [
-"Heat the oven to 325°F. Tie each shank around its middle with string so it holds its shape. Season and dredge in flour.",
-"Sear the shanks in oil until well browned on both sides. Set aside.",
-"Add the butter and cook the onion, carrot and celery until soft. Add the garlic.",
-"Add the wine and reduce by half. Add tomatoes, stock and herbs; return the shanks.",
-"Cover and braise in the oven about 2 hours until the meat pulls away from the bone.",
-"Mix the gremolata and scatter it over just before serving. Serve with risotto or polenta."
-],
-"te": [
-"sear",
-"braise"
-],
-"q": "osso buco recipe milanese",
-"src": [
-"savit"
-],
-"nu": [
-560,
-52,
-16,
-28
-],
-"k": [
-"meat"
-]
-},
-{
-"id": "piccata",
-"cu": "italian",
-"n": "Chicken piccata",
-"t": "30 min",
-"sv": 4,
-"lv": 1,
-"b": "Thin chicken cutlets in a bright pan sauce of lemon, capers and butter.",
-"ing": [
-"2 large chicken breasts, halved horizontally and pounded 1/4 inch thick",
-"1/2 cup flour, seasoned with salt and pepper",
-"2 tbsp olive oil",
-"4 tbsp cold butter",
-"1/2 cup dry white wine",
-"1/2 cup chicken stock",
-"3 tbsp lemon juice",
-"2 tbsp capers, rinsed",
-"Chopped parsley"
-],
-"st": [
-"Dredge the cutlets in flour and shake off the excess.",
-"Cook in oil over medium-high heat, 2 to 3 minutes per side, until golden and 165°F inside. Set aside.",
-"Add the wine, stock, lemon juice and capers; scrape the pan and reduce by half.",
-"Off the heat, swirl in the cold butter until the sauce is creamy.",
-"Return the chicken to warm through and finish with parsley."
-],
-"te": [
-"saute",
-"pansauce"
-],
-"q": "chicken piccata recipe",
-"src": [
-"savit"
-],
-"nu": [
-390,
-38,
-13,
-19
-],
-"k": [
-"poultry"
-]
-},
-{
-"id": "eggplantparm",
-"cu": "italian",
-"n": "Eggplant parmigiana",
-"t": "1 hr 45 min",
-"sv": 6,
-"lv": 2,
-"b": "Melanzane alla parmigiana: layers of golden eggplant, tomato, mozzarella and Parmigiano.",
-"ing": [
-"2 large eggplants, sliced 1/3 inch thick",
-"Salt and olive oil",
-"28 oz can whole tomatoes, crushed",
-"2 garlic cloves, smashed",
-"Fresh basil",
-"8 oz fresh mozzarella, drained and torn",
-"1 cup grated Parmigiano Reggiano"
-],
-"st": [
-"Salt the eggplant slices and let them sit 30 minutes. Pat very dry.",
-"Fry in olive oil until golden on both sides, or brush with oil and roast at 425°F for 20 to 25 minutes, flipping once.",
-"Simmer the tomatoes with garlic, basil and salt for 15 minutes.",
-"In a baking dish, layer sauce, eggplant, mozzarella, Parmigiano and basil. Repeat 3 or 4 times, ending with sauce and cheese.",
-"Bake at 375°F for 35 to 40 minutes until bubbling. Rest 20 minutes before cutting."
-],
-"te": [
-"saute"
-],
-"q": "eggplant parmigiana authentic Italian recipe",
-"src": [
-"savit"
-],
-"nu": [
-420,
-19,
-20,
-30
-],
-"k": [
-"veg"
-]
-},
-{
-"id": "aglio",
-"cu": "italian",
-"n": "Spaghetti aglio e olio",
-"t": "20 min",
-"sv": 4,
-"lv": 1,
-"b": "Garlic, olive oil and chili. The pantry pasta that teaches the pasta-water emulsion.",
-"ing": [
-"1 lb spaghetti",
-"1/2 cup extra-virgin olive oil",
-"6 garlic cloves, thinly sliced",
-"1/2 tsp red pepper flakes",
-"1/4 cup chopped parsley",
-"Parmigiano (optional)"
-],
-"st": [
-"Start the garlic in the cold oil and warm over medium-low until pale golden, 3 to 4 minutes. Add the chili and take it off the heat.",
-"Cook the pasta in less water than usual until 1 minute short of al dente.",
-"Move the pasta to the garlic oil with a generous ladle of pasta water.",
-"Toss hard over medium heat until the oil and water turn into a creamy, clinging sauce.",
-"Toss in the parsley and serve."
-],
-"te": [
-"pasta",
-"emulsion"
-],
-"q": "spaghetti aglio e olio technique",
-"src": [
-"rome"
-],
-"nu": [
-670,
-15,
-86,
-29
-],
-"k": [
-"pasta",
-"veg"
 ]
 },
 {
@@ -2912,6 +2666,235 @@ window.MISE_DATA = {
 "k": [
 "veg",
 "baking"
+]
+},
+{
+"id": "gumbo",
+"cu": "creole",
+"n": "Chicken and andouille gumbo",
+"t": "2 hr 30 min",
+"sv": 8,
+"lv": 3,
+"b": "Louisiana's signature stew, built on a dark roux the color of chocolate.",
+"ing": [
+"1/2 cup neutral oil",
+"1/2 cup flour",
+"1 large onion, 1 green bell pepper, 2 celery stalks, diced",
+"4 garlic cloves, minced",
+"1 lb andouille sausage, sliced",
+"2 lb boneless chicken thighs",
+"6 cups chicken stock",
+"2 bay leaves, 1 tsp thyme, 1/2 tsp cayenne",
+"1 cup sliced okra or 1 tbsp filé powder",
+"Cooked white rice, scallions"
+],
+"st": [
+"Brown the sausage; set aside. Brown the chicken in the same pot; set aside.",
+"Add the oil and flour. Stir constantly over medium-low heat 30 to 45 minutes until dark brown.",
+"Add onion, pepper and celery right away to stop the roux cooking; stir 5 minutes. Add garlic.",
+"Whisk in the stock gradually. Add bay, thyme, cayenne, sausage and chicken.",
+"Simmer 1 to 1.5 hours, skimming fat. Add okra for the last 30 minutes.",
+"Shred the chicken back in and season. If using filé, stir it in off the heat. Serve over rice with scallions."
+],
+"te": [
+"roux",
+"sear",
+"braise"
+],
+"q": "chicken andouille gumbo dark roux",
+"src": [
+"nola",
+"fw"
+],
+"nu": [
+520,
+34,
+30,
+29,
+"with rice"
+],
+"k": [
+"soups",
+"poultry"
+]
+},
+{
+"id": "etouffee",
+"cu": "creole",
+"n": "Shrimp étouffée",
+"t": "45 min",
+"sv": 4,
+"lv": 2,
+"b": "Shrimp smothered in a buttery blond-roux gravy over rice.",
+"ing": [
+"4 tbsp butter",
+"1/4 cup flour",
+"1 onion, 1/2 green bell pepper, 1 celery stalk, finely diced",
+"3 garlic cloves",
+"1 tbsp tomato paste",
+"1.5 cups shrimp or seafood stock",
+"2 tsp Creole seasoning",
+"1.5 lb shrimp, peeled",
+"Scallions, parsley, hot sauce, rice"
+],
+"st": [
+"Melt butter, whisk in flour and cook, stirring, to a peanut-butter color, 6 to 8 minutes.",
+"Add onion, pepper and celery; cook 5 minutes. Add garlic and tomato paste.",
+"Whisk in the stock and seasoning. Simmer 15 minutes until thick.",
+"Add the shrimp and cook 3 to 4 minutes until just pink.",
+"Finish with scallions, parsley and hot sauce. Serve over rice."
+],
+"te": [
+"roux",
+"saute"
+],
+"q": "shrimp etouffee recipe New Orleans",
+"src": [
+"nola",
+"fw"
+],
+"nu": [
+430,
+38,
+38,
+14,
+"with rice"
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "newberg",
+"cu": "creole",
+"n": "Lobster Newberg",
+"t": "25 min",
+"sv": 4,
+"lv": 2,
+"b": "A Gilded Age New York dish from Delmonico's: lobster in sherry cream thickened with egg yolks.",
+"ing": [
+"1 lb cooked lobster meat, in chunks",
+"3 tbsp butter",
+"1/4 cup dry sherry or cognac",
+"1 cup heavy cream",
+"3 egg yolks",
+"Pinch each of cayenne and nutmeg",
+"Toast points or puff pastry shells"
+],
+"st": [
+"Warm the lobster gently in butter for 2 minutes.",
+"Add the sherry and simmer 1 minute.",
+"Add 3/4 cup cream and bring to a bare simmer.",
+"Whisk the yolks with the remaining cream. Temper with a ladle of the hot cream, then stir back into the pan.",
+"Cook on low, stirring, until it coats a spoon. Do not boil. Season with cayenne, nutmeg and salt. Serve over toast."
+],
+"te": [
+"custard",
+"mother"
+],
+"q": "lobster Newberg classic recipe",
+"src": [
+"nola"
+],
+"nu": [
+460,
+26,
+14,
+33,
+"with toast"
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "foster",
+"d": 1,
+"cu": "creole",
+"n": "Bananas Foster",
+"t": "10 min",
+"sv": 4,
+"lv": 1,
+"b": "Created in New Orleans in the 1950s. Bananas in rum caramel over vanilla ice cream.",
+"ing": [
+"4 tbsp butter",
+"1/2 cup dark brown sugar",
+"1/2 tsp cinnamon",
+"3 firm-ripe bananas, halved lengthwise",
+"1/4 cup dark rum",
+"Vanilla ice cream"
+],
+"st": [
+"Melt butter, sugar and cinnamon in a skillet until bubbling.",
+"Add the bananas and cook 1 to 2 minutes per side.",
+"Take the pan off the heat and add the rum.",
+"Return to the heat and carefully ignite with a long lighter, away from anything overhead. Let the flames die down.",
+"Spoon over ice cream right away."
+],
+"te": [
+"pansauce"
+],
+"q": "bananas foster recipe flambe",
+"src": [
+"nola"
+],
+"nu": [
+430,
+3,
+62,
+18,
+"with ice cream"
+],
+"k": [
+"dessert"
+]
+},
+{
+"id": "beignets",
+"cu": "creole",
+"d": 1,
+"n": "New Orleans beignets",
+"t": "45 min plus 2 hr rising",
+"sv": 8,
+"lv": 2,
+"b": "Pillows of fried yeast dough under a heap of powdered sugar. Makes about 24.",
+"ing": [
+"1/2 cup warm water",
+"2.25 tsp (1 packet) active dry yeast",
+"1/4 cup sugar",
+"1/2 cup evaporated milk",
+"1 egg",
+"3.5 cups flour",
+"1/2 tsp salt",
+"2 tbsp soft butter",
+"Oil for frying, powdered sugar"
+],
+"st": [
+"Stir the yeast and a pinch of the sugar into the warm water; wait 5 minutes until foamy.",
+"Mix in the remaining sugar, milk, egg, salt and half the flour. Add the butter and the rest of the flour; knead to a soft dough.",
+"Cover and let rise until doubled, about 2 hours.",
+"Roll to 1/4 inch thick and cut into 2.5-inch squares.",
+"Fry in 360°F oil, a few at a time, 1 to 1.5 minutes per side until puffed and golden.",
+"Drain and bury in powdered sugar. Eat hot."
+],
+"te": [],
+"q": "New Orleans beignets recipe",
+"src": [
+"nola",
+"fw"
+],
+"nu": [
+330,
+7,
+52,
+10,
+"about 3 beignets"
+],
+"k": [
+"dessert",
+"breakfast",
+"baking",
+"street"
 ]
 },
 {
@@ -3140,6 +3123,433 @@ window.MISE_DATA = {
 ]
 },
 {
+"id": "dirtyrice",
+"cu": "creole",
+"n": "Dirty rice",
+"t": "45 min",
+"sv": 6,
+"lv": 1,
+"b": "Louisiana rice 'dirtied' with finely chopped chicken livers, ground pork and the trinity.",
+"ing": [
+"1.5 cups long-grain white rice",
+"8 oz chicken livers, trimmed and finely chopped",
+"8 oz ground pork",
+"1 onion, 1 green bell pepper, 2 celery stalks, finely diced",
+"3 garlic cloves",
+"2 tsp Creole seasoning, 1/2 tsp thyme, cayenne to taste",
+"2.5 cups chicken stock",
+"Scallions and parsley"
+],
+"st": [
+"Brown the pork in a heavy pot, then add the livers and cook until no longer pink, mashing them into small bits.",
+"Add the onion, pepper and celery and cook until soft. Add the garlic and seasonings.",
+"Stir in the rice to coat with the fat.",
+"Add the stock, bring to a boil, cover and cook on low 18 minutes.",
+"Rest 10 minutes, fluff, and fold in the scallions and parsley."
+],
+"te": [
+"saute",
+"risotto"
+],
+"q": "dirty rice recipe Louisiana",
+"src": [
+"nola"
+],
+"nu": [
+380,
+20,
+42,
+14
+],
+"k": [
+"rice",
+"meat"
+]
+},
+{
+"id": "grillades",
+"cu": "creole",
+"n": "Grillades and grits",
+"t": "2 hr",
+"sv": 6,
+"lv": 2,
+"b": "A New Orleans brunch classic: thin beef or veal cutlets braised in a rich roux-and-tomato gravy, over grits.",
+"ing": [
+"2 lb beef or veal round, sliced 1/4 inch thick and pounded",
+"1/2 cup flour, seasoned with Creole seasoning",
+"1/4 cup oil",
+"1 onion, 1 green bell pepper, 2 celery stalks, diced",
+"4 garlic cloves",
+"14 oz can diced tomatoes",
+"2 cups beef stock, 1/2 cup red wine",
+"2 bay leaves, 1 tsp thyme, 1 tbsp Worcestershire",
+"Creamy grits, scallions, to serve"
+],
+"st": [
+"Dredge the cutlets in the seasoned flour and brown in the oil in batches. Set aside.",
+"Stir 2 tbsp of the leftover flour into the fat and cook to a peanut-butter color.",
+"Add the onion, pepper and celery and cook 5 minutes; add the garlic.",
+"Add the tomatoes, wine, stock, herbs and Worcestershire, scraping the pot. Return the meat.",
+"Cover and simmer 1 to 1.5 hours until fork-tender. Serve over grits with scallions."
+],
+"te": [
+"roux",
+"sear",
+"braise"
+],
+"q": "grillades and grits recipe",
+"src": [
+"nola",
+"fw"
+],
+"nu": [
+560,
+42,
+40,
+24,
+"with grits"
+],
+"k": [
+"meat",
+"breakfast"
+]
+},
+{
+"id": "rockefeller",
+"cu": "creole",
+"n": "Oysters Rockefeller",
+"t": "40 min",
+"sv": 4,
+"lv": 2,
+"b": "Created at Antoine's in New Orleans in 1889: oysters baked under a rich green herb butter.",
+"ing": [
+"24 fresh oysters on the half shell",
+"6 tbsp butter",
+"2 scallions, 1 celery stalk, 1 garlic clove, minced",
+"2 packed cups spinach (or a mix with watercress and parsley), chopped",
+"2 tbsp Pernod or Herbsaint (optional)",
+"1/3 cup breadcrumbs",
+"Dash of hot sauce, lemon wedges",
+"Rock salt, for the pan"
+],
+"st": [
+"Heat the oven to 450°F. Nestle the oysters in their shells on a bed of rock salt so they sit level.",
+"Soften the scallions, celery and garlic in the butter.",
+"Add the greens and cook until wilted and the liquid is gone. Add the Pernod and cook off.",
+"Pulse in a food processor with the breadcrumbs and hot sauce until finely chopped. Season.",
+"Top each oyster with a spoonful. Bake 8 to 10 minutes until bubbling and browned at the edges. Serve with lemon."
+],
+"te": [
+"saute",
+"mise"
+],
+"q": "oysters Rockefeller recipe",
+"src": [
+"nola"
+],
+"nu": [
+290,
+12,
+14,
+20,
+"6 oysters"
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "poboy",
+"cu": "creole",
+"n": "Fried shrimp po' boy",
+"t": "35 min",
+"sv": 4,
+"lv": 2,
+"b": "New Orleans' sandwich: crisp cornmeal-fried shrimp on French bread, 'dressed' with lettuce, tomato, pickles and rémoulade.",
+"ing": [
+"1.5 lb medium shrimp, peeled",
+"1 cup buttermilk, 1 tbsp hot sauce",
+"1 cup cornmeal, 1/2 cup flour, 1 tbsp Creole seasoning",
+"Oil, for frying",
+"Rémoulade: 1/2 cup mayonnaise, 2 tbsp Creole mustard, 1 tbsp lemon juice, 1 tsp paprika, 1 tsp hot sauce, 1 scallion, minced",
+"2 soft French loaves or 4 rolls",
+"Shredded lettuce, sliced tomato, pickles"
+],
+"st": [
+"Stir the rémoulade together.",
+"Soak the shrimp in the buttermilk and hot sauce 10 minutes.",
+"Dredge in the cornmeal, flour and seasoning.",
+"Fry in 1 inch of oil at 360°F, in batches, 2 to 3 minutes until golden. Drain on a rack. Never leave hot oil unattended.",
+"Split and lightly toast the bread. Spread with rémoulade, pile on the shrimp and dress with lettuce, tomato and pickles."
+],
+"te": [
+"emulsion",
+"mise"
+],
+"q": "shrimp po boy recipe New Orleans",
+"src": [
+"nola",
+"fw"
+],
+"nu": [
+720,
+38,
+72,
+30
+],
+"k": [
+"seafood",
+"street"
+]
+},
+{
+"id": "maquechoux",
+"cu": "creole",
+"n": "Maque choux",
+"t": "30 min",
+"sv": 6,
+"lv": 1,
+"b": "Cajun smothered corn with peppers, onion and a little cream. A side dish with Native American roots.",
+"ing": [
+"6 ears fresh corn (or 4 cups frozen kernels)",
+"3 slices bacon, diced (or 2 tbsp butter)",
+"1 onion, 1 green bell pepper, 1 celery stalk, diced",
+"2 garlic cloves",
+"1 tomato, diced",
+"1/2 cup heavy cream",
+"1/2 tsp Creole seasoning, pinch of cayenne",
+"Scallions"
+],
+"st": [
+"Cut the kernels off the cobs, then scrape the cobs with the back of the knife to collect the corn milk.",
+"Render the bacon and set it aside.",
+"Cook the onion, pepper and celery in the fat until soft. Add the garlic.",
+"Add the corn, corn milk, tomato and seasoning. Cook 10 minutes, stirring.",
+"Stir in the cream and simmer 5 minutes until thick. Top with the bacon and scallions."
+],
+"te": [
+"knife",
+"saute"
+],
+"q": "maque choux recipe Cajun corn",
+"src": [
+"fw"
+],
+"nu": [
+230,
+6,
+24,
+14
+],
+"k": [
+"salads"
+]
+},
+{
+"id": "pralines",
+"cu": "creole",
+"d": 1,
+"n": "Pecan pralines",
+"t": "30 min",
+"sv": 12,
+"lv": 2,
+"b": "New Orleans' creamy brown-sugar and pecan candy. A thermometer makes them easy. Makes about 24.",
+"ing": [
+"1.5 cups sugar",
+"3/4 cup packed light brown sugar",
+"1/2 cup evaporated milk or heavy cream",
+"6 tbsp butter",
+"2 cups pecan halves, lightly toasted",
+"1 tsp vanilla, pinch of salt"
+],
+"st": [
+"Line two trays with parchment. Have everything measured; the end goes fast.",
+"Combine the sugars, milk and butter in a heavy saucepan. Stir over medium heat until dissolved.",
+"Boil, stirring occasionally, to 238 to 240°F (soft-ball stage). Hot sugar burns badly; keep children clear.",
+"Off the heat, add the pecans, vanilla and salt. Stir steadily 1 to 2 minutes, just until it thickens and turns slightly cloudy.",
+"Quickly drop spoonfuls onto the parchment. Cool 30 minutes until set."
+],
+"te": [
+"caramel"
+],
+"q": "New Orleans pecan pralines recipe",
+"src": [
+"nola"
+],
+"nu": [
+290,
+2,
+40,
+15,
+"2 pralines"
+],
+"k": [
+"dessert"
+]
+},
+{
+"id": "teriyaki",
+"cu": "asian",
+"n": "Chicken teriyaki",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Japanese home cooking: crisp-skinned thighs glazed in soy, mirin and sake.",
+"ing": [
+"1.5 lb boneless, skin-on chicken thighs",
+"1/4 cup soy sauce",
+"1/4 cup mirin",
+"1/4 cup sake",
+"2 tbsp sugar",
+"Steamed rice, scallions"
+],
+"st": [
+"Stir together soy, mirin, sake and sugar.",
+"Dry the chicken. Start it skin-side down in a cold skillet over medium heat; cook 8 to 10 minutes until the skin is crisp.",
+"Flip and cook 3 minutes. Pour off the fat.",
+"Add the sauce and simmer, turning the chicken, until it reduces to a shiny glaze and the chicken reaches 165°F.",
+"Slice and serve over rice with the glaze."
+],
+"te": [
+"sear",
+"pansauce"
+],
+"q": "authentic chicken teriyaki recipe Japanese",
+"src": [],
+"nu": [
+560,
+34,
+52,
+21,
+"with rice"
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "friedrice",
+"cu": "asian",
+"n": "Egg fried rice",
+"t": "15 min",
+"sv": 4,
+"lv": 1,
+"b": "Chinese weeknight classic. Cold day-old rice and a very hot pan.",
+"ing": [
+"4 cups cold cooked rice, clumps broken up",
+"3 eggs, beaten",
+"4 scallions, whites and greens separated",
+"2 garlic cloves, minced",
+"3 tbsp neutral oil",
+"1 tbsp soy sauce",
+"1 tsp toasted sesame oil",
+"Salt and white pepper"
+],
+"st": [
+"Heat a wok or large skillet until smoking. Add 1 tbsp oil and scramble the eggs just until set; remove.",
+"Add the remaining oil, scallion whites and garlic for 10 seconds.",
+"Add the rice and press and toss for 3 minutes until each grain is hot and separate.",
+"Pour soy sauce around the edge of the pan. Season with salt and white pepper.",
+"Return the eggs with the scallion greens and sesame oil; toss and serve."
+],
+"te": [
+"mise",
+"wok"
+],
+"q": "egg fried rice technique",
+"src": [],
+"nu": [
+370,
+10,
+47,
+15
+],
+"k": [
+"rice",
+"veg"
+]
+},
+{
+"id": "greencurry",
+"cu": "asian",
+"n": "Thai green curry with chicken",
+"t": "30 min",
+"sv": 4,
+"lv": 1,
+"b": "Curry paste fried in coconut cream, then simmered with chicken and vegetables.",
+"ing": [
+"13.5 oz can full-fat coconut milk, unshaken",
+"3 tbsp green curry paste",
+"1 lb boneless chicken thighs, sliced",
+"1 cup chicken stock",
+"2 cups vegetables: Thai eggplant, green beans or bamboo shoots",
+"1 tbsp fish sauce",
+"2 tsp palm or brown sugar",
+"Thai basil, lime, jasmine rice"
+],
+"st": [
+"Spoon the thick cream from the top of the can into a pot and cook until it sizzles and the oil separates.",
+"Fry the curry paste in it for 2 minutes until fragrant.",
+"Add the chicken and stir to coat.",
+"Add the remaining coconut milk, stock and vegetables; simmer 10 minutes.",
+"Season with fish sauce and sugar. Finish with basil and lime; serve with rice."
+],
+"te": [
+"wok"
+],
+"q": "Thai green curry recipe authentic",
+"src": [],
+"nu": [
+560,
+28,
+50,
+28,
+"with rice"
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "mangorice",
+"cu": "asian",
+"d": 1,
+"n": "Mango sticky rice",
+"t": "40 min plus soaking",
+"sv": 4,
+"lv": 1,
+"b": "Thai steamed glutinous rice soaked in sweet-salty coconut milk, with ripe mango.",
+"ing": [
+"1.5 cups Thai glutinous (sticky) rice",
+"13.5 oz can coconut milk",
+"1/3 cup sugar",
+"3/4 tsp salt, divided",
+"1 tsp cornstarch",
+"2 ripe mangoes, sliced",
+"Toasted sesame seeds"
+],
+"st": [
+"Rinse the rice until the water runs clear and soak at least 4 hours. Drain.",
+"Steam in a cloth-lined steamer 20 to 25 minutes until tender and translucent.",
+"Warm 1 cup of the coconut milk with the sugar and 1/2 tsp salt until dissolved. Stir into the hot rice, cover and rest 20 minutes.",
+"Simmer the remaining coconut milk with the cornstarch and 1/4 tsp salt until slightly thick.",
+"Serve the rice with mango, the coconut sauce and sesame seeds."
+],
+"te": [],
+"q": "Thai mango sticky rice recipe authentic",
+"src": [],
+"nu": [
+520,
+7,
+92,
+15
+],
+"k": [
+"dessert",
+"street"
+]
+},
+{
 "id": "padthai",
 "cu": "asian",
 "n": "Pad Thai",
@@ -3349,6 +3759,256 @@ window.MISE_DATA = {
 ],
 "k": [
 "poultry"
+]
+},
+{
+"id": "tonkatsu",
+"cu": "asian",
+"n": "Tonkatsu",
+"t": "40 min",
+"sv": 4,
+"lv": 2,
+"b": "Japan's panko-crusted pork cutlet, fried crisp and served with shredded cabbage and tangy sauce.",
+"ing": [
+"4 boneless pork loin chops, 3/4 inch thick",
+"1/2 cup flour, 2 eggs, beaten",
+"2 cups panko",
+"Oil, for frying",
+"Sauce: 1/4 cup ketchup, 2 tbsp Worcestershire, 1 tbsp soy sauce, 1 tbsp sugar (or bottled tonkatsu sauce)",
+"Finely shredded cabbage, rice and lemon, to serve"
+],
+"st": [
+"Snip the fat edge every inch so the chops stay flat, pound lightly and season.",
+"Coat in flour, then egg, then panko, pressing it on.",
+"Fry in 1 inch of oil at 340 to 350°F for 3 to 4 minutes per side until deep golden and 145°F inside.",
+"Drain on a rack and rest 3 minutes, then slice into strips.",
+"Serve with cabbage, rice, lemon and the sauce."
+],
+"te": [
+"mise"
+],
+"q": "tonkatsu recipe Japanese",
+"src": [],
+"nu": [
+620,
+40,
+40,
+32,
+"with rice"
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "gyoza",
+"cu": "asian",
+"n": "Pan-fried gyoza",
+"t": "1 hr",
+"sv": 4,
+"lv": 2,
+"b": "Pork and cabbage dumplings with crisp bottoms and tender steamed tops. Makes about 40.",
+"ing": [
+"8 oz ground pork",
+"2 cups napa cabbage, finely chopped",
+"3 scallions, 1 tbsp ginger, 2 garlic cloves, minced",
+"1 tbsp soy sauce, 1 tsp sesame oil",
+"40 round gyoza wrappers",
+"Neutral oil",
+"Dip: soy sauce, rice vinegar and chili oil"
+],
+"st": [
+"Salt the cabbage, wait 10 minutes and squeeze it very dry.",
+"Mix with the pork, aromatics, soy and sesame oil until sticky.",
+"Put a heaping teaspoon on each wrapper, wet the edge, pleat one side and press to seal.",
+"Fry flat side down in 1 tbsp oil in a nonstick pan 2 minutes until golden.",
+"Add 1/3 cup water, cover at once and steam 4 to 5 minutes until the water is gone and the filling is cooked through. Uncover and crisp 1 minute. Serve with dip."
+],
+"te": [
+"mise",
+"wok"
+],
+"q": "pan fried gyoza recipe",
+"src": [],
+"nu": [
+420,
+20,
+40,
+19,
+"about 10 dumplings"
+],
+"k": [
+"pasta",
+"street",
+"meat"
+]
+},
+{
+"id": "bibimbap",
+"cu": "asian",
+"n": "Bibimbap",
+"t": "1 hr",
+"sv": 4,
+"lv": 2,
+"b": "Korea's rice bowl topped with seasoned vegetables, beef, a fried egg and spicy gochujang sauce.",
+"ing": [
+"4 cups cooked short-grain rice",
+"8 oz ribeye, thinly sliced, in 2 tbsp soy sauce, 1 tbsp sugar, 1 tsp sesame oil and 1 garlic clove",
+"2 cups spinach, 2 cups bean sprouts",
+"2 carrots and 1 zucchini, cut in matchsticks",
+"6 shiitake mushrooms, sliced",
+"4 eggs",
+"Sauce: 3 tbsp gochujang, 1 tbsp sesame oil, 1 tbsp sugar, 1 tbsp water, 1 tsp rice vinegar",
+"Sesame seeds"
+],
+"st": [
+"Blanch the spinach and sprouts separately, then season each with sesame oil, salt and a little garlic.",
+"Sauté the carrots, zucchini and mushrooms separately for a minute or two each, salting lightly.",
+"Sear the beef in a hot pan, then fry the eggs sunny side up.",
+"Divide the rice among bowls (a hot stone bowl or oiled skillet gives a crisp bottom) and arrange the toppings in sections with the egg in the middle.",
+"Stir the sauce together. Add it at the table and mix everything before eating."
+],
+"te": [
+"mise",
+"wok",
+"knife"
+],
+"q": "bibimbap recipe",
+"src": [],
+"nu": [
+580,
+26,
+78,
+18
+],
+"k": [
+"rice",
+"meat"
+]
+},
+{
+"id": "ramen",
+"cu": "asian",
+"n": "Shoyu ramen",
+"t": "2 hr 30 min",
+"sv": 4,
+"lv": 3,
+"b": "Clear chicken broth seasoned with soy tare, springy noodles and a jammy marinated egg.",
+"ing": [
+"Broth: 3 lb chicken backs and wings, 1 onion, a 3-inch piece of ginger, 6 garlic cloves, 4 scallions, 10 cups water",
+"1 piece kombu and 1/2 oz dried shiitake",
+"Tare: 1/2 cup soy sauce, 1/4 cup mirin, 2 tbsp sake",
+"4 portions fresh ramen noodles",
+"4 eggs",
+"Sliced roast pork or chicken, scallions, nori and bamboo shoots, to top"
+],
+"st": [
+"Simmer the chicken, onion, ginger, garlic and scallions very gently 2 hours, skimming. A hard boil clouds the broth.",
+"Off the heat add the kombu and shiitake, steep 20 minutes and strain.",
+"Simmer the tare ingredients 2 minutes.",
+"Boil the eggs 6.5 minutes, chill in ice water, peel and marinate in a little tare thinned with water for at least 2 hours.",
+"Put 2 to 3 tbsp tare in each bowl, add 1.5 cups boiling broth and the cooked noodles, then top with halved eggs, meat and garnishes."
+],
+"te": [
+"stock",
+"eggs"
+],
+"q": "shoyu ramen from scratch",
+"src": [],
+"nu": [
+620,
+38,
+70,
+20
+],
+"k": [
+"soups",
+"pasta"
+]
+},
+{
+"id": "carnitas",
+"cu": "mexican",
+"n": "Carnitas tacos",
+"t": "3 hr 30 min",
+"sv": 8,
+"lv": 2,
+"b": "Pork shoulder braised until it falls apart, then crisped. Served with onion, cilantro and lime.",
+"ing": [
+"3 lb boneless pork shoulder, in 2-inch chunks",
+"1 tbsp kosher salt",
+"1 orange, halved",
+"1 onion, quartered",
+"6 garlic cloves",
+"2 bay leaves, 1 tsp cumin, 1 tsp Mexican oregano",
+"2 tbsp lard or oil",
+"Corn tortillas, diced onion, cilantro, salsa verde, limes"
+],
+"st": [
+"Heat the oven to 300°F. Toss the pork with salt, cumin and oregano.",
+"Pack it in a baking dish with the onion, garlic, bay and squeezed orange halves. Add the lard and 1/2 cup water.",
+"Cover tightly and braise 3 hours until very tender.",
+"Shred into large pieces and moisten with some of the cooking juices.",
+"Broil or pan-fry until the edges are crisp. Serve on warm tortillas with onion, cilantro, salsa and lime."
+],
+"te": [
+"braise",
+"sear"
+],
+"q": "carnitas recipe authentic crispy",
+"src": [],
+"nu": [
+520,
+36,
+26,
+30,
+"about 3 tacos"
+],
+"k": [
+"meat",
+"street"
+]
+},
+{
+"id": "churros",
+"cu": "mexican",
+"d": 1,
+"n": "Churros with chocolate",
+"t": "40 min",
+"sv": 6,
+"lv": 2,
+"b": "Crisp ridged fritters rolled in cinnamon sugar, with a thick chocolate dip.",
+"ing": [
+"1 cup water",
+"2 tbsp butter",
+"1 tbsp sugar, 1/4 tsp salt",
+"1 cup flour",
+"1 egg",
+"Oil for frying",
+"1/2 cup sugar mixed with 1 tsp cinnamon",
+"Dip: 4 oz dark chocolate, 1/2 cup heavy cream"
+],
+"st": [
+"Boil the water, butter, sugar and salt. Add the flour all at once and stir hard until the dough pulls from the pan.",
+"Cool 5 minutes, then beat in the egg until smooth.",
+"Load into a piping bag with a large open star tip. The ridges help the churros cook evenly.",
+"Pipe 5-inch lengths into 360°F oil, snipping with scissors. Fry about 2 minutes per side until deep golden.",
+"Drain and roll in cinnamon sugar.",
+"Heat the cream, pour over the chocolate and stir smooth for dipping."
+],
+"te": [],
+"q": "churros recipe with chocolate sauce",
+"src": [],
+"nu": [
+380,
+5,
+44,
+21,
+"with chocolate dip"
+],
+"k": [
+"dessert",
+"street"
 ]
 },
 {
@@ -3592,6 +4252,88 @@ window.MISE_DATA = {
 "k": [
 "dessert",
 "baking"
+]
+},
+{
+"id": "butterchicken",
+"cu": "indian",
+"n": "Butter chicken",
+"t": "50 min plus marinating",
+"sv": 4,
+"lv": 2,
+"b": "Murgh makhani: charred yogurt-marinated chicken in a smooth tomato, butter and cream sauce.",
+"ing": [
+"1.5 lb boneless chicken thighs, in chunks",
+"1/2 cup plain yogurt",
+"1 tbsp each grated ginger and garlic",
+"2 tsp garam masala, 1 tsp turmeric, 2 tsp Kashmiri chili powder",
+"4 tbsp butter",
+"1 onion, finely chopped",
+"14 oz can crushed tomatoes",
+"1/2 cup heavy cream",
+"1 tsp dried fenugreek leaves (kasuri methi), 1 tsp sugar",
+"Basmati rice or naan"
+],
+"st": [
+"Marinate the chicken in yogurt, half the ginger and garlic, half the spices and salt for 1 to 8 hours.",
+"Broil or sear the chicken on high heat until charred at the edges.",
+"Melt the butter; cook the onion until golden. Add the remaining ginger, garlic and spices for 30 seconds.",
+"Add tomatoes and simmer 15 minutes. Blend smooth if you like.",
+"Stir in cream, sugar and fenugreek. Add the chicken and simmer 5 to 10 minutes until it reaches 165°F."
+],
+"te": [
+"wok",
+"sear"
+],
+"q": "butter chicken murgh makhani recipe",
+"src": [],
+"nu": [
+640,
+38,
+48,
+33,
+"with rice"
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "kheer",
+"cu": "indian",
+"d": 1,
+"n": "Kheer (rice pudding)",
+"t": "1 hr",
+"sv": 4,
+"lv": 1,
+"b": "Basmati rice simmered in milk with cardamom and saffron until thick and creamy.",
+"ing": [
+"1/4 cup basmati rice",
+"4 cups whole milk",
+"1/4 cup sugar",
+"4 green cardamom pods, crushed",
+"Pinch of saffron",
+"2 tbsp sliced almonds or pistachios",
+"1 tbsp raisins (optional)"
+],
+"st": [
+"Rinse the rice and soak it 20 minutes; drain.",
+"Bring the milk to a boil in a heavy pot, then lower to a simmer.",
+"Add the rice and cardamom. Simmer 40 to 45 minutes, stirring often and scraping the bottom, until thick and the rice is very soft.",
+"Stir in the sugar, saffron, nuts and raisins; cook 5 minutes more.",
+"Serve warm or chilled. It thickens as it cools."
+],
+"te": [],
+"q": "kheer recipe Indian rice pudding",
+"src": [],
+"nu": [
+260,
+9,
+36,
+9
+],
+"k": [
+"dessert"
 ]
 },
 {
@@ -4801,171 +5543,6 @@ window.MISE_DATA = {
 "k": [
 "dessert",
 "baking"
-]
-},
-{
-"id": "tonkatsu",
-"cu": "asian",
-"n": "Tonkatsu",
-"t": "40 min",
-"sv": 4,
-"lv": 2,
-"b": "Japan's panko-crusted pork cutlet, fried crisp and served with shredded cabbage and tangy sauce.",
-"ing": [
-"4 boneless pork loin chops, 3/4 inch thick",
-"1/2 cup flour, 2 eggs, beaten",
-"2 cups panko",
-"Oil, for frying",
-"Sauce: 1/4 cup ketchup, 2 tbsp Worcestershire, 1 tbsp soy sauce, 1 tbsp sugar (or bottled tonkatsu sauce)",
-"Finely shredded cabbage, rice and lemon, to serve"
-],
-"st": [
-"Snip the fat edge every inch so the chops stay flat, pound lightly and season.",
-"Coat in flour, then egg, then panko, pressing it on.",
-"Fry in 1 inch of oil at 340 to 350°F for 3 to 4 minutes per side until deep golden and 145°F inside.",
-"Drain on a rack and rest 3 minutes, then slice into strips.",
-"Serve with cabbage, rice, lemon and the sauce."
-],
-"te": [
-"mise"
-],
-"q": "tonkatsu recipe Japanese",
-"src": [],
-"nu": [
-620,
-40,
-40,
-32,
-"with rice"
-],
-"k": [
-"meat"
-]
-},
-{
-"id": "gyoza",
-"cu": "asian",
-"n": "Pan-fried gyoza",
-"t": "1 hr",
-"sv": 4,
-"lv": 2,
-"b": "Pork and cabbage dumplings with crisp bottoms and tender steamed tops. Makes about 40.",
-"ing": [
-"8 oz ground pork",
-"2 cups napa cabbage, finely chopped",
-"3 scallions, 1 tbsp ginger, 2 garlic cloves, minced",
-"1 tbsp soy sauce, 1 tsp sesame oil",
-"40 round gyoza wrappers",
-"Neutral oil",
-"Dip: soy sauce, rice vinegar and chili oil"
-],
-"st": [
-"Salt the cabbage, wait 10 minutes and squeeze it very dry.",
-"Mix with the pork, aromatics, soy and sesame oil until sticky.",
-"Put a heaping teaspoon on each wrapper, wet the edge, pleat one side and press to seal.",
-"Fry flat side down in 1 tbsp oil in a nonstick pan 2 minutes until golden.",
-"Add 1/3 cup water, cover at once and steam 4 to 5 minutes until the water is gone and the filling is cooked through. Uncover and crisp 1 minute. Serve with dip."
-],
-"te": [
-"mise",
-"wok"
-],
-"q": "pan fried gyoza recipe",
-"src": [],
-"nu": [
-420,
-20,
-40,
-19,
-"about 10 dumplings"
-],
-"k": [
-"pasta",
-"street",
-"meat"
-]
-},
-{
-"id": "bibimbap",
-"cu": "asian",
-"n": "Bibimbap",
-"t": "1 hr",
-"sv": 4,
-"lv": 2,
-"b": "Korea's rice bowl topped with seasoned vegetables, beef, a fried egg and spicy gochujang sauce.",
-"ing": [
-"4 cups cooked short-grain rice",
-"8 oz ribeye, thinly sliced, in 2 tbsp soy sauce, 1 tbsp sugar, 1 tsp sesame oil and 1 garlic clove",
-"2 cups spinach, 2 cups bean sprouts",
-"2 carrots and 1 zucchini, cut in matchsticks",
-"6 shiitake mushrooms, sliced",
-"4 eggs",
-"Sauce: 3 tbsp gochujang, 1 tbsp sesame oil, 1 tbsp sugar, 1 tbsp water, 1 tsp rice vinegar",
-"Sesame seeds"
-],
-"st": [
-"Blanch the spinach and sprouts separately, then season each with sesame oil, salt and a little garlic.",
-"Sauté the carrots, zucchini and mushrooms separately for a minute or two each, salting lightly.",
-"Sear the beef in a hot pan, then fry the eggs sunny side up.",
-"Divide the rice among bowls (a hot stone bowl or oiled skillet gives a crisp bottom) and arrange the toppings in sections with the egg in the middle.",
-"Stir the sauce together. Add it at the table and mix everything before eating."
-],
-"te": [
-"mise",
-"wok",
-"knife"
-],
-"q": "bibimbap recipe",
-"src": [],
-"nu": [
-580,
-26,
-78,
-18
-],
-"k": [
-"rice",
-"meat"
-]
-},
-{
-"id": "ramen",
-"cu": "asian",
-"n": "Shoyu ramen",
-"t": "2 hr 30 min",
-"sv": 4,
-"lv": 3,
-"b": "Clear chicken broth seasoned with soy tare, springy noodles and a jammy marinated egg.",
-"ing": [
-"Broth: 3 lb chicken backs and wings, 1 onion, a 3-inch piece of ginger, 6 garlic cloves, 4 scallions, 10 cups water",
-"1 piece kombu and 1/2 oz dried shiitake",
-"Tare: 1/2 cup soy sauce, 1/4 cup mirin, 2 tbsp sake",
-"4 portions fresh ramen noodles",
-"4 eggs",
-"Sliced roast pork or chicken, scallions, nori and bamboo shoots, to top"
-],
-"st": [
-"Simmer the chicken, onion, ginger, garlic and scallions very gently 2 hours, skimming. A hard boil clouds the broth.",
-"Off the heat add the kombu and shiitake, steep 20 minutes and strain.",
-"Simmer the tare ingredients 2 minutes.",
-"Boil the eggs 6.5 minutes, chill in ice water, peel and marinate in a little tare thinned with water for at least 2 hours.",
-"Put 2 to 3 tbsp tare in each bowl, add 1.5 cups boiling broth and the cooked noodles, then top with halved eggs, meat and garnishes."
-],
-"te": [
-"stock",
-"eggs"
-],
-"q": "shoyu ramen from scratch",
-"src": [],
-"nu": [
-620,
-38,
-70,
-20
-],
-"k": [
-"soups",
-"pasta"
 ]
 },
 {

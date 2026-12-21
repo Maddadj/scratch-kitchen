@@ -888,6 +888,110 @@ window.MISE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Strudel.jpg",
 "file": "Strudel.jpg"
 },
+"dirtyrice": {
+"f": "img/dirtyrice.jpg",
+"by": "Kent Wang",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pork_chop_and_dirty_rice.jpg",
+"file": "Pork_chop_and_dirty_rice.jpg"
+},
+"grillades": {
+"f": "img/grillades.jpg",
+"by": "Infrogmation of New Orleans",
+"lic": "GFDL 1.2",
+"licurl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+"page": "https://commons.wikimedia.org/wiki/File:GreenGoddessGritsGrillades.JPG",
+"file": "GreenGoddessGritsGrillades.JPG"
+},
+"rockefeller": {
+"f": "img/rockefeller.jpg",
+"by": "David Veksler",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Oysters_Rockefeller_at_Galatoires.jpg",
+"file": "Oysters_Rockefeller_at_Galatoires.jpg"
+},
+"poboy": {
+"f": "img/poboy.jpg",
+"by": "The original uploader was Perlow at English Wikipedia .",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Shrimppoboy.jpg",
+"file": "Shrimppoboy.jpg"
+},
+"maquechoux": {
+"f": "img/maquechoux.jpg",
+"by": "Craig Dugas from Bozeman, Montana,   United States",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Maque_choux_and_zesty_dill_mashed_potatoes.jpg",
+"file": "Maque_choux_and_zesty_dill_mashed_potatoes.jpg"
+},
+"pralines": {
+"f": "img/pralines.jpg",
+"by": "edenpictures",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Lemon_Pralines%2C_New_Orleans.jpg",
+"file": "Lemon_Pralines,_New_Orleans.jpg"
+},
+"cassoulet": {
+"f": "img/cassoulet.jpg",
+"by": "BrokenSphere",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Bowl_of_cassoulet.JPG",
+"file": "Bowl_of_cassoulet.JPG"
+},
+"bouillabaisse": {
+"f": "img/bouillabaisse.jpg",
+"by": "Slastic",
+"lic": "CC BY 3.0",
+"licurl": "https://creativecommons.org/licenses/by/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bullabessa.jpg",
+"file": "Bullabessa.jpg"
+},
+"duckconfit": {
+"f": "img/duckconfit.jpg",
+"by": "Missvain",
+"lic": "CC BY 4.0",
+"licurl": "https://creativecommons.org/licenses/by/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Duck_confit_-_the_girl_and_the_fig_-_2021-11-10_-_Sarah_Stierch.jpg",
+"file": "Duck_confit_-_the_girl_and_the_fig_-_2021-11-10_-_Sarah_Stierch.jpg"
+},
+"croque": {
+"f": "img/croque.jpg",
+"by": "Michael Brewer",
+"lic": "CC BY-SA 2.5",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+"page": "https://commons.wikimedia.org/wiki/File:Croque_monsieur.jpg",
+"file": "Croque_monsieur.jpg"
+},
+"nicoise": {
+"f": "img/nicoise.jpg",
+"by": "Wusel007",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Nizza-Salat_an_der_F_Mittelmeerk%C3%BCste.JPG",
+"file": "Nizza-Salat_an_der_F_Mittelmeerküste.JPG"
+},
+"clafoutis": {
+"f": "img/clafoutis.jpg",
+"by": "Rotem Danzig",
+"lic": "Attribution",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Clafoutis3.jpg",
+"file": "Clafoutis3.jpg"
+},
+"madeleines": {
+"f": "img/madeleines.jpg",
+"by": "Ruth",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Madeleines_pic.jpg",
+"file": "Madeleines_pic.jpg"
+},
 "butterchicken": {
 "f": "img/butterchicken.jpg",
 "by": "Famartin",
