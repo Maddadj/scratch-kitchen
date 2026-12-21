@@ -6,11 +6,11 @@
   const K = D.K || {};
   const KC = { breakfast: "#f59f00", soups: "#c2410c", salads: "#2f9e44", pasta: "#e8590c", rice: "#a87b2f", seafood: "#1c7ed6", poultry: "#d9480f", meat: "#a61e4d", veg: "#37b24d", street: "#7048e8", sauces: "#5f3dc4", baking: "#b08968", dessert: "#e0457b" };
   const GROUP_SUB = [
-    "Habits and hand skills every recipe assumes.",
-    "Controlling browning, moisture and doneness.",
+    "Habits, seasoning and hand skills every recipe assumes.",
+    "Dry heat, wet heat and hot oil: controlling browning, moisture and doneness.",
     "The French sauce system, demi-glace, and what holds a sauce together.",
-    "Pasta, rice and high-heat cooking from Italy to Asia.",
-    "Sugar, air and gentle heat: what every dessert depends on."
+    "Pasta, rice, beans and high-heat cooking from Italy to Asia.",
+    "Doughs, batters, sugar and chocolate: the craft behind breads, pastry and desserts."
   ];
   const LV = ["", "Easy", "Intermediate", "Project"];
   const TABS = ["learn", "cook", "cuisines", "path"];
@@ -56,7 +56,7 @@
     $("#learnTop").innerHTML = `
       <div class="hero" style="--i:0"><canvas id="heroFx" aria-hidden="true"></canvas><div class="mark"><span class="rule"></span><div class="word">Scratch<br>Kitchen</div><div class="sub">Recipes &amp; technique</div><div class="est">${R.length} classic dishes · ${T.length} techniques</div><span class="rule"></span></div></div>
       <div class="ticker" style="--i:1" aria-hidden="true"><div>${[...R, ...R].map((r) => `<span>${esc(r.n)}</span>`).join("")}</div></div>
-      <div class="quick" style="--i:1"><a class="btn primary" href="#path">Start the 5-week path</a><a class="btn" href="#cook">Browse recipes</a><div class="stats"><div><b data-n="${R.length}">${R.length}</b>recipes</div><div><b data-n="${T.length}">${T.length}</b>lessons</div><div><b data-n="${cooked}">${cooked}</b>cooked</div></div></div>
+      <div class="quick" style="--i:1"><a class="btn primary" href="#path">Start the ${WEEKS.length}-week path</a><a class="btn" href="#cook">Browse recipes</a><div class="stats"><div><b data-n="${R.length}">${R.length}</b>recipes</div><div><b data-n="${T.length}">${T.length}</b>lessons</div><div><b data-n="${cooked}">${cooked}</b>cooked</div></div></div>
       <div style="--i:2"><div class="sec-h"><div><h2>Today's pick</h2><p>A new dish every day.</p></div></div>
         <button class="card" data-open="r:${pick.id}" style="max-width:none"><div style="position:relative">${badge(pick.id, "r")}${photo(pick)}</div><div class="bd"><div class="meta"><span class="cu" style="--c:${CU[pick.cu].c}">${CU[pick.cu].n}</span><span>${pick.t}</span><span>·</span><span>${LV[pick.lv]}</span></div><h3 style="font-size:22px">${esc(pick.n)}</h3><p>${esc(pick.b)}</p></div></button></div>
       <div style="--i:3"><div class="sec-h"><div><h2>Browse by category</h2><p>${Object.keys(CU).length} cuisines, ${Object.keys(K).length} kinds of food.</p></div><a class="more" href="#cook">All recipes</a></div>
