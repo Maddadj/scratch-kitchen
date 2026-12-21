@@ -2240,6 +2240,334 @@ window.MISE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Eton_Mess_2025-2_%28cropped%29.jpg",
 "file": "Eton_Mess_2025-2_(cropped).jpg"
 },
+"meatloaf": {
+"f": "img/meatloaf.jpg",
+"by": "Renee Comet (photographer)",
+"lic": "Public domain",
+"licurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:MeatloafWithSauce.jpg",
+"file": "MeatloafWithSauce.jpg"
+},
+"potroast": {
+"f": "img/potroast.jpg",
+"by": "Mark Miller",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:American_pot_roast.jpg",
+"file": "American_pot_roast.jpg"
+},
+"sloppyjoes": {
+"f": "img/sloppyjoes.jpg",
+"by": "Flickr user: AZAdam ( https://www.flickr.com/photos/azadam/ )",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sloppyjoemeat.jpg",
+"file": "Sloppyjoemeat.jpg"
+},
+"cheesesteak": {
+"f": "img/cheesesteak.jpg",
+"by": "Wikimedia Commons contributor",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:PatsCheesesteak.jpg",
+"file": "PatsCheesesteak.jpg"
+},
+"reuben": {
+"f": "img/reuben.jpg",
+"by": "Ernesto Andrade",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Katz%27s_Deli_-_Lunch.jpg",
+"file": "Katz's_Deli_-_Lunch.jpg"
+},
+"clubsandwich": {
+"f": "img/clubsandwich.jpg",
+"by": "JIP",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Club_sandwich_at_Caf%C3%A9_Picnic.jpg",
+"file": "Club_sandwich_at_Café_Picnic.jpg"
+},
+"tomatosoup": {
+"f": "img/tomatosoup.jpg",
+"by": "Wikimedia Commons contributor",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tomato_soup.jpg",
+"file": "Tomato_soup.jpg"
+},
+"chickenfried": {
+"f": "img/chickenfried.jpg",
+"by": "LeeMNichols",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_Fried_Steak.jpg",
+"file": "Chicken_Fried_Steak.jpg"
+},
+"biscuitsgravy": {
+"f": "img/biscuitsgravy.jpg",
+"by": "No machine-readable author provided. Kaszeta assumed (based on copyright claims).",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Biscuits-and-gravy.jpg",
+"file": "Biscuits-and-gravy.jpg"
+},
+"cornedhash": {
+"f": "img/cornedhash.jpg",
+"by": "Ginny and John Woods",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Corned_beef_hash_at_the_Creamery_%28Nina%27s_breakfast%29.jpg",
+"file": "Corned_beef_hash_at_the_Creamery_(Nina's_breakfast).jpg"
+},
+"frenchtoast": {
+"f": "img/frenchtoast.jpg",
+"by": "Ralph Daily",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:00_French_Toast.jpg",
+"file": "00_French_Toast.jpg"
+},
+"waffles": {
+"f": "img/waffles.jpg",
+"by": "Parkerman & Christie from San Diego, USA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg",
+"file": "Waffles_with_Strawberries.jpg"
+},
+"coleslaw": {
+"f": "img/coleslaw.jpg",
+"by": "Anagoria",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:2015-12-20_Spitzkohlsalat_mit_M%C3%B6hren_anagoria.JPG",
+"file": "2015-12-20_Spitzkohlsalat_mit_Möhren_anagoria.JPG"
+},
+"waldorf": {
+"f": "img/waldorf.jpg",
+"by": "Nillerdk",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Waldorfsalat.jpg",
+"file": "Waldorfsalat.jpg"
+},
+"wedge": {
+"f": "img/wedge.jpg",
+"by": "Daderot",
+"lic": "CC0",
+"licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"page": "https://commons.wikimedia.org/wiki/File:Wedge_salad_with_blue_cheese_dressing_-_San_Francisco%2C_CA.jpg",
+"file": "Wedge_salad_with_blue_cheese_dressing_-_San_Francisco,_CA.jpg"
+},
+"deviledeggs": {
+"f": "img/deviledeggs.jpg",
+"by": "Silar",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:0.2014_Ostereier_zum_Fr%C3%BChst%C3%BCck%2C_Beskiden%2C_Nowotaniec.jpg",
+"file": "0.2014_Ostereier_zum_Frühstück,_Beskiden,_Nowotaniec.jpg"
+},
+"crabcakes": {
+"f": "img/crabcakes.jpg",
+"by": "Kathleen Conklin",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:A_Delicious_Crabcake_at_the_Middleton_Tavern.jpg",
+"file": "A_Delicious_Crabcake_at_the_Middleton_Tavern.jpg"
+},
+"cioppino": {
+"f": "img/cioppino.jpg",
+"by": "Kelly Sue DeConnick",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cioppino.jpg",
+"file": "Cioppino.jpg"
+},
+"lowcountry": {
+"f": "img/lowcountry.jpg",
+"by": "Ralff Nestor Nacor",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cajun_Seafood_Boil%2C_Dec_2025.jpg",
+"file": "Cajun_Seafood_Boil,_Dec_2025.jpg"
+},
+"hushpuppies": {
+"f": "img/hushpuppies.jpg",
+"by": "Whitebox",
+"lic": "CC BY-SA 3.0",
+"licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Hushpuppies_5stack.jpg",
+"file": "Hushpuppies_5stack.jpg"
+},
+"brisket": {
+"f": "img/brisket.jpg",
+"by": "Josh Evnin from Chicago, IL, USA",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Brisketphoto.jpg",
+"file": "Brisketphoto.jpg"
+},
+"bbqchicken": {
+"f": "img/bbqchicken.jpg",
+"by": "orchidgalore",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_BBQ.jpg",
+"file": "Chicken_BBQ.jpg"
+},
+"turkey": {
+"f": "img/turkey.jpg",
+"by": "Photo by M. Rehemtulla",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:RoastTurkey.jpg",
+"file": "RoastTurkey.jpg"
+},
+"mashed": {
+"f": "img/mashed.jpg",
+"by": "sousvideguy",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Sous_vide_mashed_potatoes.jpg",
+"file": "Sous_vide_mashed_potatoes.jpg"
+},
+"greenbean": {
+"f": "img/greenbean.jpg",
+"by": "Rick Kimpel from Spring, TX, USA",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Green_bean_casserole.jpg",
+"file": "Green_bean_casserole.jpg"
+},
+"bakedbeans": {
+"f": "img/bakedbeans.jpg",
+"by": "Victorgrigas",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Boston_Baked_Beans_in_Concord%2C_Mass_2012-0193.jpg",
+"file": "Boston_Baked_Beans_in_Concord,_Mass_2012-0193.jpg"
+},
+"cornchowder": {
+"f": "img/cornchowder.jpg",
+"by": "tomatoes and friends",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Vegan_Garden_Corn_Chowder_with_Chives_%28cropped%29.jpg",
+"file": "Vegan_Garden_Corn_Chowder_with_Chives_(cropped).jpg"
+},
+"splitpea": {
+"f": "img/splitpea.jpg",
+"by": "User:Opalaisen",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Hernekeitto.jpg",
+"file": "Hernekeitto.jpg"
+},
+"chickendumplings": {
+"f": "img/chickendumplings.jpg",
+"by": "Amadscientist",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_and_dumplings.JPG",
+"file": "Chicken_and_dumplings.JPG"
+},
+"spaghettimeatballs": {
+"f": "img/spaghettimeatballs.jpg",
+"by": "Peachyeung316",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:A_Pasta_dish_with_meatballs_and_tomato_sauce.jpg",
+"file": "A_Pasta_dish_with_meatballs_and_tomato_sauce.jpg"
+},
+"tunacasserole": {
+"f": "img/tunacasserole.jpg",
+"by": "B.D.'s world",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Tuna_Casserole2.jpg",
+"file": "Tuna_Casserole2.jpg"
+},
+"hoppinjohn": {
+"f": "img/hoppinjohn.jpg",
+"by": "Srjenkins",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Hoppin-john-bowl.JPG",
+"file": "Hoppin-john-bowl.JPG"
+},
+"nashville": {
+"f": "img/nashville.jpg",
+"by": "Sean Russell from Knoxville, TN, USA",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Princes_hot_chicken.jpg",
+"file": "Princes_hot_chicken.jpg"
+},
+"devilsfood": {
+"f": "img/devilsfood.jpg",
+"by": "Lili",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Devil%27s_Food_Cake.jpg",
+"file": "Devil's_Food_Cake.jpg"
+},
+"redvelvet": {
+"f": "img/redvelvet.jpg",
+"by": "Hennem08",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Red_Velvet_Cake_Waldorf_Astoria.jpg",
+"file": "Red_Velvet_Cake_Waldorf_Astoria.jpg"
+},
+"carrotcake": {
+"f": "img/carrotcake.jpg",
+"by": "Elitre",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Carrot_cake_at_America_Graffiti_%28cropped%29.jpg",
+"file": "Carrot_cake_at_America_Graffiti_(cropped).jpg"
+},
+"peachcobbler": {
+"f": "img/peachcobbler.jpg",
+"by": "Leslie Seaton from Seattle, WA, USA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Cobbler_%287303683612%29.jpg",
+"file": "Cobbler_(7303683612).jpg"
+},
+"pumpkinpie": {
+"f": "img/pumpkinpie.jpg",
+"by": "Evan-Amos",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pumpkin-Pie-Whole-Slice.jpg",
+"file": "Pumpkin-Pie-Whole-Slice.jpg"
+},
+"bananapudding": {
+"f": "img/bananapudding.jpg",
+"by": "Wikimedia Commons contributor",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Banana_pudding%2C_homemade.jpg",
+"file": "Banana_pudding,_homemade.jpg"
+},
+"bostoncream": {
+"f": "img/bostoncream.jpg",
+"by": "cara fealy choate",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bostoncreampie.jpg",
+"file": "Bostoncreampie.jpg"
+},
+"snickerdoodles": {
+"f": "img/snickerdoodles.jpg",
+"by": "jim Winstead from los angeles, usa",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Pile_of_snickerdoodles.jpg",
+"file": "Pile_of_snickerdoodles.jpg"
+},
 "butterchicken": {
 "f": "img/butterchicken.jpg",
 "by": "Famartin",
