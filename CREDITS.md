@@ -1,3 +1,5 @@
+Photos are resized and cropped to fit. The lesson videos in `www/video/` also show the lesson and dish photos listed here, cropped, under the same licenses; the drawings in the videos are original.
+
 
 
 ## Lesson photos
