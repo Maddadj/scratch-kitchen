@@ -7,5 +7,11 @@ distributed without the owner's written permission.
 Not covered by this notice, and owned by others:
 - Photos in www/img: by their photographers, under the Creative Commons, GFDL or
   public-domain terms listed in CREDITS.md. Keep those credits with the app.
+- Community cookbook recipes in www/library: text from the Wikibooks Cookbook
+  (https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) by its volunteer
+  contributors, licensed CC BY-SA 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/). The text was shortened and
+  reformatted. It stays under CC BY-SA 4.0: keep the credit and the link to each
+  recipe's source page, and share any changed version under the same license.
 - Fonts in www/fonts: SIL Open Font License 1.1 (license files alongside).
 - Capacitor and its plugins: MIT License.

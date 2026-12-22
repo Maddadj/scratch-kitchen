@@ -368,4 +368,8 @@ Every dish photo is a freely licensed image from Wikimedia Commons, cropped and 
 - **Roasting**: [Roast_Pig_1.JPG](https://commons.wikimedia.org/wiki/File:Roast_Pig_1.JPG) by Elias Tomaras, Public domain
 - **Pie and tart pastry**: [Vegan_Meat_Pie_01_Pengo.jpg](https://commons.wikimedia.org/wiki/File:Vegan_Meat_Pie_01_Pengo.jpg) by Pengo, CC BY-SA 3.0
 
+## Community cookbook recipes
+
+The 3,760 recipes in `www/library/` are from the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents), written by Wikibooks contributors and licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They were taken from the Wikibooks Recipe Dataset by Gosse Minnema (a copy of the Cookbook made on 2024-07-31, https://huggingface.co/datasets/gossminn/wikibooks-cookbook), then shortened and reformatted: equipment lists, galleries and references were removed, and times and categories were normalised. Each recipe in the app links to its Wikibooks page, where the authors are listed in the page history. This text remains under CC BY-SA 4.0.
+
 Fonts: Figtree and Bricolage Grotesque, SIL Open Font License 1.1 (see www/fonts).
