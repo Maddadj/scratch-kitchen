@@ -28,19 +28,12 @@
   const applyPrefs = () => { document.documentElement.dataset.theme = prefs.theme === "light" ? "light" : "dark"; $('meta[name="theme-color"]').content = prefs.theme === "light" ? "#f7f7f5" : "#141210"; document.documentElement.dataset.motion = prefs.motion === "off" ? "off" : "on"; };
   applyPrefs();
 
-  const st = { tab: "home", src: "house", lim: 60, cu: "all", ty: "all", tm: "0", lv: "0", sort: "best", q: "", g: "all", open: null, cookId: null, step: 0 };
-  /* ---------- community cookbook: recipes from the Wikibooks Cookbook (CC BY-SA 4.0). library/index.json lists them; the full text loads in small files when a recipe is opened. ---------- */
-  const LIB = [], libChunk = {};
-  let libReady = null, libTried = false;
-  const loadLib = () => libReady || (libReady = fetch("library/index.json").then((r) => r.json()).then((a) => { a.forEach(([id, n, cu, t, lv, k, b, c]) => LIB.push({ id, n, cu, t, lv, k: k ? [k] : [], b, c, lib: 1 })); return true; }).catch(() => { libReady = null; return false; }));
-  const loadRecipe = (id) => { const e = byId(LIB, id); if (!e) return Promise.resolve(null); if (e.ing) return Promise.resolve(e); return (libChunk[e.c] || (libChunk[e.c] = fetch(`library/c${e.c}.json`).then((r) => r.json()))).then((ch) => { const f = ch[id]; if (!f) return null; Object.assign(e, { ing: f[0], st: f[1], sv: f[2], notes: f[3], url: "https://en.wikibooks.org/wiki/" + f[4], te: [], src: [], q: e.n + " recipe" }); return e; }).catch(() => { libChunk[e.c] = null; return null; }); };
-  const rec = (id) => byId(R, id) || byId(LIB, id);
-  const cuOf = (r) => CU[r.cu] || { n: "Community cookbook", c: "#c9a45c" };
+  const st = { tab: "home", cu: "all", ty: "all", tm: "0", lv: "0", sort: "best", q: "", g: "all", open: null, cookId: null, step: 0 };
   const ticks = {}; // ingredients ticked off, shared by the recipe page and cook mode
 
   /* ---------- building blocks ---------- */
   const photo = (r, cls = "") => {
-    const p = P[r.id], c = cuOf(r).c; if (cls === "bare" && p) return `<div class="ph" style="--c:${c}"><img src="${p.f}" alt="" loading="lazy" decoding="async"></div>`;
+    const p = P[r.id], c = CU[r.cu].c; if (cls === "bare" && p) return `<div class="ph" style="--c:${c}"><img src="${p.f}" alt="" loading="lazy" decoding="async"></div>`;
     const ini = r.n.replace(/[^A-Za-zÀ-ÿ ]/g, "").split(" ").filter(Boolean).slice(0, 2).map((w) => w[0]).join("");
     return `<div class="ph ${cls}" style="--c:${c}"><span class="ini" aria-hidden="true">${esc(ini)}</span>${p ? `<img src="${p.f}" alt="${esc(r.n)}, finished dish" loading="lazy" decoding="async">` : ""}</div>`;
   };
@@ -53,13 +46,13 @@
   const badge = (id, kind) => store.done[id] ? `<span class="badge ok">${kind === "t" ? "Learned" : "Cooked"} ✓</span>` : store.fav[id] ? `<span class="badge">Saved</span>` : "";
   const CLOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
   const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8Z"/></svg>';
-  const rCard = (r, i = 0) => `<button class="card" data-open="r:${r.id}" style="--i:${Math.min(i, 8)}"><div class="pw">${badge(r.id, "r")}${photo(r)}</div><div class="bd"><h3>${esc(r.n)}</h3><p>${esc(r.b)}</p><div class="meta">${r.t ? `<span class="tm">${CLOCK}${r.t}</span>` : ""}${LV[r.lv] ? `<span>${LV[r.lv]}</span>` : ""}${r.lib ? "<span>Community</span>" : ""}</div></div></button>`;
+  const rCard = (r, i = 0) => `<button class="card" data-open="r:${r.id}" style="--i:${Math.min(i, 8)}"><div class="pw">${badge(r.id, "r")}${photo(r)}</div><div class="bd"><h3>${esc(r.n)}</h3><p>${esc(r.b)}</p><div class="meta"><span class="tm">${CLOCK}${r.t}</span><span>${LV[r.lv]}</span></div></div></button>`;
   const lCard = (t, i = 0) => `<button class="card" data-open="t:${t.id}" style="--i:${Math.min(i, 8)}"><div class="pw">${badge(t.id, "t")}${lphoto(t)}<span class="play">${PLAY}</span></div><div class="bd"><h3>${esc(t.n)}</h3><p>${esc(t.why)}</p><div class="meta"><span class="tm">${CLOCK}${t.t}</span></div></div></button>`;
   const tCard = (t) => `<button class="tcard" data-open="t:${t.id}">${lphoto(t)}<div><h3>${esc(t.n)}</h3><p>${esc(t.why)}</p></div></button>`;
   /* Total minutes, waiting included, so "under 30 minutes" is honest about chilling and marinating. */
-  const mins = (r) => { if (!r.t) return 9e9; if (/days/i.test(r.t)) return 2880; let m = 0; r.t.replace(/(\d+) hr/g, (_, n) => (m += n * 60)).replace(/(\d+) min/g, (_, n) => (m += +n)); return m + (/overnight/.test(r.t) ? 480 : /plus (?!\d)/.test(r.t) ? 120 : 0); };
+  const mins = (r) => { if (/days/i.test(r.t)) return 2880; let m = 0; r.t.replace(/(\d+) hr/g, (_, n) => (m += n * 60)).replace(/(\d+) min/g, (_, n) => (m += +n)); return m + (/overnight/.test(r.t) ? 480 : /plus (?!\d)/.test(r.t) ? 120 : 0); };
   const hit = (txt) => !st.q || txt.toLowerCase().includes(st.q.toLowerCase());
-  const recipeText = (r) => r.lib ? [r.n, r.b, CU[r.cu] ? CU[r.cu].n : "", (r.k || []).map((k) => K[k]).join(" ")].join(" ") : [r.n, r.b, CU[r.cu].n, (r.k || []).map((k) => K[k]).join(" "), r.d ? "dessert sweet" : "", r.ing.join(" "), r.te.map((i) => byId(T, i).n).join(" ")].join(" ");
+  const recipeText = (r) => [r.n, r.b, CU[r.cu].n, (r.k || []).map((k) => K[k]).join(" "), r.d ? "dessert sweet" : "", r.ing.join(" "), r.te.map((i) => byId(T, i).n).join(" ")].join(" ");
   /* The first photo people see: rotate daily through a hand-picked set of the best-looking dishes. */
   const FEATURED = ["ratatouille", "paella", "shakshuka", "padthai", "cacio", "tiramisu", "tagine", "gambas", "baklava", "brulee", "carbonara", "greek", "basque", "coq", "hummus", "mapo", "souvlaki", "pannacotta"];
   const todayPick = () => { const n = Math.floor(Date.now() / 864e5); return byId(R, FEATURED[n % FEATURED.length]) || R[0]; };
@@ -167,28 +160,21 @@
   }
 
   const filtered = () => st.cu !== "all" || st.ty !== "all" || st.tm !== "0" || st.lv !== "0" || !!st.q;
-  function renderCook(keep) {
-    if (keep !== true) st.lim = 60;
-    const lib = st.src === "lib";
-    $("#srcSeg").innerHTML = `<button data-src="house" aria-pressed="${!lib}">Scratch Kitchen <small>${R.length}</small></button><button data-src="lib" aria-pressed="${lib}">Community cookbook <small>${LIB.length ? LIB.length.toLocaleString() : "3,700+"}</small></button>`;
-    $("#libNote").hidden = !lib;
-    if (lib && !LIB.length) { $("#count").textContent = "Loading the community cookbook…"; $("#list").innerHTML = ""; $("#lessonHits").innerHTML = ""; loadLib().then((ok) => { if (st.tab !== "cook" || st.src !== "lib") return; if (ok) { renderCook(); wireImages(document); } else $("#count").textContent = /claude/.test(location.hostname) ? "The community cookbook is only in the full app: maddadj.github.io/scratch-kitchen" : "The community cookbook could not load. Check your connection and try again."; }); }
+  function renderCook() {
     if (st.cu === "dessert") { st.cu = "all"; st.ty = "dessert"; }
     $("#types").innerHTML = [["all", "Everything"], ...Object.entries(K)].map(([k, n]) => `<button class="chip" data-ty="${k}" aria-pressed="${st.ty === k}">${n}</button>`).join("");
     const sel = (key, label, opts) => `<label><select data-sel="${key}" aria-label="${label}">${opts.map(([v, n]) => `<option value="${v}"${st[key] === v ? " selected" : ""}>${n}</option>`).join("")}</select></label>`;
     if (!$("#filters").contains(document.activeElement)) $("#filters").innerHTML = sel("cu", "Cuisine", [["all", "Any cuisine"], ...Object.entries(CU).map(([k, c]) => [k, c.n])]) + sel("tm", "Total time", [["0", "Any time"], ["30", "30 min or less"], ["60", "1 hour or less"], ["120", "2 hours or less"]]) + sel("lv", "Difficulty", [["0", "Any difficulty"], ["1", LV[1]], ["2", LV[2]], ["3", LV[3]]]) + sel("sort", "Sort by", [["best", "Sort: our picks first"], ["fast", "Sort: quickest first"], ["az", "Sort: A to Z"], ["cal", "Sort: fewest calories"]]);
     const by = { best, fast: (a, b) => mins(a) - mins(b), az: (a, b) => a.n.localeCompare(b.n), cal: (a, b) => (a.nu?.[0] ?? 9e9) - (b.nu?.[0] ?? 9e9) }[st.sort] || best;
     const ql = st.q.toLowerCase(), named = (r) => (ql && r.n.toLowerCase().includes(ql) ? 0 : 1);
-    const rs = (lib ? LIB : R).filter((r) => (st.cu === "all" || r.cu === st.cu) && (st.ty === "all" || (r.k || []).includes(st.ty)) && (st.tm === "0" || mins(r) <= +st.tm) && (st.lv === "0" || r.lv === +st.lv) && hit(recipeText(r))).sort((a, b) => named(a) - named(b) || by(a, b));
-    if (lib && !LIB.length) return;
-    $("#count").textContent = `${rs.length.toLocaleString()} recipe${rs.length === 1 ? "" : "s"}${st.q ? ` for “${st.q}”` : ""}`;
+    const rs = R.filter((r) => (st.cu === "all" || r.cu === st.cu) && (st.ty === "all" || (r.k || []).includes(st.ty)) && (st.tm === "0" || mins(r) <= +st.tm) && (st.lv === "0" || r.lv === +st.lv) && hit(recipeText(r))).sort((a, b) => named(a) - named(b) || by(a, b));
+    $("#count").textContent = `${rs.length} recipe${rs.length === 1 ? "" : "s"}${st.q ? ` for “${st.q}”` : ""}`;
     $("#clearBtn").hidden = !filtered();
     const ls = ql ? T.filter((t) => t.n.toLowerCase().includes(ql)).slice(0, 3) : [];
     $("#lessonHits").innerHTML = ls.length ? `<div class="tgrid" style="margin-bottom:16px">${ls.map(tCard).join("")}</div>` : "";
     const list = $("#list");
     list.classList.remove("enter"); void list.offsetWidth; list.classList.add("enter");
-    const lim = lib ? st.lim : 9e9;
-    list.innerHTML = rs.slice(0, lim).map(rCard).join("") + (rs.length > lim ? `<div class="empty"><button class="btn" data-more="1">Show more (${(rs.length - st.lim).toLocaleString()} left)</button></div>` : "") || '<div class="empty">No recipes match all of those filters.<br><button class="btn" data-clear="1">Clear filters</button></div>';
+    list.innerHTML = rs.map(rCard).join("") || '<div class="empty">No recipes match all of those filters.<br><button class="btn" data-clear="1">Clear filters</button></div>';
   }
 
   function renderCuisines() {
@@ -203,15 +189,14 @@
     $("#ringBox").innerHTML = `<div class="ringwrap"><div class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="tr" cx="50" cy="50" r="42"/>${pct ? `<circle class="fg" cx="50" cy="50" r="42" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - pct)}"/>` : ""}</svg><b>${Math.round(pct * 100)}%</b></div><div class="tx"><h2 style="font-size:24px">${nx ? `Next up: ${esc(nx[1].n)}` : "Path complete"}</h2><p style="margin:5px 0 0;color:var(--muted)">${n} of ${all.length} done${nx ? ` · ${nx[0] === "t" ? "Lesson" : "Recipe"}, ${nx[1].t}` : ". Chef's whites earned."}</p></div>${nx ? `<button class="btn primary" data-open="${nx[0]}:${nx[1].id}">${n ? "Continue" : "Start"}</button>` : ""}</div>`;
     const row = (k, x) => `<li class="${store.done[x.id] ? "done" : ""}"><button class="tick" data-tick="${x.id}" aria-pressed="${!!store.done[x.id]}" aria-label="${esc(x.n)} done"><span class="box">${store.done[x.id] ? "✓" : ""}</span></button><button class="row" data-open="${k}:${x.id}"><span>${esc(x.n)}</span><small>${k === "t" ? "Lesson" : "Cook"}, ${x.t}</small></button></li>`;
     $("#weeks").innerHTML = WEEKS.map((w) => { const ids = [...w[1], ...w[2]], d = ids.filter((i) => store.done[i]).length; return `<div class="week"><div class="wh"><h3>${w[0]}</h3><span>${d} of ${ids.length}</span></div><div class="bartrack"><i style="width:${(d / ids.length) * 100}%"></i></div><ul>${w[1].map((i) => row("t", byId(T, i))).join("")}${w[2].map((i) => row("r", byId(R, i))).join("")}</ul></div>`; }).join("");
-    const f = [...R, ...LIB].filter((r) => store.fav[r.id]);
-    if (!LIB.length && !libTried && Object.keys(store.fav).some((id) => !byId(R, id))) { libTried = true; loadLib().then((ok) => { if (ok && st.tab === "path") { renderPath(); wireImages(document); } }); }
+    const f = R.filter((r) => store.fav[r.id]);
     $("#favs").innerHTML = f.map(rCard).join("") || '<p class="empty">Nothing saved yet. Tap the heart on any recipe.</p>';
     $("#settings").innerHTML = `
       <div class="setrow"><div><b>Appearance</b><small>Dark is the standard look.</small></div><div class="seg" role="group" aria-label="Appearance"><button data-theme-set="dark" aria-pressed="${prefs.theme !== "light"}">Dark</button><button data-theme-set="light" aria-pressed="${prefs.theme === "light"}">Light</button></div></div>
       <div class="setrow"><div><b>Animations</b><small>Turn off to remove all motion. Your phone's Reduce Motion setting is always respected.</small></div><div class="seg" role="group" aria-label="Animations"><button data-motion="on" aria-pressed="${prefs.motion !== "off"}">On</button><button data-motion="off" aria-pressed="${prefs.motion === "off"}">Off</button></div></div>
       <div class="setrow"><div><b>Reset progress</b><small>Clears cooked, learned and saved marks on this device.</small></div><button class="btn ghost" id="resetBtn">${st.confirmReset ? "Tap again to confirm" : "Reset"}</button></div>`;
     const cl = (n, p) => `<li>${esc(n)}: <a href="${p.page}" target="_blank" rel="noopener">${esc(p.by || "Wikimedia Commons")}</a>, ${esc(p.lic)}</li>`;
-    $("#creditList").innerHTML = `<li>Community cookbook recipes: <a href="https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents" target="_blank" rel="noopener">Wikibooks Cookbook contributors</a>, CC BY-SA 4.0, shortened and reformatted</li>` + (H ? cl("Opening screen", H) : "") + R.filter((r) => P[r.id]).map((r) => cl(r.n, P[r.id])).join("") + T.filter((t) => LP[t.id]).map((t) => cl("Lesson: " + t.n, LP[t.id])).join("");
+    $("#creditList").innerHTML = (H ? cl("Opening screen", H) : "") + R.filter((r) => P[r.id]).map((r) => cl(r.n, P[r.id])).join("") + T.filter((t) => LP[t.id]).map((t) => cl("Lesson: " + t.n, LP[t.id])).join("");
   }
 
   let dirty = false; // set when progress changes while a recipe is open over the page
@@ -236,18 +221,17 @@
   /* ---------- recipe and lesson sheet ---------- */
   const sheet = $("#sheet");
   function openSheet(key) {
-    const [k, id] = key.split(":"), x = k === "t" ? byId(T, id) : rec(id);
-    if (!x || (x.lib && !x.ing)) return;
+    const [k, id] = key.split(":"), x = byId(k === "t" ? T : R, id);
+    if (!x) return;
     st.open = key;
     drawDock();
     const links = `<div class="links"><a class="btn" href="${yt(x.q)}" target="_blank" rel="noopener">▶ Watch how-to videos</a>${x.src.map((s) => `<a class="btn" href="${S[s][1]}" target="_blank" rel="noopener">${esc(S[s][0])}</a>`).join("")}</div>`;
     if (k === "r") {
       const p = P[id];
-      $("#shInner").innerHTML = `<div class="shero">${photo(x)}<div class="tt"><h2 id="shTitle">${esc(x.n)}</h2><div class="meta">${[cuOf(x).n, x.t, LV[x.lv], x.sv ? "Serves " + esc(x.sv) : ""].filter(Boolean).map((v) => `<span>${v}</span>`).join("")}</div></div></div>
-        <div class="sbody">${p ? `<div class="credit">Photo: <a href="${p.page}" target="_blank" rel="noopener">${esc(p.by || "Wikimedia Commons")}</a>, ${esc(p.lic)}. A typical version of the dish.</div>` : ""}${x.lib ? `<div class="credit">From the <a href="${esc(x.url)}" target="_blank" rel="noopener">Wikibooks Cookbook</a>, a free community collection, CC BY-SA 4.0. Shortened and reformatted; not tested by Scratch Kitchen.</div>` : ""}
-          ${x.b ? `<p class="lead" style="margin-top:12px">${esc(x.b)}</p>` : ""}${links}
-          <div class="cols"><div><div class="stick"><h3>Ingredients</h3><ul class="ing">${x.ing.map((s, i) => x.lib && s.endsWith(":") ? `<li class="grp"><b>${esc(s)}</b></li>` : `<li><label><input type="checkbox" data-ing="${id}:${i}"${ticks[id + ":" + i] ? " checked" : ""}><span>${esc(s)}</span></label></li>`).join("")}</ul></div></div><div><h3>Method</h3><ol class="steps">${x.st.map((s) => `<li><span>${esc(s)}</span></li>`).join("")}</ol></div></div>
-          ${x.lib && x.notes.length ? `<h3>Notes and variations</h3><ul class="notes">${x.notes.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
+      $("#shInner").innerHTML = `<div class="shero">${photo(x)}<div class="tt"><h2 id="shTitle">${esc(x.n)}</h2><div class="meta"><span>${CU[x.cu].n}</span><span>${x.t}</span><span>${LV[x.lv]}</span><span>Serves ${x.sv}</span></div></div></div>
+        <div class="sbody">${p ? `<div class="credit">Photo: <a href="${p.page}" target="_blank" rel="noopener">${esc(p.by || "Wikimedia Commons")}</a>, ${esc(p.lic)}. A typical version of the dish.</div>` : ""}
+          <p class="lead" style="margin-top:12px">${esc(x.b)}</p>${links}
+          <div class="cols"><div><div class="stick"><h3>Ingredients</h3><ul class="ing">${x.ing.map((s, i) => `<li><label><input type="checkbox" data-ing="${id}:${i}"${ticks[id + ":" + i] ? " checked" : ""}><span>${esc(s)}</span></label></li>`).join("")}</ul></div></div><div><h3>Method</h3><ol class="steps">${x.st.map((s) => `<li><span>${esc(s)}</span></li>`).join("")}</ol></div></div>
           ${x.nu ? `<h3>Nutrition per serving</h3><div class="nutri"><div><b>${x.nu[0]}</b>calories</div><div><b>${x.nu[1]} g</b>protein</div><div><b>${x.nu[2]} g</b>carbs</div><div><b>${x.nu[3]} g</b>fat</div></div><div class="credit">Estimate for 1 of ${x.sv} servings${x.nu[4] ? ", " + esc(x.nu[4]) : ""}. Actual values vary with ingredients and portion size.</div>` : ""}
           ${x.te.length ? `<h3>Techniques in this dish</h3><div class="links" style="margin-top:0">${x.te.map((t) => `<button class="btn" data-open="t:${t}">${esc(byId(T, t).n)}</button>`).join("")}</div>` : ""}</div>`;
     } else {
@@ -279,10 +263,7 @@
   function back() { if (depth()) return history.back(); const up = st.cookId ? "r/" + st.cookId : st.tab; try { history.replaceState(null, "", "#" + up); } catch (e) {} route(up); }
   function route(h) {
     h = typeof h === "string" ? h : location.hash.slice(1);
-    const m = h.match(/^([rt])\/(\w+)(\/cook)?$/), item = m && (m[1] === "t" ? byId(T, m[2]) : rec(m[2]));
-    /* community recipes load on demand: fetch, then run this again */
-    const again = (ok) => { if (ok && location.hash.slice(1) === h) route(); };
-    if (m && m[1] === "r" && ((!item && !LIB.length && !libTried) || (item && item.lib && !item.ing))) { if (item) loadRecipe(item.id).then(again); else { libTried = true; loadLib().then(again); } if (shown === null) { shown = st.tab; render(); } return; }
+    const m = h.match(/^([rt])\/(\w+)(\/cook)?$/), item = m && byId(m[1] === "t" ? T : R, m[2]);
     const tab = item ? st.tab : TABS.includes(h) ? h : "home", moved = tab !== shown;
     st.tab = tab;
     if (moved || (!item && dirty)) { shown = tab; render(); }
@@ -310,7 +291,7 @@
   const cm = $("#cook");
   let wake = null;
   function openCook(id, step = 0) {
-    const r = rec(id); if (!r || !r.st) return;
+    const r = byId(R, id); if (!r) return;
     st.cookId = id; st.step = Math.max(0, Math.min(step, r.st.length - 1));
     $("#cmName").textContent = r.n;
     cm.classList.add("open"); sheet.inert = true; showIng = false; dir = 40;
@@ -328,7 +309,7 @@
     return o.slice(0, 3);
   }
   function drawCook() {
-    const r = rec(st.cookId), n = r.st.length;
+    const r = byId(R, st.cookId), n = r.st.length;
     $("#cmBars").innerHTML = r.st.map((_, i) => `<i class="${i <= st.step ? "d" : ""}${i === st.step ? " now" : ""}"></i>`).join("");
     $("#cmIng").setAttribute("aria-pressed", showIng); $("#cmIng").textContent = showIng ? "Back to step" : "Ingredients";
     $("#cmBody").innerHTML = showIng ? `<div class="cm-ing"><h3>Ingredients</h3><ul class="ing">${r.ing.map((s, i) => `<li><label><input type="checkbox" data-ing="${r.id}:${i}"${ticks[r.id + ":" + i] ? " checked" : ""}><span>${esc(s)}</span></label></li>`).join("")}</ul></div>`
@@ -359,7 +340,7 @@
   $("#cmPrev").onclick = () => { if (showIng) { showIng = false; drawCook(); return; } if (st.step > 0) { st.step--; dir = -40; drawCook(); snap(); } };
   $("#cmNext").onclick = (e) => {
     if (showIng) { showIng = false; dir = 0; drawCook(); return; }
-    const r = rec(st.cookId), btn = e.currentTarget; if (btn.dataset.busy) return;
+    const r = byId(R, st.cookId), btn = e.currentTarget; if (btn.dataset.busy) return;
     if (st.step < r.st.length - 1) { st.step++; dir = 40; drawCook(); snap(); return; }
     btn.dataset.busy = 1; store.done[r.id] = 1; dirty = true; save(); burst(btn); toast("Nice work. " + r.n + " is marked cooked.");
     setTimeout(() => { delete btn.dataset.busy; if (st.cookId) back(); }, 650);
@@ -382,18 +363,16 @@
 
   /* ---------- events ---------- */
   document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-open],[data-cu],[data-ty],[data-done],[data-cookmode],[data-motion],[data-theme-set],[data-tick],[data-g],[data-timer],[data-quick],[data-clear],[data-src],[data-more],#clearBtn,#resetBtn,#shFav,#shBack,#shShare,#searchBtn");
+    const b = e.target.closest("[data-open],[data-cu],[data-ty],[data-done],[data-cookmode],[data-motion],[data-theme-set],[data-tick],[data-g],[data-timer],[data-quick],[data-clear],#clearBtn,#resetBtn,#shFav,#shBack,#shShare,#searchBtn");
     if (!b) return;
     if (b.id === "shBack") return back();
     if (b.id === "shShare") { const url = (window.Capacitor ? "https://maddadj.github.io/scratch-kitchen/" : location.href.split("#")[0]) + "#" + st.open.replace(":", "/"), title = $("#shTitle").textContent; if (navigator.share) navigator.share({ title, url }).catch(() => {}); else navigator.clipboard?.writeText(url).then(() => toast("Link copied"), () => toast(url)); return; }
     if (b.dataset.timer) return startTimer(+b.dataset.timer);
-    if (b.dataset.src) { st.src = b.dataset.src; renderCook(); wireImages(document); snap(); return; }
-    if (b.dataset.more) { st.lim += 60; const y = scrollY; renderCook(true); wireImages(document); scrollTo(0, y); return; }
     if (b.dataset.g) { st.g = b.dataset.g; renderLearn(); wireImages(document); return; }
     if (b.dataset.tick) { const id = b.dataset.tick; store.done[id] ? delete store.done[id] : (store.done[id] = 1); save(); if (store.done[id]) burst(b); renderPath(); wireImages(document); $(`[data-tick="${id}"]`)?.focus({ preventScroll: true }); return; }
     if (b.dataset.themeSet) { prefs.theme = b.dataset.themeSet; save(); applyPrefs(); renderPath(); wireImages(document); return; }
     if (b.id === "clearBtn" || b.dataset.clear) { resetFilters(); renderCook(); wireImages(document); snap(); return; }
-    if (b.dataset.quick) { resetFilters(); st.src = "house"; st.tm = "30"; location.hash = "cook"; return; }
+    if (b.dataset.quick) { resetFilters(); st.tm = "30"; location.hash = "cook"; return; }
     if (b.id === "searchBtn") { location.hash = "cook"; setTimeout(() => $("#q").focus(), 60); return; }
     if (b.id === "shFav") { const id = st.open.split(":")[1]; store.fav[id] ? delete store.fav[id] : (store.fav[id] = 1); save(); dirty = true; drawDock(); toast(store.fav[id] ? "Saved to My path" : "Removed from saved"); return; }
     if (b.id === "resetBtn") { if (!st.confirmReset) { st.confirmReset = true; renderPath(); setTimeout(() => { st.confirmReset = false; if (st.tab === "path") renderPath(); }, 4000); return; } store = { done: {}, fav: {} }; st.confirmReset = false; save(); renderPath(); toast("Progress reset"); return; }
@@ -401,7 +380,7 @@
     if (b.dataset.open) return openFrom(b, b.dataset.open);
     if (b.dataset.cookmode) return go("r/" + b.dataset.cookmode + "/cook");
     if (b.dataset.cu || b.dataset.ty) {
-      if (b.dataset.go) { resetFilters(); st.src = "house"; st.cu = b.dataset.cu || "all"; st.ty = b.dataset.ty || "all"; }
+      if (b.dataset.go) { resetFilters(); st.cu = b.dataset.cu || "all"; st.ty = b.dataset.ty || "all"; }
       else { if (b.dataset.cu) st.cu = b.dataset.cu; if (b.dataset.ty) st.ty = b.dataset.ty; }
       if (b.dataset.go && st.tab !== "cook") location.hash = "cook"; else { renderCook(); wireImages(document); }
       snap(); return;
@@ -454,10 +433,9 @@
   addEventListener("claude:export", (e) => e.detail.setRows("#list", R.map((r) => ({ Recipe: r.n, Cuisine: CU[r.cu].n, Dessert: r.d ? "yes" : "no", Time: r.t, Serves: r.sv, Ingredients: r.ing.join("; "), Method: r.st.join(" "), Videos: yt(r.q), Calories: r.nu?.[0] ?? "", "Protein (g)": r.nu?.[1] ?? "", "Carbs (g)": r.nu?.[2] ?? "", "Fat (g)": r.nu?.[3] ?? "", Type: (r.k || []).map((k) => K[k]).join(", "), Photo: P[r.id]?.page || "", Cooked: store.done[r.id] ? "yes" : "no" }))));
 
   /* Keep the open recipe, cook-mode step, filter and search across reloads */
-  function snap() { window.claude?.hot?.snapshot?.(() => ({ src: st.src, cu: st.cu, ty: st.ty, tm: st.tm, lv: st.lv, sort: st.sort, q: st.q, open: st.open, cookId: st.cookId, step: st.step })); }
+  function snap() { window.claude?.hot?.snapshot?.(() => ({ cu: st.cu, ty: st.ty, tm: st.tm, lv: st.lv, sort: st.sort, q: st.q, open: st.open, cookId: st.cookId, step: st.step })); }
   function start(d) {
     d = d || {};
-    if (d.src === "lib") st.src = "lib";
     if (d.cu) st.cu = d.cu;
     if (d.ty) st.ty = d.ty;
     for (const k of ["tm", "lv", "sort"]) if (d[k]) st[k] = d[k];
