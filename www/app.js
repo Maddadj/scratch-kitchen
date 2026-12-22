@@ -172,7 +172,7 @@
     const lib = st.src === "lib";
     $("#srcSeg").innerHTML = `<button data-src="house" aria-pressed="${!lib}">Scratch Kitchen <small>${R.length}</small></button><button data-src="lib" aria-pressed="${lib}">Community cookbook <small>${LIB.length ? LIB.length.toLocaleString() : "3,700+"}</small></button>`;
     $("#libNote").hidden = !lib;
-    if (lib && !LIB.length) { $("#count").textContent = "Loading the community cookbook…"; $("#list").innerHTML = ""; $("#lessonHits").innerHTML = ""; loadLib().then((ok) => { if (st.tab !== "cook" || st.src !== "lib") return; if (ok) { renderCook(); wireImages(document); } else $("#count").textContent = "The community cookbook could not load. Check your connection and try again."; }); }
+    if (lib && !LIB.length) { $("#count").textContent = "Loading the community cookbook…"; $("#list").innerHTML = ""; $("#lessonHits").innerHTML = ""; loadLib().then((ok) => { if (st.tab !== "cook" || st.src !== "lib") return; if (ok) { renderCook(); wireImages(document); } else $("#count").textContent = /claude/.test(location.hostname) ? "The community cookbook is only in the full app: maddadj.github.io/scratch-kitchen" : "The community cookbook could not load. Check your connection and try again."; }); }
     if (st.cu === "dessert") { st.cu = "all"; st.ty = "dessert"; }
     $("#types").innerHTML = [["all", "Everything"], ...Object.entries(K)].map(([k, n]) => `<button class="chip" data-ty="${k}" aria-pressed="${st.ty === k}">${n}</button>`).join("");
     const sel = (key, label, opts) => `<label><select data-sel="${key}" aria-label="${label}">${opts.map(([v, n]) => `<option value="${v}"${st[key] === v ? " selected" : ""}>${n}</option>`).join("")}</select></label>`;
