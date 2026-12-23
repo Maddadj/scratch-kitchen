@@ -362,7 +362,7 @@ window.MISE_PHOTOS = {
 },
 "pouletcreme": {
 "f": "img/pouletcreme.jpg",
-"by": "©  Daniela Kloth .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-siz",
+"by": "Daniela Kloth",
 "lic": "GFDL 1.2",
 "licurl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
 "page": "https://commons.wikimedia.org/wiki/File:18-10-20_MG_4656.jpg",
@@ -1794,7 +1794,7 @@ window.MISE_PHOTOS = {
 },
 "samosas": {
 "f": "img/samosas.jpg",
-"by": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;fo",
+"by": "Wikimedia Commons contributor",
 "lic": "Attribution",
 "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg",
@@ -2602,7 +2602,7 @@ window.MISE_PHOTOS = {
 },
 "tartiflette": {
 "f": "img/tartiflette.jpg",
-"by": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;fo",
+"by": "Wikimedia Commons contributor",
 "lic": "CC0",
 "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
 "page": "https://commons.wikimedia.org/wiki/File:Une_tartiflette_sortie_du_four.jpg",
