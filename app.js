@@ -225,7 +225,8 @@
     if (!x) return;
     st.open = key;
     drawDock();
-    const links = `<div class="links"><a class="btn" href="${yt(x.q)}" target="_blank" rel="noopener">▶ Watch how-to videos</a>${x.src.map((s) => `<a class="btn" href="${S[s][1]}" target="_blank" rel="noopener">${esc(S[s][0])}</a>`).join("")}</div>`;
+    const PLAY = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
+    const links = `<div class="links"><a class="btn" href="${yt(x.q)}" target="_blank" rel="noopener">${PLAY}Watch how-to videos</a>${x.src.map((s) => `<a class="btn" href="${S[s][1]}" target="_blank" rel="noopener">${esc(S[s][0])}</a>`).join("")}</div>`;
     if (k === "r") {
       const p = P[id];
       $("#shInner").innerHTML = `<div class="shero">${photo(x)}<div class="tt"><h2 id="shTitle">${esc(x.n)}</h2><div class="meta"><span>${CU[x.cu].n}</span><span>${x.t}</span><span>${LV[x.lv]}</span><span>Serves ${x.sv}</span></div></div></div>
@@ -239,7 +240,7 @@
       $("#shInner").innerHTML = (lp ? `<div class="shero">${lphoto(x)}<div class="tt"><h2 id="shTitle">${esc(x.n)}</h2><div class="meta"><span>${GROUPS[x.g]}</span><span>${x.t}</span></div></div></div>` : `<div class="theader"><div class="meta"><span>${GROUPS[x.g]}</span><span>${x.t}</span></div><h2 id="shTitle" style="margin-top:10px">${esc(x.n)}</h2></div>`) + `
         <div class="sbody">${lp ? `<div class="credit">Photo: <a href="${lp.page}" target="_blank" rel="noopener">${esc(lp.by)}</a>, ${esc(lp.lic)}.</div>` : ""}<p class="lead" style="margin-top:12px">${esc(x.why)}</p><div class="cols"><div><h3>Watch the lesson</h3><video class="lvid" controls playsinline loop muted preload="none" poster="video/${id}.jpg" src="video/${id}.mp4" aria-label="${esc(x.n)} lesson video: animated, silent, with on-screen text"></video></div><div>
           <h3>How to do it</h3><ol class="steps">${x.steps.map((s) => `<li><span>${esc(s)}</span></li>`).join("")}</ol>
-          <h3>Most common mistake</h3><p class="callout">${esc(x.miss)}</p>${links.replace("▶ Watch how-to videos", "More videos on YouTube")}</div></div>
+          <h3>Most common mistake</h3><p class="callout">${esc(x.miss)}</p>${links.replace(PLAY + "Watch how-to videos", "More videos on YouTube")}</div></div>
           <h3>Practice with</h3><div class="tgrid">${x.pr.map((r) => { const rr = byId(R, r); return `<button class="tcard" data-open="r:${r}">${photo(rr)}<div><h3>${esc(rr.n)}</h3><p>${esc(rr.b)}</p></div></button>`; }).join("")}</div></div>`;
     }
     wireImages(sheet);

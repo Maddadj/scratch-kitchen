@@ -396,6 +396,13 @@ details.credits ol{font-size:13.5px;color:var(--muted);padding-left:26px;display
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
 /* no motion: phone setting, or the pause button / My path > Settings */
+/* UX pass: every control is at least 44px tall, and taps respond without the double-tap zoom delay */
+a,button,select,summary,label,input{touch-action:manipulation}
+.logo{min-height:44px}
+.sec-h .more{display:inline-flex;align-items:center;min-height:44px}
+.chip,.seg button{min-height:44px}
+details.credits summary{padding:11px 0}
+.btn svg{flex:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 [data-motion="off"] *,[data-motion="off"] *::before,[data-motion="off"] *::after{animation:none!important;transition:none!important}
 </style>
