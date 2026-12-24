@@ -3320,6 +3320,118 @@ window.MISE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Shredded_Steak_with_Peppers%2C_Onions_and_Tomatoes_%28Ropa_Vieja%29.jpg",
 "file": "Shredded_Steak_with_Peppers,_Onions_and_Tomatoes_(Ropa_Vieja).jpg"
 },
+"scrambled": {
+"f": "img/scrambled.jpg",
+"by": "Takeaway",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Scrambed_eggs.jpg",
+"file": "Scrambed_eggs.jpg"
+},
+"breakfastburrito": {
+"f": "img/breakfastburrito.jpg",
+"by": "Namiwoo",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:%E3%83%96%E3%83%AA%E3%83%BC%E3%83%88.jpg",
+"file": "ブリート.jpg"
+},
+"granola": {
+"f": "img/granola.jpg",
+"by": "Arnold Gatilao from Oakland, CA, USA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Granola%2C_yogurt%2C_fruit._%2816696981528%29.jpg",
+"file": "Granola,_yogurt,_fruit._(16696981528).jpg"
+},
+"avocadotoast": {
+"f": "img/avocadotoast.jpg",
+"by": "Bex Walton from London, England",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Avocado_toast_at_Voyager_Espresso_%2833134505776%29.jpg",
+"file": "Avocado_toast_at_Voyager_Espresso_(33134505776).jpg"
+},
+"fullenglish": {
+"f": "img/fullenglish.jpg",
+"by": "Joadl",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Full_English_breakfast_%28cropped%29.jpg",
+"file": "Full_English_breakfast_(cropped).jpg"
+},
+"dutchbaby": {
+"f": "img/dutchbaby.jpg",
+"by": "Jengod",
+"lic": "CC BY-SA 3.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+"page": "https://commons.wikimedia.org/wiki/File:Dutchbaby-DSCN8394.JPG",
+"file": "Dutchbaby-DSCN8394.JPG"
+},
+"crepes": {
+"f": "img/crepes.jpg",
+"by": "David Monniaux",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Crepes_dsc07085.jpg",
+"file": "Crepes_dsc07085.jpg"
+},
+"hashbrowns": {
+"f": "img/hashbrowns.jpg",
+"by": "jeffreyw",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Mmm..._sliders_and_deep_fried_hash_browns_%287958927842%29.jpg",
+"file": "Mmm..._sliders_and_deep_fried_hash_browns_(7958927842).jpg"
+},
+"oatmeal": {
+"f": "img/oatmeal.jpg",
+"by": "Renee Comet (Photographer)",
+"lic": "Public domain",
+"licurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+"page": "https://commons.wikimedia.org/wiki/File:Oatmeal_%281%29.jpg",
+"file": "Oatmeal_(1).jpg"
+},
+"menemen": {
+"f": "img/menemen.jpg",
+"by": "E4024",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Menemen_in_a_sahan.jpg",
+"file": "Menemen_in_a_sahan.jpg"
+},
+"tamagoyaki": {
+"f": "img/tamagoyaki.jpg",
+"by": "極地狐",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:%E9%B3%A5%E7%84%BC%E3%81%8D%E5%B1%85%E9%85%92%E5%B1%8B_%2839394233682%29.jpg",
+"file": "鳥焼き居酒屋_(39394233682).jpg"
+},
+"kedgeree": {
+"f": "img/kedgeree.jpg",
+"by": "User:Justinc",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Kedgeree.jpg",
+"file": "Kedgeree.jpg"
+},
+"baconeggcheese": {
+"f": "img/baconeggcheese.jpg",
+"by": "jeffreyw",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bacon%2C_egg%2C_and_cheese_on_bread.jpg",
+"file": "Bacon,_egg,_and_cheese_on_bread.jpg"
+},
+"crumpets": {
+"f": "img/crumpets.jpg",
+"by": "Wikimedia Commons contributor",
+"lic": "GFDL",
+"licurl": "http://www.gnu.org/copyleft/fdl.html",
+"page": "https://commons.wikimedia.org/wiki/File:Buttered_crumpet2.jpg",
+"file": "Buttered_crumpet2.jpg"
+},
 "butterchicken": {
 "f": "img/butterchicken.jpg",
 "by": "Famartin",
