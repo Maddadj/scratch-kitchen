@@ -3248,6 +3248,78 @@ window.MISE_PHOTOS = {
 "page": "https://commons.wikimedia.org/wiki/File:Syrniki6.jpg",
 "file": "Syrniki6.jpg"
 },
+"reversesear": {
+"f": "img/reversesear.jpg",
+"by": "Jon Sullivan",
+"lic": "Public domain",
+"licurl": "",
+"page": "https://commons.wikimedia.org/wiki/File:Steak_with_shitaki_mushrooms.jpg",
+"file": "Steak_with_shitaki_mushrooms.jpg"
+},
+"filetmignon": {
+"f": "img/filetmignon.jpg",
+"by": "Arnold Gatilao from Oakland, CA, USA",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:10oz._Filet_Mignon.jpg",
+"file": "10oz._Filet_Mignon.jpg"
+},
+"nystrip": {
+"f": "img/nystrip.jpg",
+"by": "Steven Depolo",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:NY_Strip_Steak.jpg",
+"file": "NY_Strip_Steak.jpg"
+},
+"fiorentina": {
+"f": "img/fiorentina.jpg",
+"by": "mike packard",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Bistecca_alla_fiorentina-01.jpg",
+"file": "Bistecca_alla_fiorentina-01.jpg"
+},
+"diane": {
+"f": "img/diane.jpg",
+"by": "Jason Hutchens from Sydney, Australia",
+"lic": "CC BY 2.0",
+"licurl": "https://creativecommons.org/licenses/by/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Steak_Diane.jpg",
+"file": "Steak_Diane.jpg"
+},
+"fajitas": {
+"f": "img/fajitas.jpg",
+"by": "Crisco 1492",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Chicken_fajita_platter%2C_Lone_Star_Texas_Grill%2C_Windsor%2C_Ontario%2C_2025-06-14_03.jpg",
+"file": "Chicken_fajita_platter,_Lone_Star_Texas_Grill,_Windsor,_Ontario,_2025-06-14_03.jpg"
+},
+"flank": {
+"f": "img/flank.jpg",
+"by": "Wikiuser100",
+"lic": "CC BY-SA 4.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+"page": "https://commons.wikimedia.org/wiki/File:Grilled_flank_steak.jpg",
+"file": "Grilled_flank_steak.jpg"
+},
+"steakeggs": {
+"f": "img/steakeggs.jpg",
+"by": "Alpha from Melbourne, Australia",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Wagyu_rump_steak_and_eggs_-_Jones_the_Grocer%2C_Chadstone.jpg",
+"file": "Wagyu_rump_steak_and_eggs_-_Jones_the_Grocer,_Chadstone.jpg"
+},
+"steaksandwich": {
+"f": "img/steaksandwich.jpg",
+"by": "alanagkelly from Salt Lake City, UT",
+"lic": "CC BY-SA 2.0",
+"licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+"page": "https://commons.wikimedia.org/wiki/File:Shredded_Steak_with_Peppers%2C_Onions_and_Tomatoes_%28Ropa_Vieja%29.jpg",
+"file": "Shredded_Steak_with_Peppers,_Onions_and_Tomatoes_(Ropa_Vieja).jpg"
+},
 "butterchicken": {
 "f": "img/butterchicken.jpg",
 "by": "Famartin",
