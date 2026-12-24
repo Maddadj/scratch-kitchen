@@ -12,7 +12,7 @@ Everything runs on the phone with no server and no internet needed: recipes, pho
 | `www/app.js` | App behavior: pages, links, recipe sheets, search and filters, cook mode with timers, progress, settings |
 | `www/video/` | One animated lesson video and poster image per technique lesson, made by `scripts/videos/` |
 | `scripts/videos/` | Draws the lesson videos: `storyboard.cjs` (what each step shows and says), `scenes.cjs` (food, tools and motion), `render.cjs` (makes the files) |
-| `www/data.js` | All 475 recipes, 39 lessons, 12 cuisines, 13 food types and the 8-week path. Edit text here. |
+| `www/data.js` | All 474 recipes, 39 lessons, 12 cuisines, 13 food types and the 8-week path. Edit text here. |
 | `www/photos.js` + `www/img/` | One finished-dish photo per recipe, with author and license. `www/img/w/` holds small copies for the moving photo wall on Home |
 | `www/fonts/` | Figtree and Bricolage Grotesque (SIL Open Font License) |
 | `www/manifest.webmanifest`, `www/sw.js` | Lets the web version install to a home screen and work offline |
