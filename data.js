@@ -19726,6 +19726,771 @@ window.MISE_DATA = {
 "k": [
 "meat"
 ]
+},
+{
+"id": "scrambled",
+"cu": "french",
+"n": "Soft scrambled eggs",
+"t": "10 min",
+"sv": 2,
+"lv": 1,
+"b": "Small, creamy curds made over low heat with butter and patience.",
+"ing": [
+"5 eggs",
+"2 tbsp cold butter, cubed",
+"1 tbsp crème fraîche or cream (optional)",
+"Salt and white pepper",
+"Chives",
+"Buttered toast"
+],
+"st": [
+"Beat the eggs until no streaks of white remain. Do not salt them yet.",
+"Put the eggs and half the butter in a cold nonstick pan over medium-low heat.",
+"Stir constantly with a spatula, scraping the bottom and sides. Lift the pan off the heat for a few seconds whenever the curds set too fast.",
+"When the eggs are thick and creamy but still loose, 4 to 6 minutes, take the pan off the heat. They keep cooking.",
+"Stir in the remaining butter, the crème fraîche and salt. Serve at once on toast with chives."
+],
+"te": [
+"eggs"
+],
+"q": "soft scrambled eggs low and slow",
+"src": [],
+"nu": [
+330,
+17,
+2,
+28
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "crepes",
+"cu": "french",
+"n": "Crêpes with lemon and sugar",
+"t": "30 min plus resting",
+"sv": 4,
+"lv": 1,
+"b": "Thin, lacy French pancakes, eaten hot with butter, sugar and lemon.",
+"ing": [
+"1 cup flour",
+"2 eggs",
+"1 1/4 cups milk",
+"2 tbsp melted butter plus more for the pan",
+"1 tbsp sugar",
+"Pinch of salt",
+"Lemon wedges and sugar to serve"
+],
+"st": [
+"Whisk or blend the flour, eggs, milk, melted butter, sugar and salt until smooth. Rest 30 minutes.",
+"Heat a nonstick or crêpe pan over medium heat and brush with butter.",
+"Pour in about 1/4 cup batter and swirl at once to coat the pan thinly.",
+"Cook 1 minute until the edges brown and lift, flip and cook 20 seconds more.",
+"Stack as you go. Serve sprinkled with sugar and lemon juice, folded in quarters."
+],
+"te": [],
+"q": "french crepes recipe",
+"src": [],
+"nu": [
+260,
+9,
+34,
+10
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "breakfastburrito",
+"cu": "american",
+"n": "Breakfast burrito",
+"t": "25 min",
+"sv": 2,
+"lv": 1,
+"b": "Scrambled eggs, crisp potatoes, sausage and cheese wrapped in a warm flour tortilla.",
+"ing": [
+"2 large flour tortillas",
+"4 eggs, beaten",
+"6 oz breakfast sausage or chorizo",
+"1 potato, in small dice",
+"1/2 cup shredded cheddar or Jack",
+"2 tbsp oil",
+"Salsa, avocado and hot sauce",
+"Salt and pepper"
+],
+"st": [
+"Fry the potato in the oil over medium heat until golden and tender, 10 minutes. Season and set aside.",
+"Brown the sausage in the same pan, breaking it up. Set aside and pour off most of the fat.",
+"Scramble the eggs softly over medium-low heat.",
+"Warm the tortillas until pliable. Layer cheese, eggs, sausage, potatoes and salsa down the center.",
+"Fold in the sides and roll up tightly. Toast seam side down in a dry pan 1 minute per side."
+],
+"te": [
+"eggs",
+"saute"
+],
+"q": "breakfast burrito recipe",
+"src": [],
+"nu": [
+690,
+34,
+48,
+40
+],
+"k": [
+"breakfast",
+"street"
+]
+},
+{
+"id": "granola",
+"cu": "american",
+"n": "Homemade granola",
+"t": "45 min",
+"sv": 10,
+"lv": 1,
+"b": "Crisp, clumpy oats and nuts baked with maple syrup and olive oil.",
+"ing": [
+"3 cups rolled oats",
+"1 cup almonds or pecans, roughly chopped",
+"1/2 cup pumpkin or sunflower seeds",
+"1/2 cup unsweetened coconut flakes",
+"1/2 cup maple syrup or honey",
+"1/3 cup olive or coconut oil",
+"1 tsp vanilla",
+"1 tsp cinnamon",
+"3/4 tsp salt",
+"3/4 cup dried fruit"
+],
+"st": [
+"Heat the oven to 325°F and line a baking sheet with parchment.",
+"Toss the oats, nuts, seeds, coconut, cinnamon and salt. Stir in the syrup, oil and vanilla until evenly coated.",
+"Spread on the sheet and press down firmly with a spatula.",
+"Bake 25 to 30 minutes, turning the sheet once but not stirring, until golden.",
+"Cool completely on the sheet; it crisps as it cools. Break into clusters and add the dried fruit. Keeps 2 weeks in a jar."
+],
+"te": [],
+"q": "homemade granola clusters recipe",
+"src": [],
+"nu": [
+310,
+7,
+36,
+16
+],
+"k": [
+"breakfast",
+"baking"
+]
+},
+{
+"id": "bircher",
+"cu": "european",
+"n": "Bircher muesli",
+"t": "10 min plus overnight",
+"sv": 4,
+"lv": 1,
+"b": "The Swiss original overnight oats, soaked with grated apple, yogurt and lemon.",
+"ing": [
+"2 cups rolled oats",
+"1.5 cups milk or apple juice",
+"1 cup plain yogurt",
+"2 apples, grated with the skin",
+"Juice of 1/2 lemon",
+"2 tbsp honey",
+"1/4 cup chopped hazelnuts or almonds",
+"Berries to serve"
+],
+"st": [
+"Stir the oats and milk together. Cover and refrigerate overnight.",
+"In the morning, grate the apples and toss them with the lemon juice so they do not brown.",
+"Fold the apples, yogurt and honey into the oats.",
+"Loosen with a splash of milk if it is too thick.",
+"Top with nuts and berries."
+],
+"te": [],
+"q": "bircher muesli original recipe",
+"src": [],
+"nu": [
+330,
+12,
+54,
+9
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "avocadotoast",
+"cu": "american",
+"n": "Avocado toast with a poached egg",
+"t": "15 min",
+"sv": 2,
+"lv": 1,
+"b": "Thick toast, lime-mashed avocado and a soft egg, finished with chile and flaky salt.",
+"ing": [
+"2 thick slices sourdough bread",
+"1 ripe avocado",
+"Juice of 1/2 lime or lemon",
+"2 very fresh eggs",
+"1 tbsp vinegar for poaching",
+"Chile flakes",
+"Olive oil",
+"Flaky salt and pepper"
+],
+"st": [
+"Toast the bread until deep golden.",
+"Mash the avocado roughly with the lime juice and a pinch of salt. Leave it chunky.",
+"Bring a pan of water with the vinegar to a bare simmer. Crack each egg into a cup, slide it in and poach 3 minutes.",
+"Spread the avocado on the toast.",
+"Drain the eggs on a towel and set on top. Finish with chile flakes, olive oil, flaky salt and pepper."
+],
+"te": [
+"poach"
+],
+"q": "avocado toast poached egg",
+"src": [],
+"nu": [
+380,
+13,
+30,
+24
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "migas",
+"cu": "mexican",
+"n": "Tex-Mex migas",
+"t": "15 min",
+"sv": 2,
+"lv": 1,
+"b": "Eggs scrambled with crisp tortilla strips, chiles, tomato and cheese.",
+"ing": [
+"4 corn tortillas, cut into strips",
+"3 tbsp oil",
+"1/4 onion, chopped",
+"1 jalapeño, chopped",
+"1 tomato, chopped",
+"5 eggs, beaten",
+"1/2 cup shredded Jack or cheddar",
+"Salsa, cilantro and warm tortillas",
+"Salt"
+],
+"st": [
+"Fry the tortilla strips in the oil over medium-high heat until golden and crisp. Leave them in the pan.",
+"Add the onion and jalapeño and cook 2 minutes. Add the tomato for 1 minute.",
+"Lower the heat. Pour in the eggs with a pinch of salt and stir gently until softly set.",
+"Fold in the cheese off the heat.",
+"Serve at once with salsa and cilantro, wrapped in warm tortillas if you like."
+],
+"te": [
+"eggs"
+],
+"q": "tex-mex migas recipe",
+"src": [],
+"nu": [
+520,
+26,
+28,
+35
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "molletes",
+"cu": "mexican",
+"n": "Molletes",
+"t": "15 min",
+"sv": 4,
+"lv": 1,
+"b": "Open-faced rolls spread with refried beans and broiled under melted cheese.",
+"ing": [
+"4 bolillos or crusty rolls, split",
+"2 tbsp butter",
+"1.5 cups refried beans, warm",
+"2 cups shredded Chihuahua, Oaxaca or Monterey Jack cheese",
+"Pico de gallo",
+"Pickled jalapeños"
+],
+"st": [
+"Heat the broiler.",
+"Pull out a little of the soft crumb from each roll half. Butter the cut sides and toast under the broiler until golden.",
+"Spread each half generously with refried beans.",
+"Top with cheese and broil 2 to 3 minutes until bubbling and browned in spots.",
+"Spoon pico de gallo over and serve with jalapeños."
+],
+"te": [],
+"q": "molletes mexicanos recipe",
+"src": [],
+"nu": [
+470,
+22,
+50,
+20
+],
+"k": [
+"breakfast",
+"street"
+]
+},
+{
+"id": "fullenglish",
+"cu": "european",
+"n": "Full English breakfast",
+"t": "35 min",
+"sv": 2,
+"lv": 2,
+"b": "The fry-up: sausages, back bacon, eggs, tomato, mushrooms, baked beans and toast, all hot at once.",
+"ing": [
+"4 pork sausages",
+"4 slices back bacon",
+"2 tomatoes, halved",
+"6 oz mushrooms",
+"2 slices black pudding (optional)",
+"1 can baked beans",
+"2 to 4 eggs",
+"2 slices bread",
+"Oil and butter",
+"Salt and pepper"
+],
+"st": [
+"Start the sausages first: cook over medium-low heat 15 to 20 minutes, turning, until browned and cooked through.",
+"After 10 minutes add the bacon, and the tomatoes cut side down. Fry the mushrooms in butter in a second pan.",
+"Fry the black pudding 2 minutes per side. Warm the beans gently in a small pot.",
+"Keep everything warm in a low oven. Fry the eggs in the bacon fat and toast or fry the bread.",
+"Plate everything together and serve with brown sauce or ketchup."
+],
+"te": [
+"eggs",
+"saute"
+],
+"q": "full english breakfast how to",
+"src": [],
+"nu": [
+980,
+52,
+52,
+62
+],
+"k": [
+"breakfast",
+"meat"
+]
+},
+{
+"id": "kedgeree",
+"cu": "european",
+"n": "Kedgeree",
+"t": "35 min",
+"sv": 4,
+"lv": 2,
+"b": "The Anglo-Indian breakfast of curried rice, smoked haddock and boiled eggs.",
+"ing": [
+"1 lb smoked haddock",
+"2 cups milk and water mixed",
+"1 bay leaf",
+"1.5 cups basmati rice, rinsed",
+"3 tbsp butter",
+"1 onion, chopped",
+"1 tbsp mild curry powder",
+"1/2 tsp turmeric",
+"4 eggs, boiled 7 minutes and quartered",
+"Parsley and lemon wedges"
+],
+"st": [
+"Poach the haddock in the milk and water with the bay leaf 6 to 8 minutes. Lift out and flake, discarding the skin. Keep the liquid.",
+"Soften the onion in the butter. Stir in the curry powder and turmeric for 1 minute.",
+"Add the rice and stir to coat. Add 2 1/4 cups of the poaching liquid, cover and cook on low 12 minutes. Rest 5 minutes.",
+"Fluff the rice and fold in the fish gently.",
+"Top with the eggs and parsley and serve with lemon."
+],
+"te": [
+"poach",
+"rice"
+],
+"q": "kedgeree recipe",
+"src": [],
+"nu": [
+520,
+36,
+58,
+15
+],
+"k": [
+"breakfast",
+"rice",
+"seafood"
+]
+},
+{
+"id": "crumpets",
+"cu": "european",
+"n": "Crumpets",
+"t": "45 min plus rising",
+"sv": 8,
+"lv": 2,
+"b": "Griddled yeast cakes full of holes, made for soaking up butter.",
+"ing": [
+"2 cups flour",
+"1 tsp instant yeast",
+"1 tsp sugar",
+"1 tsp salt",
+"1 cup warm milk",
+"1/2 cup warm water",
+"1/2 tsp baking soda dissolved in 2 tbsp warm water",
+"Butter for the pan and rings"
+],
+"st": [
+"Whisk the flour, yeast, sugar and salt. Beat in the milk and water to make a thick, smooth batter.",
+"Cover and leave 1 hour until bubbly and doubled.",
+"Stir in the baking soda mixture and rest 15 minutes.",
+"Heat a griddle over low heat. Butter 3.5-inch metal rings well and set them on it. Fill each one halfway.",
+"Cook 6 to 8 minutes until the top is set and covered in holes. Lift off the rings, flip and cook 1 minute. Toast and butter to serve."
+],
+"te": [
+"yeast"
+],
+"q": "homemade crumpets recipe",
+"src": [],
+"nu": [
+150,
+5,
+28,
+2,
+"1 crumpet"
+],
+"k": [
+"breakfast",
+"baking"
+]
+},
+{
+"id": "dutchbaby",
+"cu": "american",
+"n": "Dutch baby pancake",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "A giant oven pancake that puffs dramatically in a hot skillet, served with lemon and powdered sugar.",
+"ing": [
+"3 eggs, at room temperature",
+"1/2 cup flour",
+"1/2 cup milk, at room temperature",
+"1 tbsp sugar",
+"1/2 tsp vanilla",
+"Pinch of salt",
+"3 tbsp butter",
+"Powdered sugar, lemon wedges and berries"
+],
+"st": [
+"Put a 10-inch cast-iron skillet in the oven and heat to 425°F.",
+"Blend the eggs, flour, milk, sugar, vanilla and salt until very smooth, about 30 seconds.",
+"Carefully add the butter to the hot skillet and swirl until melted and foaming.",
+"Pour in the batter and return to the oven at once.",
+"Bake 18 to 20 minutes without opening the door, until puffed and deep golden. Dust with powdered sugar and squeeze lemon over. It deflates quickly, so serve right away."
+],
+"te": [],
+"q": "dutch baby pancake recipe",
+"src": [],
+"nu": [
+230,
+8,
+20,
+13
+],
+"k": [
+"breakfast",
+"baking"
+]
+},
+{
+"id": "hashbrowns",
+"cu": "american",
+"n": "Crispy hash browns",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Shredded potatoes fried into a golden, lacy cake. The secret is squeezing them dry.",
+"ing": [
+"1.5 lb russet potatoes, peeled",
+"3 tbsp clarified butter or oil",
+"3/4 tsp salt",
+"Black pepper"
+],
+"st": [
+"Grate the potatoes on the large holes of a box grater into a bowl of cold water.",
+"Drain, then wring them out very hard in a clean towel until no more water comes out.",
+"Toss with the salt and pepper.",
+"Heat the fat in a large skillet over medium-high heat. Spread the potatoes in an even layer, about 1/2 inch thick, and press down.",
+"Cook without stirring 6 to 8 minutes until deep golden underneath. Flip in sections and cook 5 minutes more."
+],
+"te": [
+"saute"
+],
+"q": "crispy hash browns from scratch",
+"src": [],
+"nu": [
+230,
+4,
+34,
+10
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "oatmeal",
+"cu": "american",
+"n": "Steel-cut oatmeal",
+"t": "35 min",
+"sv": 4,
+"lv": 1,
+"b": "Chewy, nutty oats simmered slowly and topped with brown sugar, nuts and fruit.",
+"ing": [
+"1 cup steel-cut oats",
+"1 tbsp butter",
+"3 cups water",
+"1 cup milk",
+"1/4 tsp salt",
+"Brown sugar or maple syrup",
+"Toasted nuts, cinnamon and fruit"
+],
+"st": [
+"Toast the oats in the butter over medium heat 2 minutes until they smell nutty.",
+"Add the water and bring to a boil.",
+"Lower the heat and simmer 20 minutes, stirring now and then.",
+"Add the milk and salt and simmer 8 to 10 minutes more, stirring often, until creamy.",
+"Rest 3 minutes and serve with the toppings."
+],
+"te": [],
+"q": "steel cut oatmeal recipe",
+"src": [],
+"nu": [
+230,
+8,
+36,
+7
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "baconeggcheese",
+"cu": "american",
+"n": "Bacon, egg and cheese sandwich",
+"t": "15 min",
+"sv": 2,
+"lv": 1,
+"b": "The New York deli breakfast on a roll: crisp bacon, a folded egg and melted American cheese.",
+"ing": [
+"2 kaiser or hard rolls, split",
+"6 slices bacon",
+"4 eggs",
+"2 slices American or cheddar cheese",
+"1 tbsp butter",
+"Salt, pepper and ketchup or hot sauce"
+],
+"st": [
+"Cook the bacon in a skillet until crisp. Drain on paper and pour off most of the fat.",
+"Toast the rolls cut side down in the pan.",
+"Melt the butter over medium heat. Beat 2 eggs lightly, pour in and let them spread like a thin omelet. Season.",
+"When nearly set, fold the edges in to make a square the size of the roll. Lay a cheese slice on top and cover 20 seconds to melt.",
+"Slide onto a roll, add 3 slices of bacon and close. Repeat for the second sandwich."
+],
+"te": [
+"eggs"
+],
+"q": "bacon egg and cheese sandwich nyc",
+"src": [],
+"nu": [
+620,
+32,
+34,
+39
+],
+"k": [
+"breakfast",
+"street"
+]
+},
+{
+"id": "menemen",
+"cu": "med",
+"n": "Menemen",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "Turkish eggs softly scrambled into a pan of sweet peppers and tomatoes.",
+"ing": [
+"2 tbsp olive oil or butter",
+"2 long green peppers (or 1 green bell pepper), chopped",
+"3 ripe tomatoes, grated or finely chopped",
+"4 eggs",
+"1/2 tsp Aleppo pepper or chile flakes",
+"Salt",
+"Parsley and crusty bread"
+],
+"st": [
+"Soften the peppers in the oil over medium heat 5 minutes.",
+"Add the tomatoes and a pinch of salt and cook 6 to 8 minutes until thick and jammy.",
+"Crack in the eggs. Break the yolks and stir gently, leaving streaks of white and yolk.",
+"Cook 2 minutes until just set but still soft and saucy.",
+"Sprinkle with Aleppo pepper and parsley and eat from the pan with bread."
+],
+"te": [
+"eggs"
+],
+"q": "menemen turkish eggs recipe",
+"src": [],
+"nu": [
+310,
+15,
+12,
+23
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "cilbir",
+"cu": "med",
+"n": "Çılbır (Turkish eggs)",
+"t": "15 min",
+"sv": 2,
+"lv": 2,
+"b": "Poached eggs on garlicky yogurt with a sizzling chile butter.",
+"ing": [
+"1 cup thick Greek yogurt, at room temperature",
+"1 small garlic clove, grated",
+"4 very fresh eggs",
+"1 tbsp vinegar for poaching",
+"3 tbsp butter",
+"1 tsp Aleppo pepper or 1/2 tsp chile flakes plus 1/2 tsp paprika",
+"Dill or mint",
+"Toasted bread",
+"Salt"
+],
+"st": [
+"Stir the garlic and a pinch of salt into the yogurt and spread it in two shallow bowls.",
+"Melt the butter until it foams, take it off the heat and stir in the Aleppo pepper.",
+"Poach the eggs in barely simmering water with the vinegar for 3 minutes.",
+"Drain the eggs on a towel and set them on the yogurt.",
+"Spoon the chile butter over and top with herbs. Serve with bread."
+],
+"te": [
+"poach"
+],
+"q": "cilbir turkish eggs yogurt",
+"src": [],
+"nu": [
+430,
+22,
+8,
+34
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "tamagoyaki",
+"cu": "asian",
+"n": "Tamagoyaki",
+"t": "15 min",
+"sv": 2,
+"lv": 2,
+"b": "Japanese rolled omelet: thin layers of lightly sweet, dashi-seasoned egg rolled into a log.",
+"ing": [
+"4 eggs",
+"2 tbsp dashi",
+"2 tsp sugar",
+"1 tsp soy sauce",
+"1 tsp mirin",
+"Pinch of salt",
+"Oil for the pan",
+"Grated daikon to serve"
+],
+"st": [
+"Beat the eggs with the dashi, sugar, soy, mirin and salt without making them frothy.",
+"Heat a rectangular tamagoyaki pan or a small nonstick skillet over medium heat. Wipe it with an oiled paper towel.",
+"Pour in a thin layer of egg. When it is almost set, roll it up toward you.",
+"Push the roll to the far end, oil the pan again and pour in another thin layer, lifting the roll so egg runs underneath. Roll again.",
+"Repeat until the egg is used up. Shape in a bamboo mat if you have one, rest 3 minutes and slice."
+],
+"te": [
+"eggs"
+],
+"q": "tamagoyaki recipe japanese rolled omelette",
+"src": [],
+"nu": [
+190,
+13,
+6,
+12
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "poha",
+"cu": "indian",
+"n": "Kanda poha",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "Flattened rice from western India, tossed with onion, mustard seeds, turmeric, peanuts and lemon.",
+"ing": [
+"2 cups thick poha (flattened rice)",
+"2 tbsp oil",
+"1 tsp mustard seeds",
+"10 curry leaves",
+"1/4 cup raw peanuts",
+"1 onion, chopped",
+"1 green chile, chopped",
+"1/2 tsp turmeric",
+"1 tsp sugar",
+"Juice of 1/2 lemon",
+"Cilantro and salt"
+],
+"st": [
+"Rinse the poha in a sieve under running water until soft, about 30 seconds. Drain and let stand 10 minutes. Toss with the turmeric, sugar and salt.",
+"Fry the peanuts in the oil until golden. Set aside.",
+"Pop the mustard seeds in the same oil. Add the curry leaves, onion and chile and cook until soft.",
+"Add the poha and toss gently over low heat 2 to 3 minutes. Cover and steam 2 minutes.",
+"Finish with lemon juice, the peanuts and cilantro."
+],
+"te": [
+"wok"
+],
+"q": "kanda poha recipe",
+"src": [],
+"nu": [
+290,
+7,
+46,
+9
+],
+"k": [
+"breakfast",
+"veg",
+"rice"
+]
 }
 ],
 "CU": {
