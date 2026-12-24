@@ -1,7 +1,7 @@
 {
   "name": "Scratch Kitchen",
   "short_name": "Scratch Kitchen",
-  "description": "Learn classic techniques and cook 438 recipes from 12 cuisines.",
+  "description": "Learn classic techniques and cook 455 recipes from 12 cuisines.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

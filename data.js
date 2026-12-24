@@ -19042,6 +19042,690 @@ window.MISE_DATA = {
 "k": [
 "breakfast"
 ]
+},
+{
+"id": "ribeye",
+"cu": "american",
+"n": "Pan-seared ribeye with garlic-thyme butter",
+"t": "25 min plus resting",
+"sv": 2,
+"lv": 2,
+"b": "The steakhouse method at home: a hard sear in cast iron, then basting with foaming butter.",
+"ing": [
+"2 ribeye steaks, 1.25 to 1.5 inches thick (about 12 oz each)",
+"2 tsp kosher salt",
+"1 tbsp high-heat oil",
+"3 tbsp butter",
+"3 garlic cloves, crushed",
+"4 thyme sprigs",
+"Black pepper",
+"Flaky salt"
+],
+"st": [
+"Salt the steaks and leave at room temperature 30 to 45 minutes. Pat very dry.",
+"Heat a cast-iron skillet over high heat until it just smokes. Add the oil.",
+"Sear the steaks 3 minutes without moving them. Flip and sear 2 minutes.",
+"Lower the heat to medium. Add the butter, garlic and thyme. Tilt the pan and spoon the foaming butter over the steaks for 1 to 2 minutes.",
+"Pull at 125°F for medium-rare (it climbs about 5°F as it rests). Rest 8 minutes, pepper and slice."
+],
+"te": [
+"sear",
+"brine"
+],
+"q": "pan seared ribeye butter basted cast iron",
+"src": [],
+"nu": [
+820,
+52,
+1,
+67
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "reversesear",
+"cu": "american",
+"n": "Reverse-seared thick-cut steak",
+"t": "1 hr 15 min",
+"sv": 2,
+"lv": 2,
+"b": "For steaks 1.5 inches and up: cook gently in a low oven first, then sear. Even pink from edge to edge.",
+"ing": [
+"1 thick-cut steak, 1.5 to 2 inches (ribeye, strip or porterhouse, about 1.5 lb)",
+"2 tsp kosher salt",
+"1 tbsp high-heat oil",
+"2 tbsp butter",
+"2 garlic cloves and a rosemary sprig",
+"Black pepper"
+],
+"st": [
+"Salt the steak and set it on a rack over a baking sheet. For the best crust, refrigerate uncovered overnight.",
+"Heat the oven to 250°F. Roast the steak on the rack until the center reads 115°F for medium-rare, 40 to 55 minutes.",
+"Rest it 10 minutes while a cast-iron skillet heats until smoking.",
+"Sear in the oil 45 to 60 seconds per side, and sear the fat edge too.",
+"Add the butter, garlic and rosemary for the last 30 seconds and baste. Slice and serve at once; it needs no further rest."
+],
+"te": [
+"roast",
+"sear",
+"brine"
+],
+"q": "reverse sear steak method",
+"src": [],
+"nu": [
+760,
+54,
+0,
+60
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "filetmignon",
+"cu": "american",
+"n": "Filet mignon with red wine pan sauce",
+"t": "30 min",
+"sv": 2,
+"lv": 2,
+"b": "Tender beef fillet, seared and finished in the oven, with a glossy shallot and wine reduction.",
+"ing": [
+"2 filet mignon steaks, 2 inches thick (about 6 oz each)",
+"Salt and pepper",
+"1 tbsp oil",
+"2 tbsp cold butter",
+"1 shallot, minced",
+"1/2 cup dry red wine",
+"1/2 cup beef stock",
+"1 thyme sprig"
+],
+"st": [
+"Heat the oven to 400°F. Season the steaks well and tie them with twine if they are uneven.",
+"Sear in the oil in an ovenproof skillet over high heat, 2 minutes per side, then sear the edges.",
+"Move the pan to the oven for 4 to 6 minutes, to 125°F for medium-rare. Rest the steaks on a plate.",
+"Pour off the fat. Soften the shallot in 1 tbsp butter. Add the wine and thyme and reduce by half.",
+"Add the stock and reduce until syrupy. Off the heat, swirl in the remaining cold butter. Spoon over the steaks."
+],
+"te": [
+"sear",
+"pansauce"
+],
+"q": "filet mignon red wine pan sauce",
+"src": [],
+"nu": [
+470,
+38,
+4,
+30
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "nystrip",
+"cu": "american",
+"n": "Grilled New York strip with herb butter",
+"t": "25 min plus resting",
+"sv": 2,
+"lv": 1,
+"b": "Strip steaks grilled over a two-zone fire and topped with a melting slice of compound butter.",
+"ing": [
+"2 New York strip steaks, 1.25 inches thick",
+"2 tsp kosher salt",
+"Black pepper",
+"1 tsp oil",
+"Herb butter: 4 tbsp soft butter, 1 tbsp chopped parsley, 1 tsp chopped chives, 1 small garlic clove, grated, a squeeze of lemon and a pinch of salt"
+],
+"st": [
+"Mash the herb butter together, roll into a log in plastic wrap and chill.",
+"Salt the steaks 45 minutes ahead. Pat dry, pepper them and rub with the oil.",
+"Set up a grill with a hot side and a cooler side. Sear over direct heat 2 to 3 minutes per side.",
+"Move to the cooler side, close the lid and cook to 125°F for medium-rare, 3 to 5 minutes more.",
+"Rest 5 to 8 minutes. Top each steak with a slice of herb butter."
+],
+"te": [
+"grill",
+"brine"
+],
+"q": "grilled new york strip steak compound butter",
+"src": [],
+"nu": [
+690,
+50,
+1,
+54
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "fiorentina",
+"cu": "italian",
+"n": "Bistecca alla fiorentina",
+"t": "30 min plus resting",
+"sv": 4,
+"lv": 2,
+"b": "Florence's giant T-bone: grilled rare over very hot coals with nothing but salt, pepper and olive oil.",
+"ing": [
+"1 porterhouse or T-bone steak, 2 to 2.5 inches thick (about 2.5 lb)",
+"Coarse salt",
+"Black pepper",
+"Extra virgin olive oil",
+"Lemon wedges"
+],
+"st": [
+"Leave the steak at room temperature 1 to 2 hours. Pat it very dry. Do not salt or oil it yet.",
+"Prepare a very hot charcoal or wood fire.",
+"Grill 5 to 7 minutes per side, turning once, until deeply charred.",
+"Stand the steak upright on the bone for 3 to 5 minutes to warm it through. It is traditionally served rare, about 120°F at the center.",
+"Rest 10 minutes. Cut the meat from the bone, slice thickly, and season with coarse salt, pepper and olive oil."
+],
+"te": [
+"grill"
+],
+"q": "bistecca alla fiorentina recipe",
+"src": [],
+"nu": [
+640,
+56,
+0,
+46
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "tagliata",
+"cu": "italian",
+"n": "Tagliata with arugula and Parmesan",
+"t": "25 min",
+"sv": 2,
+"lv": 1,
+"b": "Sliced seared steak over peppery arugula with shaved Parmesan, lemon and olive oil.",
+"ing": [
+"1 sirloin or ribeye steak, about 1 lb and 1.25 inches thick",
+"Salt and pepper",
+"1 tbsp olive oil plus more to finish",
+"1 rosemary sprig and 1 garlic clove",
+"4 cups arugula",
+"Parmesan shavings",
+"1/2 lemon",
+"Balsamic vinegar (optional)"
+],
+"st": [
+"Salt the steak and pat it dry.",
+"Sear in the oil in a very hot pan 3 to 4 minutes per side for medium-rare, adding the rosemary and garlic for the last minute.",
+"Rest 8 minutes on a board.",
+"Spread the arugula on a platter and dress with lemon juice, olive oil and salt.",
+"Slice the steak against the grain and lay it over the arugula. Pour the resting juices over and top with Parmesan and pepper."
+],
+"te": [
+"sear"
+],
+"q": "tagliata di manzo rucola parmigiano",
+"src": [],
+"nu": [
+560,
+48,
+3,
+39
+],
+"k": [
+"meat",
+"salads"
+]
+},
+{
+"id": "diane",
+"cu": "american",
+"n": "Steak Diane",
+"t": "25 min",
+"sv": 2,
+"lv": 2,
+"b": "A dining-room classic: thin steaks in a quick sauce of shallots, mustard, cognac and cream.",
+"ing": [
+"2 beef tenderloin or sirloin steaks, pounded to 1/2 inch",
+"Salt and pepper",
+"1 tbsp oil and 2 tbsp butter",
+"1 shallot, minced",
+"4 oz mushrooms, sliced",
+"1 garlic clove",
+"1/4 cup cognac or brandy",
+"1/2 cup beef stock",
+"1 tbsp Dijon mustard",
+"1 tbsp Worcestershire sauce",
+"1/4 cup heavy cream",
+"Parsley and chives"
+],
+"st": [
+"Season the steaks. Sear in the oil and half the butter over high heat, 1 to 2 minutes per side. Set aside.",
+"Cook the shallot and mushrooms in the remaining butter until browned. Add the garlic.",
+"Take the pan off the heat and add the cognac. Return to the heat and let it bubble away (it may flame, so stand back).",
+"Add the stock, mustard and Worcestershire and reduce by half. Stir in the cream and simmer until it coats a spoon.",
+"Return the steaks and their juices to warm through. Finish with the herbs."
+],
+"te": [
+"sear",
+"pansauce"
+],
+"q": "steak diane recipe",
+"src": [],
+"nu": [
+590,
+40,
+6,
+40
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "bavette",
+"cu": "french",
+"n": "Bavette à l'échalote",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "The Paris bistro steak: quickly seared flank or flap steak under a pile of shallots cooked in butter and vinegar.",
+"ing": [
+"2 bavette (flap) or flank steaks, about 7 oz each",
+"Salt and pepper",
+"1 tbsp oil",
+"3 tbsp butter",
+"4 shallots, thinly sliced",
+"2 tbsp red wine vinegar",
+"1/4 cup beef stock or water",
+"Parsley"
+],
+"st": [
+"Season the steaks and pat dry.",
+"Sear in the oil over very high heat 2 minutes per side for rare to medium-rare. Rest on a warm plate.",
+"Lower the heat. Cook the shallots in 2 tbsp butter 4 to 5 minutes until soft and golden.",
+"Add the vinegar and let it nearly evaporate, then the stock. Reduce briefly and swirl in the last of the butter.",
+"Slice the steak against the grain if you like, and spoon the shallots over."
+],
+"te": [
+"sear",
+"pansauce"
+],
+"q": "bavette a l'echalote recipe",
+"src": [],
+"nu": [
+520,
+40,
+6,
+37
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "churrasco",
+"cu": "latin",
+"n": "Grilled skirt steak with chimichurri",
+"t": "25 min plus marinating",
+"sv": 4,
+"lv": 1,
+"b": "Charred, juicy skirt steak sliced thin and spooned with garlicky parsley sauce.",
+"ing": [
+"2 lb skirt steak, trimmed and cut into manageable lengths",
+"2 tsp kosher salt",
+"1 tbsp oil",
+"Chimichurri: 1 cup chopped parsley, 4 garlic cloves, minced, 2 tsp dried oregano, 1/2 tsp chile flakes, 1/4 cup red wine vinegar, 1/2 cup olive oil, 1 tsp salt"
+],
+"st": [
+"Stir the chimichurri together and let it stand at least 20 minutes.",
+"Salt the steak and leave 30 minutes. Pat dry and rub with the oil.",
+"Grill over the hottest fire you can make, 2 to 3 minutes per side. Skirt is thin, so it wants high heat and a short cook.",
+"Rest 5 minutes.",
+"Slice thinly against the grain, which runs across the width of the steak. Serve with the chimichurri."
+],
+"te": [
+"grill",
+"brine"
+],
+"q": "grilled skirt steak chimichurri churrasco",
+"src": [],
+"nu": [
+560,
+44,
+2,
+42
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "picanha",
+"cu": "latin",
+"n": "Brazilian picanha",
+"t": "45 min plus resting",
+"sv": 6,
+"lv": 2,
+"b": "The churrascaria favorite: beef rump cap with its fat cap on, seasoned only with coarse salt.",
+"ing": [
+"1 picanha (top sirloin cap), about 2.5 lb, fat cap left on",
+"2 tbsp coarse sea salt",
+"Farofa, vinaigrette salsa or chimichurri to serve"
+],
+"st": [
+"Score the fat cap lightly in a crosshatch without cutting into the meat.",
+"Cut the picanha with the grain into steaks about 1.5 inches thick. Salt generously on all sides.",
+"For skewers, bend each steak into a C shape with the fat on the outside and thread onto metal skewers.",
+"Grill over medium-high heat, fat side first so it renders, then turn every few minutes, 12 to 15 minutes in all, to 130°F.",
+"Rest 10 minutes. Slice thinly against the grain."
+],
+"te": [
+"grill"
+],
+"q": "brazilian picanha recipe grill",
+"src": [],
+"nu": [
+580,
+46,
+0,
+43
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "fajitas",
+"cu": "mexican",
+"n": "Steak fajitas",
+"t": "30 min plus marinating",
+"sv": 4,
+"lv": 1,
+"b": "Tex-Mex sizzling skirt steak with charred peppers and onions in warm tortillas.",
+"ing": [
+"1.5 lb skirt or flank steak",
+"Marinade: juice of 2 limes, 2 tbsp oil, 2 tbsp soy sauce, 3 garlic cloves, minced, 1 tsp cumin, 1 tsp chile powder, 1/2 tsp smoked paprika",
+"2 bell peppers and 1 large onion, sliced",
+"1 tbsp oil",
+"8 flour tortillas, warmed",
+"Guacamole, pico de gallo and sour cream"
+],
+"st": [
+"Marinate the steak 1 to 4 hours. Do not go longer; the lime will soften the surface.",
+"Pat the steak dry. Sear in a very hot cast-iron skillet or on a grill, 3 to 4 minutes per side. Rest 8 minutes.",
+"Cook the peppers and onion in the oil in the same hot pan until charred at the edges but still crisp, 5 to 6 minutes. Season.",
+"Slice the steak thinly against the grain.",
+"Serve with the vegetables, tortillas and toppings."
+],
+"te": [
+"brine",
+"sear"
+],
+"q": "steak fajitas recipe skirt steak",
+"src": [],
+"nu": [
+590,
+42,
+48,
+25
+],
+"k": [
+"meat",
+"street"
+]
+},
+{
+"id": "flank",
+"cu": "american",
+"n": "Marinated grilled flank steak",
+"t": "25 min plus marinating",
+"sv": 6,
+"lv": 1,
+"b": "A lean, beefy cut for a crowd: a soy and garlic marinade, a hot grill and thin slices across the grain.",
+"ing": [
+"1 flank steak, about 2 lb",
+"1/3 cup soy sauce",
+"1/4 cup olive oil",
+"2 tbsp red wine vinegar",
+"2 tbsp honey or brown sugar",
+"4 garlic cloves, minced",
+"1 tbsp grated ginger (optional)",
+"Black pepper"
+],
+"st": [
+"Whisk the marinade. Score the steak lightly on both sides and marinate 2 to 8 hours in the fridge.",
+"Pat dry. Grill over high heat 4 to 5 minutes per side, to 130°F for medium-rare.",
+"Or broil 4 inches from the element for the same time.",
+"Rest 10 minutes.",
+"Slice very thinly against the grain, holding the knife at an angle."
+],
+"te": [
+"brine",
+"grill"
+],
+"q": "marinated grilled flank steak",
+"src": [],
+"nu": [
+330,
+40,
+7,
+15
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "steakeggs",
+"cu": "american",
+"n": "Steak and eggs",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "The diner breakfast: a quick-seared steak with butter-fried eggs and crisp potatoes.",
+"ing": [
+"2 thin sirloin or strip steaks, about 6 oz each",
+"Salt and pepper",
+"1 tbsp oil",
+"2 tbsp butter",
+"4 eggs",
+"Hash browns or toast",
+"Hot sauce or steak sauce"
+],
+"st": [
+"Season the steaks and pat dry.",
+"Sear in the oil in a hot skillet 2 minutes per side for medium-rare. Add 1 tbsp butter at the end and baste. Rest on a plate.",
+"Wipe the pan and lower the heat to medium-low. Melt the remaining butter.",
+"Crack in the eggs and cook until the whites are set and the yolks still runny, spooning butter over the whites.",
+"Serve the steaks with the eggs on the side and the resting juices poured over."
+],
+"te": [
+"sear",
+"eggs"
+],
+"q": "steak and eggs breakfast recipe",
+"src": [],
+"nu": [
+560,
+48,
+1,
+40
+],
+"k": [
+"breakfast",
+"meat"
+]
+},
+{
+"id": "steaksandwich",
+"cu": "american",
+"n": "Steak sandwich with caramelized onions",
+"t": "45 min",
+"sv": 2,
+"lv": 1,
+"b": "Sliced seared steak on toasted ciabatta with sweet onions, arugula and horseradish cream.",
+"ing": [
+"1 sirloin or ribeye steak, about 12 oz",
+"Salt and pepper",
+"2 tbsp oil",
+"2 onions, sliced",
+"1 tsp balsamic vinegar",
+"2 ciabatta rolls, split and toasted",
+"Handful of arugula",
+"Horseradish cream: 3 tbsp sour cream, 1 tbsp prepared horseradish, 1 tsp Dijon mustard"
+],
+"st": [
+"Cook the onions in half the oil over medium-low heat 25 minutes, stirring, until deep golden. Add the vinegar and a pinch of salt.",
+"Season the steak. Sear in the remaining oil over high heat 3 minutes per side. Rest 8 minutes.",
+"Stir the horseradish cream together.",
+"Slice the steak thinly against the grain.",
+"Spread the rolls with horseradish cream and fill with steak, onions and arugula."
+],
+"te": [
+"sear",
+"saute"
+],
+"q": "steak sandwich caramelized onions",
+"src": [],
+"nu": [
+690,
+44,
+52,
+33
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "lomosaltado",
+"cu": "latin",
+"n": "Lomo saltado",
+"t": "30 min",
+"sv": 4,
+"lv": 2,
+"b": "Peru's Chinese-influenced stir-fry of steak, onion and tomato with soy and vinegar, served with fries and rice.",
+"ing": [
+"1.5 lb sirloin or tenderloin, in strips",
+"Salt, pepper and 1 tsp cumin",
+"3 tbsp oil",
+"1 red onion, in thick wedges",
+"2 tomatoes, in wedges",
+"1 ají amarillo or jalapeño, sliced",
+"3 garlic cloves, minced",
+"3 tbsp soy sauce",
+"2 tbsp red wine vinegar",
+"Cilantro",
+"French fries and white rice"
+],
+"st": [
+"Season the beef with salt, pepper and cumin.",
+"Heat a wok or large skillet until smoking. Sear the beef in the oil in two batches, 1 minute each. Set aside.",
+"Stir-fry the onion and chile 1 minute; they should stay crisp. Add the garlic.",
+"Return the beef with the soy and vinegar and toss 30 seconds. Add the tomatoes and toss just until warm.",
+"Finish with cilantro. Serve at once with fries on top or alongside, and rice."
+],
+"te": [
+"wok"
+],
+"q": "lomo saltado recipe peruvian",
+"src": [],
+"nu": [
+640,
+42,
+56,
+27
+],
+"k": [
+"meat",
+"rice"
+]
+},
+{
+"id": "yamnuea",
+"cu": "asian",
+"n": "Thai beef salad (yam nuea)",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Grilled steak tossed with lime, fish sauce, chile, herbs and crisp vegetables.",
+"ing": [
+"1 lb sirloin or flank steak",
+"Dressing: 3 tbsp lime juice, 2 tbsp fish sauce, 2 tsp sugar, 2 Thai chiles, minced, 1 garlic clove, minced",
+"1 cucumber, sliced",
+"1 cup cherry tomatoes, halved",
+"3 shallots, thinly sliced",
+"Large handful each of mint and cilantro",
+"Lettuce leaves"
+],
+"st": [
+"Salt the steak. Grill or sear over high heat 3 to 4 minutes per side for medium-rare. Rest 10 minutes.",
+"Stir the dressing until the sugar dissolves. Taste: it should be sour, salty and hot.",
+"Slice the steak thinly against the grain.",
+"Toss the beef and its juices with the dressing, cucumber, tomatoes and shallots.",
+"Fold in the herbs and serve on lettuce."
+],
+"te": [
+"grill",
+"seasoning"
+],
+"q": "yam nuea thai beef salad",
+"src": [],
+"nu": [
+260,
+27,
+12,
+11
+],
+"k": [
+"salads",
+"meat"
+]
+},
+{
+"id": "tataki",
+"cu": "asian",
+"n": "Beef tataki",
+"t": "20 min plus chilling",
+"sv": 4,
+"lv": 2,
+"b": "Japanese seared-rare beef, chilled, sliced thin and served with citrus-soy ponzu.",
+"ing": [
+"1 lb beef tenderloin or top sirloin, in one even piece",
+"Salt and pepper",
+"1 tbsp oil",
+"Ponzu: 3 tbsp soy sauce, 2 tbsp lemon or yuzu juice, 1 tbsp rice vinegar, 1 tsp sugar",
+"2 scallions, thinly sliced",
+"1 tbsp grated ginger",
+"Grated daikon and toasted sesame seeds"
+],
+"st": [
+"Season the beef. Sear in the oil in a very hot pan about 45 seconds on every side, until browned all over but raw inside.",
+"Plunge into ice water for 1 minute to stop the cooking. Pat dry, wrap and chill 30 minutes.",
+"Stir the ponzu together.",
+"Slice the beef as thinly as you can against the grain and fan it on a plate.",
+"Spoon the ponzu over and top with scallions, ginger, daikon and sesame. The center is served raw, so use very fresh beef from a butcher you trust."
+],
+"te": [
+"sear"
+],
+"q": "beef tataki recipe ponzu",
+"src": [],
+"nu": [
+220,
+26,
+4,
+11
+],
+"k": [
+"meat"
+]
 }
 ],
 "CU": {
