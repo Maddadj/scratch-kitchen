@@ -415,6 +415,15 @@ Every dish photo is a freely licensed image from Wikimedia Commons, cropped and 
 - **Swiss cheese fondue**: [Fondue_dish.jpg](https://commons.wikimedia.org/wiki/File:Fondue_dish.jpg) by Juliano Mendes, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 - **Kaiserschmarrn**: [2015_0731_Kaiserschmarrn_Apfelsoße_Edelweisshütte_Sölden.jpg](https://commons.wikimedia.org/wiki/File:2015_0731_Kaiserschmarrn_Apfelso%C3%9Fe_Edelweissh%C3%BCtte_S%C3%B6lden.jpg) by Takeaway, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - **Syrniki**: [Syrniki6.jpg](https://commons.wikimedia.org/wiki/File:Syrniki6.jpg) by Tatyana Morozyuk, color processing by Off-shell, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- **Reverse-seared thick-cut steak**: [Steak_with_shitaki_mushrooms.jpg](https://commons.wikimedia.org/wiki/File:Steak_with_shitaki_mushrooms.jpg) by Jon Sullivan, Public domain
+- **Filet mignon with red wine pan sauce**: [10oz._Filet_Mignon.jpg](https://commons.wikimedia.org/wiki/File:10oz._Filet_Mignon.jpg) by Arnold Gatilao from Oakland, CA, USA, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **Grilled New York strip with herb butter**: [NY_Strip_Steak.jpg](https://commons.wikimedia.org/wiki/File:NY_Strip_Steak.jpg) by Steven Depolo, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **Bistecca alla fiorentina**: [Bistecca_alla_fiorentina-01.jpg](https://commons.wikimedia.org/wiki/File:Bistecca_alla_fiorentina-01.jpg) by mike packard, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **Steak Diane**: [Steak_Diane.jpg](https://commons.wikimedia.org/wiki/File:Steak_Diane.jpg) by Jason Hutchens from Sydney, Australia, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+- **Steak fajitas**: [Chicken_fajita_platter,_Lone_Star_Texas_Grill,_Windsor,_Ontario,_2025-06-14_03.jpg](https://commons.wikimedia.org/wiki/File:Chicken_fajita_platter%2C_Lone_Star_Texas_Grill%2C_Windsor%2C_Ontario%2C_2025-06-14_03.jpg) by Crisco 1492, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **Marinated grilled flank steak**: [Grilled_flank_steak.jpg](https://commons.wikimedia.org/wiki/File:Grilled_flank_steak.jpg) by Wikiuser100, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- **Steak and eggs**: [Wagyu_rump_steak_and_eggs_-_Jones_the_Grocer,_Chadstone.jpg](https://commons.wikimedia.org/wiki/File:Wagyu_rump_steak_and_eggs_-_Jones_the_Grocer%2C_Chadstone.jpg) by Alpha from Melbourne, Australia, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- **Steak sandwich with caramelized onions**: [Shredded_Steak_with_Peppers,_Onions_and_Tomatoes_(Ropa_Vieja).jpg](https://commons.wikimedia.org/wiki/File:Shredded_Steak_with_Peppers%2C_Onions_and_Tomatoes_%28Ropa_Vieja%29.jpg) by alanagkelly from Salt Lake City, UT, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 
 ## Lesson photos
 
