@@ -13025,6 +13025,7472 @@ window.MISE_DATA = {
 "dessert"
 ],
 "d": 1
+},
+{
+"id": "meatloaf",
+"cu": "american",
+"n": "Classic meatloaf",
+"t": "1 hr 20 min",
+"sv": 6,
+"lv": 1,
+"b": "Tender, glazed meatloaf: a panade of milk and breadcrumbs keeps it moist.",
+"ing": [
+"2 lb ground beef (85% lean)",
+"1 onion, finely chopped",
+"2 garlic cloves, minced",
+"1 cup fresh breadcrumbs",
+"1/2 cup milk",
+"2 eggs",
+"2 tbsp Worcestershire sauce",
+"2 tsp salt, 1 tsp pepper",
+"Glaze: 1/2 cup ketchup, 2 tbsp brown sugar, 1 tbsp cider vinegar"
+],
+"st": [
+"Heat the oven to 350°F. Soften the onion and garlic in a little oil and let cool.",
+"Soak the breadcrumbs in the milk 5 minutes, then mix in the eggs, Worcestershire, salt and pepper.",
+"Add the beef and onion and mix gently with your hands until just combined.",
+"Shape into a loaf on a lined baking sheet. Stir the glaze together and brush on half.",
+"Bake 45 minutes, brush with the remaining glaze, and bake 15 to 20 minutes more, to 160°F inside.",
+"Rest 10 minutes before slicing."
+],
+"te": [
+"saute",
+"seasoning"
+],
+"q": "classic meatloaf recipe",
+"src": [],
+"nu": [
+430,
+31,
+20,
+24
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "potroast",
+"cu": "american",
+"n": "Yankee pot roast",
+"t": "3 hr 30 min",
+"sv": 6,
+"lv": 2,
+"b": "Chuck roast braised with onions, carrots and potatoes until it falls apart.",
+"ing": [
+"3 lb beef chuck roast",
+"2 tbsp oil",
+"2 onions, sliced",
+"3 garlic cloves",
+"2 tbsp tomato paste",
+"1 cup red wine or extra stock",
+"3 cups beef stock",
+"2 bay leaves and a few thyme sprigs",
+"4 carrots, in chunks",
+"1.5 lb small potatoes, halved"
+],
+"st": [
+"Heat the oven to 325°F. Pat the roast dry, salt it well and brown it on all sides in the oil in a Dutch oven. Set aside.",
+"Cook the onions until golden, add the garlic and tomato paste and stir 1 minute.",
+"Pour in the wine and scrape up the browned bits. Add the stock and herbs.",
+"Return the beef, cover and braise in the oven 2 hours.",
+"Add the carrots and potatoes, cover and cook 1 hour more, until the beef is fork-tender.",
+"Skim the fat, season the juices and serve the beef in thick slices with the vegetables."
+],
+"te": [
+"sear",
+"braise"
+],
+"q": "Yankee pot roast recipe",
+"src": [],
+"nu": [
+520,
+45,
+28,
+23
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "sloppyjoes",
+"cu": "american",
+"n": "Sloppy joes",
+"t": "30 min",
+"sv": 6,
+"lv": 1,
+"b": "Saucy, sweet-and-tangy ground beef piled on soft toasted buns.",
+"ing": [
+"1.5 lb ground beef",
+"1 onion and 1 green bell pepper, finely chopped",
+"2 garlic cloves, minced",
+"1 cup ketchup",
+"1/2 cup water",
+"2 tbsp brown sugar",
+"1 tbsp Worcestershire sauce",
+"1 tbsp yellow mustard",
+"1 tbsp cider vinegar",
+"6 soft hamburger buns, toasted"
+],
+"st": [
+"Brown the beef in a wide skillet, breaking it up. Spoon off most of the fat.",
+"Add the onion, pepper and garlic and cook until soft, about 5 minutes.",
+"Stir in the ketchup, water, sugar, Worcestershire, mustard and vinegar.",
+"Simmer 10 to 15 minutes until thick. Season with salt and pepper.",
+"Spoon onto the toasted buns."
+],
+"te": [
+"saute"
+],
+"q": "homemade sloppy joes recipe",
+"src": [],
+"nu": [
+430,
+25,
+42,
+17
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "cheesesteak",
+"cu": "american",
+"n": "Philly cheesesteak",
+"t": "30 min",
+"sv": 4,
+"lv": 2,
+"b": "Thin-sliced ribeye, griddled onions and melted cheese on a long roll.",
+"ing": [
+"1.5 lb ribeye steak, partly frozen for slicing",
+"2 onions, thinly sliced",
+"2 tbsp oil",
+"8 slices provolone or American cheese",
+"4 hoagie rolls, split",
+"Salt and pepper"
+],
+"st": [
+"Slice the cold steak as thinly as you can across the grain.",
+"Cook the onions in half the oil over medium heat until soft and golden, 10 to 12 minutes. Set aside.",
+"Turn the heat to high, add the remaining oil and the steak in a thin layer. Season and cook 2 to 3 minutes, chopping it with a spatula.",
+"Mix in the onions, divide into four piles and lay the cheese on top to melt.",
+"Scoop each pile into a roll and serve at once."
+],
+"te": [
+"knife",
+"saute"
+],
+"q": "authentic Philly cheesesteak recipe",
+"src": [],
+"nu": [
+720,
+42,
+42,
+42
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "reuben",
+"cu": "american",
+"n": "Reuben sandwich",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "Corned beef, Swiss cheese, sauerkraut and Russian dressing on griddled rye.",
+"ing": [
+"4 slices rye bread",
+"8 oz sliced corned beef",
+"4 slices Swiss cheese",
+"1/2 cup sauerkraut, squeezed dry",
+"2 tbsp butter, softened",
+"Dressing: 3 tbsp mayonnaise, 1 tbsp ketchup, 1 tsp horseradish, 1 tsp minced pickle"
+],
+"st": [
+"Stir the dressing together.",
+"Butter one side of each bread slice. Spread dressing on the other sides.",
+"Layer cheese, corned beef, sauerkraut and more cheese on two slices, and close with the others, butter side out.",
+"Cook in a skillet over medium-low heat, 4 to 5 minutes per side, pressing gently, until the bread is crisp and the cheese melts.",
+"Cut in half and serve with a pickle."
+],
+"te": [],
+"q": "classic Reuben sandwich recipe",
+"src": [],
+"nu": [
+690,
+36,
+36,
+44
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "clubsandwich",
+"cu": "american",
+"n": "Club sandwich",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "The triple-decker: turkey, bacon, lettuce and tomato on toast.",
+"ing": [
+"6 slices white sandwich bread, toasted",
+"3 tbsp mayonnaise",
+"6 oz sliced roast turkey or chicken",
+"6 slices bacon, cooked crisp",
+"4 leaves lettuce",
+"1 tomato, sliced",
+"Salt and pepper"
+],
+"st": [
+"Spread mayonnaise on one side of each slice of toast.",
+"Layer two slices with lettuce, tomato (seasoned) and bacon.",
+"Top each with a second slice of toast, mayonnaise up, then the turkey.",
+"Close with the last slices. Pin each sandwich with four toothpicks and cut into quarters."
+],
+"te": [],
+"q": "classic club sandwich recipe",
+"src": [],
+"nu": [
+620,
+36,
+44,
+32
+],
+"k": [
+"street",
+"poultry"
+]
+},
+{
+"id": "tomatosoup",
+"cu": "american",
+"n": "Tomato soup with grilled cheese",
+"t": "40 min",
+"sv": 4,
+"lv": 1,
+"b": "Creamy tomato soup and a crisp, buttery grilled cheese for dipping.",
+"ing": [
+"2 tbsp butter",
+"1 onion, chopped",
+"2 garlic cloves",
+"28 oz can whole tomatoes",
+"2 cups chicken or vegetable stock",
+"1 tsp sugar",
+"1/3 cup heavy cream",
+"Sandwiches: 8 slices bread, 8 oz sharp cheddar, sliced, 3 tbsp soft butter"
+],
+"st": [
+"Soften the onion in the butter, then add the garlic for 1 minute.",
+"Add the tomatoes, stock and sugar and simmer 20 minutes.",
+"Blend until smooth, stir in the cream and season.",
+"Butter the outsides of the bread and fill with cheddar.",
+"Cook the sandwiches over medium-low heat 3 to 4 minutes per side, until golden and melted.",
+"Cut in half and serve with the soup."
+],
+"te": [
+"saute"
+],
+"q": "tomato soup and grilled cheese recipe",
+"src": [],
+"nu": [
+590,
+21,
+45,
+37
+],
+"k": [
+"soups",
+"veg"
+]
+},
+{
+"id": "chickenfried",
+"cu": "american",
+"n": "Chicken-fried steak with cream gravy",
+"t": "40 min",
+"sv": 4,
+"lv": 2,
+"b": "Texas diner classic: pounded steak in a craggy crust under peppery white gravy.",
+"ing": [
+"4 cube steaks (about 5 oz each)",
+"1.5 cups flour",
+"2 tsp salt, 2 tsp black pepper, 1 tsp paprika",
+"2 eggs",
+"1/2 cup buttermilk",
+"Oil for shallow frying",
+"Gravy: 3 tbsp pan drippings, 3 tbsp flour, 2.5 cups milk"
+],
+"st": [
+"Season the flour with the salt, pepper and paprika. Whisk the eggs with the buttermilk.",
+"Dredge each steak in flour, dip in the egg, then press into the flour again. Rest on a rack 10 minutes.",
+"Heat 1/2 inch of oil to 350°F in a heavy skillet. Fry the steaks 3 to 4 minutes per side until deep golden. Drain on a rack.",
+"Pour off all but 3 tbsp of fat. Whisk in the flour and cook 1 minute.",
+"Whisk in the milk gradually and simmer until thick. Season with salt and plenty of pepper.",
+"Serve the steaks covered in gravy."
+],
+"te": [
+"breading",
+"fry",
+"roux"
+],
+"q": "chicken fried steak cream gravy recipe",
+"src": [],
+"nu": [
+690,
+40,
+48,
+36
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "biscuitsgravy",
+"cu": "american",
+"n": "Biscuits and sausage gravy",
+"t": "35 min",
+"sv": 4,
+"lv": 1,
+"b": "Split buttermilk biscuits under creamy, peppery pork sausage gravy.",
+"ing": [
+"8 buttermilk biscuits, warm",
+"1 lb bulk breakfast sausage",
+"1/4 cup flour",
+"3 cups whole milk",
+"1 tsp black pepper",
+"Salt",
+"Pinch of cayenne"
+],
+"st": [
+"Brown the sausage in a large skillet over medium-high heat, breaking it into small pieces.",
+"Sprinkle the flour over the sausage and its fat and stir 2 minutes.",
+"Pour in the milk gradually, stirring, and bring to a simmer.",
+"Cook 5 to 8 minutes until thick. Season with the pepper, cayenne and salt to taste.",
+"Split the biscuits and ladle the gravy over."
+],
+"te": [
+"roux"
+],
+"q": "biscuits and sausage gravy recipe",
+"src": [],
+"nu": [
+640,
+22,
+46,
+40
+],
+"k": [
+"breakfast",
+"meat"
+]
+},
+{
+"id": "cornedhash",
+"cu": "american",
+"n": "Corned beef hash",
+"t": "35 min",
+"sv": 4,
+"lv": 1,
+"b": "Crisp-edged potatoes and corned beef, topped with a fried egg.",
+"ing": [
+"1.5 lb waxy potatoes, in 1/2-inch dice",
+"3 tbsp butter or oil",
+"1 onion, chopped",
+"12 oz cooked corned beef, chopped",
+"1 tbsp Worcestershire sauce",
+"4 eggs",
+"Chopped parsley"
+],
+"st": [
+"Boil the potatoes in salted water 5 minutes until just tender. Drain well.",
+"Heat the butter in a large cast-iron skillet. Cook the onion until soft.",
+"Add the potatoes and corned beef, press into an even layer and cook without stirring 5 to 6 minutes, until browned underneath.",
+"Turn in sections, add the Worcestershire, and brown again.",
+"Fry the eggs separately and serve on top with parsley."
+],
+"te": [
+"saute"
+],
+"q": "corned beef hash recipe crispy",
+"src": [],
+"nu": [
+450,
+26,
+32,
+24
+],
+"k": [
+"breakfast",
+"meat"
+]
+},
+{
+"id": "frenchtoast",
+"cu": "american",
+"n": "French toast",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "Thick bread soaked in vanilla custard and fried in butter until golden.",
+"ing": [
+"8 thick slices day-old brioche or challah",
+"4 eggs",
+"1 cup milk",
+"2 tbsp sugar",
+"1 tsp vanilla",
+"1/2 tsp cinnamon",
+"Pinch of salt",
+"Butter for the pan",
+"Maple syrup and berries"
+],
+"st": [
+"Whisk the eggs, milk, sugar, vanilla, cinnamon and salt in a shallow dish.",
+"Soak the bread 20 to 30 seconds per side, so the custard soaks in but the slices hold together.",
+"Melt butter in a skillet over medium heat.",
+"Cook the slices 3 to 4 minutes per side, until golden and set in the middle.",
+"Serve hot with maple syrup and berries."
+],
+"te": [
+"custard"
+],
+"q": "best French toast recipe",
+"src": [],
+"nu": [
+420,
+14,
+52,
+17
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "waffles",
+"cu": "american",
+"n": "Buttermilk waffles",
+"t": "30 min",
+"sv": 4,
+"lv": 1,
+"b": "Crisp outside, light inside, thanks to whipped egg whites folded into the batter.",
+"ing": [
+"2 cups flour",
+"2 tbsp sugar",
+"2 tsp baking powder",
+"1/2 tsp baking soda",
+"1/2 tsp salt",
+"2 eggs, separated",
+"1 3/4 cups buttermilk",
+"1/2 cup melted butter",
+"1 tsp vanilla"
+],
+"st": [
+"Heat the waffle iron. Whisk the flour, sugar, baking powder, baking soda and salt.",
+"Whisk the egg yolks with the buttermilk, butter and vanilla. Stir into the dry ingredients until just combined; lumps are fine.",
+"Whip the egg whites to soft peaks and fold them in.",
+"Cook in the greased iron until deep golden and steam stops escaping, 4 to 5 minutes.",
+"Keep finished waffles on a rack in a 200°F oven. Serve with butter and syrup."
+],
+"te": [
+"fold"
+],
+"q": "crispy buttermilk waffles recipe",
+"src": [],
+"nu": [
+520,
+13,
+58,
+26
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "coleslaw",
+"cu": "american",
+"n": "Creamy coleslaw",
+"t": "15 min plus chilling",
+"sv": 8,
+"lv": 1,
+"b": "Crisp cabbage and carrot in a tangy, lightly sweet dressing.",
+"ing": [
+"1 small green cabbage (about 2 lb), finely shredded",
+"2 carrots, grated",
+"1 tbsp salt and 2 tbsp sugar for the cabbage",
+"1/2 cup mayonnaise",
+"2 tbsp cider vinegar",
+"1 tbsp Dijon mustard",
+"1/2 tsp celery seed",
+"Black pepper"
+],
+"st": [
+"Toss the cabbage and carrots with the salt and sugar in a colander. Let stand 15 minutes, then rinse briefly and dry very well.",
+"Whisk the mayonnaise, vinegar, mustard, celery seed and pepper.",
+"Toss the cabbage with the dressing.",
+"Chill at least 30 minutes. Taste and adjust with vinegar or salt before serving."
+],
+"te": [
+"emulsion"
+],
+"q": "creamy coleslaw recipe",
+"src": [],
+"nu": [
+130,
+2,
+10,
+10
+],
+"k": [
+"salads",
+"veg"
+]
+},
+{
+"id": "waldorf",
+"cu": "american",
+"n": "Waldorf salad",
+"t": "15 min",
+"sv": 4,
+"lv": 1,
+"b": "Created at New York's Waldorf-Astoria: apples, celery, grapes and walnuts in a light creamy dressing.",
+"ing": [
+"2 crisp apples, diced",
+"2 celery stalks, sliced",
+"1 cup red grapes, halved",
+"1/2 cup walnuts, toasted",
+"1/4 cup mayonnaise",
+"2 tbsp plain yogurt",
+"1 tbsp lemon juice",
+"Lettuce leaves",
+"Salt and pepper"
+],
+"st": [
+"Whisk the mayonnaise, yogurt and lemon juice with a pinch of salt and pepper.",
+"Add the apples right away and toss so they do not brown.",
+"Fold in the celery, grapes and walnuts.",
+"Serve on lettuce leaves."
+],
+"te": [],
+"q": "classic Waldorf salad recipe",
+"src": [],
+"nu": [
+260,
+3,
+22,
+19
+],
+"k": [
+"salads",
+"veg"
+]
+},
+{
+"id": "wedge",
+"cu": "american",
+"n": "Wedge salad",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "A steakhouse standard: cold iceberg, blue cheese dressing, bacon and tomato.",
+"ing": [
+"1 head iceberg lettuce, cut into 4 wedges",
+"6 slices bacon, cooked and crumbled",
+"1 cup cherry tomatoes, halved",
+"2 tbsp chopped chives",
+"Dressing: 1/2 cup crumbled blue cheese, 1/3 cup sour cream, 1/4 cup mayonnaise, 1/4 cup buttermilk, 1 tbsp lemon juice, black pepper"
+],
+"st": [
+"Mash half the blue cheese with the sour cream, mayonnaise, buttermilk, lemon juice and pepper. Stir in the rest of the cheese.",
+"Set a cold lettuce wedge on each plate.",
+"Spoon the dressing over.",
+"Scatter with bacon, tomatoes and chives."
+],
+"te": [],
+"q": "wedge salad blue cheese dressing recipe",
+"src": [],
+"nu": [
+330,
+11,
+8,
+28
+],
+"k": [
+"salads"
+]
+},
+{
+"id": "deviledeggs",
+"cu": "american",
+"n": "Deviled eggs",
+"t": "25 min",
+"sv": 6,
+"lv": 1,
+"b": "The potluck favorite: creamy, mustardy yolks piped back into the whites.",
+"ing": [
+"6 eggs",
+"3 tbsp mayonnaise",
+"1 tsp Dijon mustard",
+"1 tsp white vinegar or pickle brine",
+"Pinch of salt and cayenne",
+"Paprika and chives to finish"
+],
+"st": [
+"Lower the eggs into boiling water and cook 11 minutes. Cool in ice water and peel.",
+"Halve lengthwise and pop the yolks into a bowl.",
+"Mash the yolks until fine, then mix with the mayonnaise, mustard, vinegar, salt and cayenne until smooth.",
+"Pipe or spoon the filling into the whites.",
+"Dust with paprika and top with chives. Keep chilled until serving."
+],
+"te": [],
+"q": "classic deviled eggs recipe",
+"src": [],
+"nu": [
+125,
+6,
+1,
+11,
+"2 halves"
+],
+"k": [
+"salads",
+"veg"
+]
+},
+{
+"id": "crabcakes",
+"cu": "american",
+"n": "Maryland crab cakes",
+"t": "30 min plus chilling",
+"sv": 4,
+"lv": 2,
+"b": "Mostly sweet lump crab, barely bound, with Old Bay and lemon.",
+"ing": [
+"1 lb lump crab meat, picked over",
+"1 egg",
+"1/4 cup mayonnaise",
+"1 tbsp Dijon mustard",
+"1 tsp Worcestershire sauce",
+"1.5 tsp Old Bay seasoning",
+"1/2 cup crushed saltine crackers",
+"2 tbsp chopped parsley",
+"2 tbsp butter and 1 tbsp oil",
+"Lemon wedges"
+],
+"st": [
+"Whisk the egg, mayonnaise, mustard, Worcestershire and Old Bay.",
+"Gently fold in the crab, crackers and parsley, keeping the lumps whole.",
+"Shape into 8 cakes and chill at least 30 minutes so they hold together.",
+"Heat the butter and oil over medium heat. Cook the cakes 4 minutes per side until golden.",
+"Serve with lemon wedges."
+],
+"te": [
+"saute"
+],
+"q": "Maryland crab cakes recipe",
+"src": [],
+"nu": [
+320,
+25,
+8,
+21
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "cioppino",
+"cu": "american",
+"n": "San Francisco cioppino",
+"t": "50 min",
+"sv": 6,
+"lv": 2,
+"b": "Fisherman's Wharf seafood stew in a garlicky tomato and wine broth.",
+"ing": [
+"1/4 cup olive oil",
+"1 onion and 1 fennel bulb, chopped",
+"4 garlic cloves, sliced",
+"1/2 tsp chile flakes",
+"2 tbsp tomato paste",
+"1 cup dry white wine",
+"28 oz can crushed tomatoes",
+"3 cups fish stock or clam juice",
+"1 lb clams and 1 lb mussels, scrubbed",
+"1 lb firm white fish, in chunks",
+"3/4 lb large shrimp, peeled",
+"Parsley and sourdough bread"
+],
+"st": [
+"Soften the onion and fennel in the oil. Add the garlic, chile and tomato paste and cook 2 minutes.",
+"Add the wine and boil 2 minutes. Add the tomatoes and stock and simmer 20 minutes. Season.",
+"Add the clams, cover and cook 5 minutes.",
+"Add the mussels, fish and shrimp, cover and simmer 4 to 5 minutes, until the shells open and the fish is opaque.",
+"Discard any shells that stay closed. Serve with parsley and toasted sourdough."
+],
+"te": [
+"saute",
+"poach"
+],
+"q": "San Francisco cioppino recipe",
+"src": [],
+"nu": [
+380,
+42,
+18,
+13
+],
+"k": [
+"seafood",
+"soups"
+]
+},
+{
+"id": "lowcountry",
+"cu": "american",
+"n": "Lowcountry shrimp boil",
+"t": "45 min",
+"sv": 6,
+"lv": 1,
+"b": "Shrimp, sausage, corn and potatoes boiled in one seasoned pot and tipped onto the table.",
+"ing": [
+"4 quarts water",
+"1/3 cup Old Bay seasoning",
+"1 lemon, halved",
+"1.5 lb small red potatoes",
+"1 lb smoked sausage, in chunks",
+"4 ears corn, halved",
+"2 lb large shell-on shrimp",
+"Melted butter and cocktail sauce"
+],
+"st": [
+"Bring the water, Old Bay and lemon to a boil in a very large pot.",
+"Add the potatoes and cook 10 minutes.",
+"Add the sausage and corn and cook 5 minutes.",
+"Add the shrimp and cook 2 to 3 minutes, just until pink.",
+"Drain and tip onto a platter or a paper-covered table. Serve with butter and cocktail sauce."
+],
+"te": [],
+"q": "Lowcountry boil recipe",
+"src": [],
+"nu": [
+520,
+38,
+36,
+24
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "catfish",
+"cu": "american",
+"n": "Cornmeal fried catfish",
+"t": "30 min",
+"sv": 4,
+"lv": 2,
+"b": "Southern fish fry: buttermilk-soaked fillets in a crunchy cornmeal crust.",
+"ing": [
+"4 catfish fillets (about 6 oz each)",
+"1 cup buttermilk",
+"1 tbsp hot sauce",
+"1 cup fine cornmeal",
+"1/4 cup flour",
+"1.5 tsp salt, 1 tsp paprika, 1/2 tsp cayenne",
+"Oil for frying",
+"Lemon wedges and tartar sauce"
+],
+"st": [
+"Soak the fillets in the buttermilk and hot sauce 15 minutes.",
+"Mix the cornmeal, flour, salt, paprika and cayenne.",
+"Heat 1 inch of oil to 350°F in a heavy skillet.",
+"Lift the fish from the buttermilk, coat in the cornmeal mixture and fry 3 to 4 minutes per side until golden and crisp.",
+"Drain on a rack and serve with lemon and tartar sauce."
+],
+"te": [
+"fry",
+"breading"
+],
+"q": "Southern fried catfish recipe",
+"src": [],
+"nu": [
+430,
+30,
+28,
+22
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "hushpuppies",
+"cu": "american",
+"n": "Hush puppies",
+"t": "25 min",
+"sv": 6,
+"lv": 2,
+"b": "Crisp fried cornmeal fritters, the classic side for fried fish and barbecue.",
+"ing": [
+"1 cup cornmeal",
+"1/2 cup flour",
+"1 tbsp sugar",
+"2 tsp baking powder",
+"3/4 tsp salt",
+"1 egg",
+"3/4 cup buttermilk",
+"1/2 onion, grated",
+"Oil for frying"
+],
+"st": [
+"Whisk the cornmeal, flour, sugar, baking powder and salt.",
+"Stir in the egg, buttermilk and onion until just combined. Rest 10 minutes.",
+"Heat 2 inches of oil to 350°F in a deep, heavy pot.",
+"Drop in rounded tablespoons of batter, a few at a time, and fry 3 to 4 minutes, turning, until deep golden.",
+"Drain on a rack and serve hot."
+],
+"te": [
+"fry"
+],
+"q": "hush puppies recipe",
+"src": [],
+"nu": [
+230,
+5,
+30,
+10
+],
+"k": [
+"street",
+"veg"
+]
+},
+{
+"id": "ribs",
+"cu": "american",
+"n": "Barbecue baby back ribs",
+"t": "3 hr 30 min",
+"sv": 4,
+"lv": 2,
+"b": "Dry-rubbed pork ribs cooked low and slow, then glazed with sauce.",
+"ing": [
+"2 racks baby back ribs (about 5 lb)",
+"Rub: 2 tbsp brown sugar, 1 tbsp paprika, 2 tsp salt, 2 tsp black pepper, 1 tsp garlic powder, 1 tsp onion powder, 1/2 tsp cayenne",
+"1 cup barbecue sauce"
+],
+"st": [
+"Peel the thin membrane from the bone side of the ribs. Coat with the rub, ideally a few hours ahead.",
+"Heat the oven or a grill set for indirect heat to 275°F.",
+"Wrap each rack tightly in foil and cook 2.5 hours, until the meat is tender and has pulled back from the bones.",
+"Unwrap, brush with sauce and cook uncovered 20 to 30 minutes more, or finish over direct heat for 5 minutes, until sticky.",
+"Rest 10 minutes, then cut between the bones."
+],
+"te": [
+"bbq",
+"seasoning"
+],
+"q": "oven baked baby back ribs recipe",
+"src": [],
+"nu": [
+780,
+48,
+30,
+50
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "brisket",
+"cu": "american",
+"n": "Texas-style smoked brisket",
+"t": "12 hr",
+"sv": 12,
+"lv": 3,
+"b": "Central Texas barbecue: salt, pepper, smoke and patience.",
+"ing": [
+"1 whole packer brisket (10 to 12 lb), fat trimmed to 1/4 inch",
+"1/4 cup kosher salt",
+"1/4 cup coarse black pepper",
+"Oak or hickory wood",
+"Butcher paper"
+],
+"st": [
+"Season the brisket all over with the salt and pepper and leave at room temperature 1 hour.",
+"Bring a smoker to 250°F. Set the brisket fat side up, away from the fire.",
+"Smoke 5 to 6 hours, until the bark is dark and the inside reaches about 165°F.",
+"Wrap tightly in butcher paper and return to the smoker until a probe slides in with no resistance, around 200 to 203°F, 4 to 5 hours more.",
+"Rest, still wrapped, in an empty cooler for at least 1 hour.",
+"Slice against the grain."
+],
+"te": [
+"bbq"
+],
+"q": "Texas smoked brisket Aaron Franklin method",
+"src": [],
+"nu": [
+480,
+42,
+0,
+34
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "bbqchicken",
+"cu": "american",
+"n": "Barbecue chicken",
+"t": "1 hr",
+"sv": 4,
+"lv": 2,
+"b": "Bone-in chicken cooked gently on the cool side of the grill, then glazed over the fire.",
+"ing": [
+"3.5 lb bone-in chicken thighs and drumsticks",
+"1 tbsp salt",
+"1 tsp black pepper",
+"1 tsp paprika",
+"1 tsp garlic powder",
+"1 cup barbecue sauce"
+],
+"st": [
+"Season the chicken with the salt, pepper, paprika and garlic powder at least 30 minutes ahead.",
+"Set up a grill with a hot side and a cooler side.",
+"Cook the chicken skin side up on the cooler side, lid closed, 30 to 35 minutes, until it reaches about 160°F.",
+"Brush with sauce and move over direct heat. Turn and baste 5 to 8 minutes, until glazed and lightly charred, and 175°F inside.",
+"Rest 5 minutes."
+],
+"te": [
+"grill",
+"brine"
+],
+"q": "barbecue chicken two zone grill recipe",
+"src": [],
+"nu": [
+520,
+40,
+28,
+27
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "turkey",
+"cu": "american",
+"n": "Roast turkey with gravy",
+"t": "4 hr plus brining",
+"sv": 10,
+"lv": 3,
+"b": "The Thanksgiving centerpiece: dry-brined for juicy meat and crisp skin.",
+"ing": [
+"1 turkey (12 to 14 lb), thawed",
+"3 tbsp kosher salt",
+"1 tsp black pepper",
+"4 tbsp butter, softened",
+"1 onion, 1 carrot, 2 celery stalks, chopped",
+"Thyme and sage",
+"4 cups turkey or chicken stock",
+"1/4 cup flour"
+],
+"st": [
+"One to two days ahead, rub the salt and pepper all over and under the skin. Refrigerate uncovered.",
+"Heat the oven to 425°F. Scatter the vegetables and herbs in a roasting pan, set the turkey on a rack over them and rub with butter.",
+"Roast 30 minutes, then lower to 325°F and roast about 2 to 2.5 hours more, until the thickest part of the thigh reads 165°F.",
+"Rest the turkey 30 to 45 minutes.",
+"Pour off the pan juices and skim the fat. Cook 1/4 cup of the fat with the flour 2 minutes, whisk in the juices and stock, and simmer until thick. Strain and season.",
+"Carve and serve with the gravy."
+],
+"te": [
+"brine",
+"roast",
+"roux"
+],
+"q": "dry brined roast turkey and gravy recipe",
+"src": [],
+"nu": [
+480,
+62,
+6,
+22
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "stuffing",
+"cu": "american",
+"n": "Sage and onion bread stuffing",
+"t": "1 hr 15 min",
+"sv": 8,
+"lv": 1,
+"b": "Buttery bread dressing with celery, onion and sage, crisp on top and soft inside.",
+"ing": [
+"1 lb sturdy white bread, in 3/4-inch cubes, dried overnight",
+"1/2 cup butter",
+"2 onions, chopped",
+"4 celery stalks, chopped",
+"2 tbsp chopped fresh sage",
+"1 tbsp thyme leaves",
+"1/4 cup chopped parsley",
+"2.5 cups chicken or vegetable stock",
+"2 eggs",
+"1.5 tsp salt, 1/2 tsp pepper"
+],
+"st": [
+"Heat the oven to 350°F and butter a 9x13-inch dish.",
+"Cook the onions and celery in the butter until soft, about 10 minutes. Stir in the herbs.",
+"Toss with the bread cubes, salt and pepper.",
+"Whisk the stock and eggs, pour over and fold until absorbed.",
+"Spread in the dish, cover with foil and bake 30 minutes. Uncover and bake 20 to 25 minutes more, until crisp on top."
+],
+"te": [
+"saute"
+],
+"q": "classic sage stuffing recipe",
+"src": [],
+"nu": [
+280,
+8,
+34,
+13
+],
+"k": [
+"veg",
+"baking"
+]
+},
+{
+"id": "mashed",
+"cu": "american",
+"n": "Mashed potatoes",
+"t": "35 min",
+"sv": 6,
+"lv": 1,
+"b": "Fluffy and buttery: start the potatoes in cold water and warm the milk.",
+"ing": [
+"3 lb Yukon Gold or russet potatoes, peeled and quartered",
+"1 tbsp salt for the water",
+"6 tbsp butter",
+"3/4 cup whole milk or half-and-half, warmed",
+"Salt and white pepper"
+],
+"st": [
+"Cover the potatoes with cold water, add the salt and bring to a boil. Simmer 15 to 20 minutes until a knife slides in easily.",
+"Drain well and return to the hot pot for a minute to steam dry.",
+"Mash or pass through a ricer.",
+"Stir in the butter, then the warm milk a little at a time, until creamy.",
+"Season and serve hot."
+],
+"te": [
+"seasoning"
+],
+"q": "best mashed potatoes recipe",
+"src": [],
+"nu": [
+290,
+5,
+42,
+12
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "greenbean",
+"cu": "american",
+"n": "Green bean casserole",
+"t": "50 min",
+"sv": 8,
+"lv": 1,
+"b": "The holiday side, made from scratch with a mushroom cream sauce and crisp onions.",
+"ing": [
+"1.5 lb green beans, trimmed and halved",
+"3 tbsp butter",
+"12 oz mushrooms, sliced",
+"2 garlic cloves, minced",
+"3 tbsp flour",
+"1 cup chicken or vegetable stock",
+"1 cup half-and-half",
+"Salt, pepper and a pinch of nutmeg",
+"1.5 cups crispy fried onions"
+],
+"st": [
+"Heat the oven to 375°F. Boil the beans in salted water 4 minutes, then cool in ice water and drain.",
+"Cook the mushrooms in the butter until browned. Add the garlic.",
+"Stir in the flour for 1 minute, then add the stock and half-and-half and simmer until thick. Season.",
+"Fold in the beans and half the onions. Spread in a baking dish.",
+"Bake 20 minutes, top with the remaining onions and bake 5 minutes more."
+],
+"te": [
+"blanch",
+"roux"
+],
+"q": "green bean casserole from scratch",
+"src": [],
+"nu": [
+190,
+5,
+17,
+12
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "collards",
+"cu": "american",
+"n": "Collard greens with smoked ham hock",
+"t": "2 hr",
+"sv": 6,
+"lv": 1,
+"b": "Slow-simmered Southern greens in a smoky broth known as pot likker.",
+"ing": [
+"2 lb collard greens, stems removed, leaves sliced",
+"1 smoked ham hock",
+"1 onion, chopped",
+"3 garlic cloves",
+"6 cups water or chicken stock",
+"1 tbsp cider vinegar",
+"1 tsp sugar",
+"1/2 tsp chile flakes",
+"Salt and hot sauce"
+],
+"st": [
+"Simmer the ham hock, onion, garlic and water, covered, for 45 minutes.",
+"Wash the greens well in several changes of water.",
+"Add the greens to the pot a handful at a time, with the chile flakes and sugar.",
+"Simmer, partly covered, 45 to 60 minutes until silky and tender.",
+"Pull the meat from the hock, chop it and return it. Add the vinegar and season. Serve with hot sauce."
+],
+"te": [
+"poach"
+],
+"q": "Southern collard greens ham hock recipe",
+"src": [],
+"nu": [
+150,
+11,
+11,
+7
+],
+"k": [
+"veg",
+"meat"
+]
+},
+{
+"id": "bakedbeans",
+"cu": "american",
+"n": "Boston baked beans",
+"t": "5 hr plus soaking",
+"sv": 8,
+"lv": 2,
+"b": "Navy beans baked low and slow with molasses, mustard and salt pork.",
+"ing": [
+"1 lb dried navy beans, soaked overnight",
+"6 oz salt pork or thick bacon, in pieces",
+"1 onion, chopped",
+"1/3 cup molasses",
+"1/4 cup brown sugar",
+"1 tbsp dry mustard",
+"1.5 tsp salt",
+"1/2 tsp black pepper"
+],
+"st": [
+"Drain the beans, cover with fresh water and simmer 45 minutes until just tender. Drain, saving the liquid.",
+"Heat the oven to 300°F. Put the onion and half the pork in a bean pot or Dutch oven and add the beans.",
+"Stir the molasses, sugar, mustard, salt and pepper into 3 cups of the cooking liquid and pour over. Top with the remaining pork.",
+"Cover and bake 3 hours, adding liquid if the beans look dry.",
+"Uncover and bake 45 to 60 minutes more, until the sauce is thick and glossy."
+],
+"te": [
+"beans"
+],
+"q": "Boston baked beans from scratch",
+"src": [],
+"nu": [
+340,
+14,
+52,
+9
+],
+"k": [
+"veg",
+"meat"
+]
+},
+{
+"id": "cornchowder",
+"cu": "american",
+"n": "Corn chowder",
+"t": "45 min",
+"sv": 6,
+"lv": 1,
+"b": "Sweet corn, potatoes and bacon in a creamy broth.",
+"ing": [
+"4 slices bacon, chopped",
+"1 onion and 2 celery stalks, chopped",
+"2 tbsp flour",
+"4 cups chicken stock",
+"1 lb potatoes, diced",
+"4 cups corn kernels (about 6 ears)",
+"1 cup half-and-half",
+"Thyme, salt and pepper",
+"Chives"
+],
+"st": [
+"Crisp the bacon in a pot. Remove and leave 2 tbsp of fat.",
+"Cook the onion and celery until soft. Stir in the flour for 1 minute.",
+"Add the stock, potatoes and thyme and simmer 12 minutes.",
+"Add the corn and cook 5 minutes.",
+"Blend about a third of the soup and stir it back in with the half-and-half. Heat through and season.",
+"Top with the bacon and chives."
+],
+"te": [
+"saute",
+"roux"
+],
+"q": "corn chowder with bacon recipe",
+"src": [],
+"nu": [
+330,
+11,
+44,
+13
+],
+"k": [
+"soups"
+]
+},
+{
+"id": "splitpea",
+"cu": "american",
+"n": "Split pea soup with ham",
+"t": "1 hr 45 min",
+"sv": 6,
+"lv": 1,
+"b": "Thick, smoky and filling. The peas need no soaking.",
+"ing": [
+"1 lb green split peas, rinsed",
+"1 smoked ham hock or meaty ham bone",
+"1 onion, 2 carrots, 2 celery stalks, diced",
+"2 garlic cloves",
+"2 bay leaves",
+"8 cups water",
+"1 tbsp butter or oil",
+"Salt and pepper"
+],
+"st": [
+"Soften the onion, carrots, celery and garlic in the butter.",
+"Add the peas, ham hock, bay leaves and water. Bring to a boil and skim.",
+"Simmer, partly covered, 1 to 1.5 hours, stirring now and then, until the peas break down.",
+"Remove the hock, shred the meat and return it. Discard the bay leaves.",
+"Thin with water if needed and season with salt and pepper."
+],
+"te": [
+"beans"
+],
+"q": "split pea soup with ham recipe",
+"src": [],
+"nu": [
+360,
+26,
+52,
+5
+],
+"k": [
+"soups",
+"meat"
+]
+},
+{
+"id": "chickendumplings",
+"cu": "american",
+"n": "Chicken and dumplings",
+"t": "1 hr 15 min",
+"sv": 6,
+"lv": 2,
+"b": "Tender chicken in a creamy stew, topped with fluffy steamed dumplings.",
+"ing": [
+"2.5 lb bone-in chicken thighs",
+"6 cups chicken stock",
+"3 tbsp butter",
+"1 onion, 2 carrots, 2 celery stalks, diced",
+"1/4 cup flour",
+"1/2 cup cream",
+"Thyme, salt and pepper",
+"Dumplings: 2 cups flour, 1 tbsp baking powder, 1 tsp salt, 3/4 cup milk, 4 tbsp melted butter"
+],
+"st": [
+"Simmer the chicken in the stock 30 minutes. Remove, shred the meat and keep the stock.",
+"Soften the vegetables in the butter. Stir in the flour for 1 minute.",
+"Whisk in the stock and simmer 10 minutes. Add the chicken, cream and thyme and season.",
+"Stir the dumpling ingredients together until just combined.",
+"Drop spoonfuls onto the simmering stew, cover tightly and cook 15 minutes without lifting the lid."
+],
+"te": [
+"poach",
+"roux",
+"steam"
+],
+"q": "chicken and dumplings from scratch",
+"src": [],
+"nu": [
+540,
+34,
+48,
+22
+],
+"k": [
+"soups",
+"poultry"
+]
+},
+{
+"id": "spaghettimeatballs",
+"cu": "american",
+"n": "Spaghetti and meatballs",
+"t": "1 hr 15 min",
+"sv": 6,
+"lv": 2,
+"b": "The Italian-American Sunday dinner: tender meatballs simmered in tomato sauce.",
+"ing": [
+"1 lb ground beef and 1/2 lb ground pork",
+"1 cup fresh breadcrumbs soaked in 1/3 cup milk",
+"1 egg",
+"1/2 cup grated Parmesan",
+"2 garlic cloves, minced",
+"1/4 cup chopped parsley",
+"1.5 tsp salt",
+"2 tbsp olive oil",
+"1 onion, chopped",
+"Two 28 oz cans crushed tomatoes",
+"1 lb spaghetti",
+"Basil"
+],
+"st": [
+"Mix the meats, soaked breadcrumbs, egg, Parmesan, garlic, parsley and salt gently. Shape into 18 balls.",
+"Brown the meatballs in the oil in a wide pot. Set aside.",
+"Soften the onion in the same pot, add the tomatoes and a pinch of salt and simmer 10 minutes.",
+"Return the meatballs, cover and simmer 30 minutes.",
+"Boil the spaghetti in well-salted water until just short of al dente. Toss with some of the sauce and a splash of pasta water.",
+"Serve topped with meatballs, basil and more Parmesan."
+],
+"te": [
+"sear",
+"pasta"
+],
+"q": "spaghetti and meatballs recipe",
+"src": [],
+"nu": [
+720,
+38,
+82,
+26
+],
+"k": [
+"pasta",
+"meat"
+]
+},
+{
+"id": "tunacasserole",
+"cu": "american",
+"n": "Tuna noodle casserole",
+"t": "45 min",
+"sv": 6,
+"lv": 1,
+"b": "Egg noodles and tuna in a creamy mushroom sauce under a crunchy topping.",
+"ing": [
+"12 oz egg noodles",
+"4 tbsp butter",
+"8 oz mushrooms, sliced",
+"1 onion, chopped",
+"1/4 cup flour",
+"2.5 cups milk",
+"1 cup grated cheddar",
+"Two 5 oz cans tuna, drained",
+"1 cup frozen peas",
+"1 cup crushed potato chips or buttered breadcrumbs"
+],
+"st": [
+"Heat the oven to 400°F. Boil the noodles 2 minutes less than the package says. Drain.",
+"Cook the mushrooms and onion in the butter until browned.",
+"Stir in the flour for 1 minute, then whisk in the milk and simmer until thick. Stir in the cheese and season.",
+"Fold in the noodles, tuna and peas. Spread in a baking dish and add the topping.",
+"Bake 20 minutes, until bubbling and golden."
+],
+"te": [
+"roux",
+"mother"
+],
+"q": "tuna noodle casserole from scratch",
+"src": [],
+"nu": [
+520,
+29,
+56,
+20
+],
+"k": [
+"pasta",
+"seafood"
+]
+},
+{
+"id": "hoppinjohn",
+"cu": "american",
+"n": "Hoppin' John",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 1,
+"b": "Black-eyed peas and rice, eaten across the South on New Year's Day for luck.",
+"ing": [
+"1 lb dried black-eyed peas, rinsed",
+"6 oz bacon or a smoked ham hock",
+"1 onion, 1 green bell pepper, 2 celery stalks, chopped",
+"3 garlic cloves",
+"1 bay leaf and 1 tsp thyme",
+"1/2 tsp cayenne",
+"6 cups water or stock",
+"3 cups hot cooked long-grain rice",
+"Sliced scallions and hot sauce"
+],
+"st": [
+"Crisp the bacon in a pot. Add the onion, pepper, celery and garlic and cook until soft.",
+"Add the peas, bay leaf, thyme, cayenne and water. Bring to a boil.",
+"Simmer 45 to 60 minutes, until the peas are creamy but hold their shape. Salt near the end.",
+"Serve over the rice, or fold the rice through.",
+"Top with scallions and pass the hot sauce."
+],
+"te": [
+"beans",
+"rice"
+],
+"q": "Hoppin John recipe",
+"src": [],
+"nu": [
+420,
+22,
+62,
+9
+],
+"k": [
+"rice",
+"meat"
+]
+},
+{
+"id": "nashville",
+"cu": "american",
+"n": "Nashville hot chicken",
+"t": "1 hr plus brining",
+"sv": 4,
+"lv": 3,
+"b": "Crisp fried chicken brushed with a fiery cayenne oil, served on white bread with pickles.",
+"ing": [
+"3 lb bone-in chicken pieces",
+"1 tbsp salt",
+"1 cup buttermilk, 1 egg and 1 tbsp hot sauce",
+"2 cups flour seasoned with 2 tsp salt",
+"Oil for frying",
+"Hot oil: 1/2 cup frying oil, 3 tbsp cayenne, 1 tbsp brown sugar, 1 tsp paprika, 1 tsp garlic powder",
+"White bread and dill pickle chips"
+],
+"st": [
+"Salt the chicken and refrigerate at least 3 hours.",
+"Whisk the buttermilk, egg and hot sauce. Dredge the chicken in flour, dip in the buttermilk and dredge again.",
+"Heat 2 inches of oil to 325°F. Fry in batches 15 to 18 minutes, turning, until golden and 165°F inside. Drain on a rack.",
+"Carefully whisk 1/2 cup of the hot frying oil into the cayenne, sugar, paprika and garlic powder.",
+"Brush the spiced oil over the chicken. Serve on white bread with pickles."
+],
+"te": [
+"brine",
+"fry",
+"breading"
+],
+"q": "Nashville hot chicken recipe",
+"src": [],
+"nu": [
+780,
+46,
+44,
+46
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "devilsfood",
+"cu": "american",
+"n": "Devil's food cake",
+"t": "1 hr",
+"sv": 12,
+"lv": 2,
+"b": "Deep, dark chocolate layers with a fudgy chocolate frosting.",
+"ing": [
+"2 cups flour",
+"2 cups sugar",
+"3/4 cup cocoa powder",
+"2 tsp baking soda",
+"1 tsp baking powder",
+"1 tsp salt",
+"2 eggs",
+"1 cup buttermilk",
+"1/2 cup oil",
+"1 cup hot coffee",
+"Frosting: 1 cup butter, 3 cups powdered sugar, 3/4 cup cocoa, 1/3 cup milk, 1 tsp vanilla"
+],
+"st": [
+"Heat the oven to 350°F. Grease and line two 9-inch round pans.",
+"Whisk the flour, sugar, cocoa, baking soda, baking powder and salt.",
+"Beat in the eggs, buttermilk and oil, then stir in the hot coffee. The batter will be thin.",
+"Bake 30 to 35 minutes, until a toothpick comes out clean. Cool 10 minutes in the pans, then turn out and cool completely.",
+"Beat the butter until pale, then beat in the powdered sugar, cocoa, milk and vanilla until fluffy.",
+"Fill and frost the cake."
+],
+"te": [
+"creaming"
+],
+"q": "devil's food cake recipe",
+"src": [],
+"nu": [
+590,
+6,
+88,
+27
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "redvelvet",
+"cu": "american",
+"n": "Red velvet cake",
+"t": "1 hr",
+"sv": 12,
+"lv": 2,
+"b": "Tender, lightly cocoa-flavored red layers with tangy cream cheese frosting.",
+"ing": [
+"2.5 cups flour",
+"1.5 cups sugar",
+"2 tbsp cocoa powder",
+"1 tsp baking soda",
+"1 tsp salt",
+"2 eggs",
+"1 cup oil",
+"1 cup buttermilk",
+"1 tbsp red food coloring",
+"1 tsp vanilla",
+"1 tsp white vinegar",
+"Frosting: 16 oz cream cheese, 1/2 cup butter, 4 cups powdered sugar, 1 tsp vanilla"
+],
+"st": [
+"Heat the oven to 350°F. Grease and line two 9-inch round pans.",
+"Whisk the flour, sugar, cocoa, baking soda and salt.",
+"Whisk the eggs, oil, buttermilk, coloring, vanilla and vinegar. Stir into the dry ingredients until smooth.",
+"Bake 28 to 32 minutes, until a toothpick comes out clean. Cool completely.",
+"Beat the cream cheese and butter until smooth, then beat in the powdered sugar and vanilla.",
+"Fill and frost the cake. Keep chilled."
+],
+"te": [
+"creaming"
+],
+"q": "red velvet cake cream cheese frosting recipe",
+"src": [],
+"nu": [
+650,
+6,
+84,
+33
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "carrotcake",
+"cu": "american",
+"n": "Carrot cake",
+"t": "1 hr 15 min",
+"sv": 12,
+"lv": 2,
+"b": "Moist spiced cake full of carrots and walnuts under cream cheese frosting.",
+"ing": [
+"2 cups flour",
+"2 tsp baking soda",
+"2 tsp cinnamon",
+"1/2 tsp salt",
+"4 eggs",
+"1.5 cups sugar",
+"1 cup oil",
+"3 cups grated carrots (about 1 lb)",
+"1 cup chopped walnuts",
+"Frosting: 8 oz cream cheese, 1/4 cup butter, 2.5 cups powdered sugar, 1 tsp vanilla"
+],
+"st": [
+"Heat the oven to 350°F. Grease a 9x13-inch pan.",
+"Whisk the flour, baking soda, cinnamon and salt.",
+"Whisk the eggs, sugar and oil until smooth. Stir in the dry ingredients, then the carrots and walnuts.",
+"Bake 40 to 45 minutes, until a toothpick comes out clean. Cool completely.",
+"Beat the cream cheese and butter until smooth, then beat in the powdered sugar and vanilla.",
+"Spread over the cake."
+],
+"te": [
+"creaming"
+],
+"q": "best carrot cake recipe",
+"src": [],
+"nu": [
+560,
+6,
+70,
+30
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "peachcobbler",
+"cu": "american",
+"n": "Peach cobbler",
+"t": "1 hr",
+"sv": 8,
+"lv": 1,
+"b": "Juicy baked peaches under a golden biscuit topping.",
+"ing": [
+"3 lb ripe peaches, peeled and sliced (about 8)",
+"1/2 cup sugar",
+"1 tbsp cornstarch",
+"1 tbsp lemon juice",
+"1/2 tsp cinnamon",
+"Topping: 1.5 cups flour, 1/4 cup sugar, 2 tsp baking powder, 1/2 tsp salt, 6 tbsp cold butter, 2/3 cup buttermilk",
+"Vanilla ice cream"
+],
+"st": [
+"Heat the oven to 375°F. Toss the peaches with the sugar, cornstarch, lemon juice and cinnamon in a 9x13-inch dish.",
+"Bake the fruit 10 minutes.",
+"Whisk the flour, sugar, baking powder and salt. Rub in the butter until crumbly, then stir in the buttermilk until just combined.",
+"Drop spoonfuls of dough over the hot fruit and sprinkle with sugar.",
+"Bake 30 to 35 minutes, until the topping is golden and the juices bubble. Serve warm with ice cream."
+],
+"te": [
+"pastry"
+],
+"q": "Southern peach cobbler recipe",
+"src": [],
+"nu": [
+300,
+4,
+56,
+9
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "pumpkinpie",
+"cu": "american",
+"n": "Pumpkin pie",
+"t": "1 hr 30 min plus cooling",
+"sv": 8,
+"lv": 2,
+"b": "Silky spiced pumpkin custard in a flaky crust, for Thanksgiving.",
+"ing": [
+"1 unbaked 9-inch pie crust",
+"15 oz can pumpkin puree",
+"3/4 cup brown sugar",
+"2 eggs plus 1 yolk",
+"1 1/4 cups evaporated milk or cream",
+"1.5 tsp cinnamon",
+"1 tsp ground ginger",
+"1/4 tsp each nutmeg and cloves",
+"1/2 tsp salt",
+"Whipped cream"
+],
+"st": [
+"Heat the oven to 375°F. Line the crust with parchment, fill with weights and bake 15 minutes. Remove the weights and bake 5 minutes more.",
+"Whisk the pumpkin, sugar, spices and salt, then the eggs and milk, until smooth.",
+"Pour into the warm crust.",
+"Bake 45 to 55 minutes, until the edges are set and the center still jiggles slightly.",
+"Cool completely, at least 2 hours. Serve with whipped cream."
+],
+"te": [
+"pastry",
+"custard"
+],
+"q": "classic pumpkin pie recipe",
+"src": [],
+"nu": [
+320,
+6,
+44,
+14
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "bananapudding",
+"cu": "american",
+"n": "Banana pudding",
+"t": "30 min plus chilling",
+"sv": 8,
+"lv": 1,
+"b": "Layers of vanilla custard, sliced bananas and vanilla wafers.",
+"ing": [
+"3/4 cup sugar",
+"1/3 cup cornstarch",
+"1/4 tsp salt",
+"3 cups whole milk",
+"4 egg yolks",
+"2 tbsp butter",
+"2 tsp vanilla",
+"4 ripe bananas, sliced",
+"8 oz vanilla wafer cookies",
+"1.5 cups heavy cream, whipped with 2 tbsp sugar"
+],
+"st": [
+"Whisk the sugar, cornstarch and salt in a saucepan. Whisk in the milk and yolks.",
+"Cook over medium heat, whisking constantly, until thick and bubbling, then 1 minute more.",
+"Off the heat, stir in the butter and vanilla. Press plastic wrap onto the surface and cool 20 minutes.",
+"Layer wafers, bananas and custard in a dish, making two or three layers.",
+"Top with the whipped cream and chill at least 4 hours, until the wafers soften."
+],
+"te": [
+"custard"
+],
+"q": "Southern banana pudding from scratch",
+"src": [],
+"nu": [
+470,
+6,
+62,
+23
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "bostoncream",
+"cu": "american",
+"n": "Boston cream pie",
+"t": "1 hr 30 min plus chilling",
+"sv": 10,
+"lv": 3,
+"b": "Not a pie: two layers of sponge cake filled with pastry cream under a chocolate glaze.",
+"ing": [
+"Cake: 1.5 cups flour, 1.5 tsp baking powder, 1/2 tsp salt, 1/2 cup butter, 1 cup sugar, 2 eggs, 1 tsp vanilla, 3/4 cup milk",
+"Pastry cream: 1.5 cups milk, 4 egg yolks, 1/3 cup sugar, 3 tbsp cornstarch, 1 tbsp butter, 1 tsp vanilla",
+"Glaze: 4 oz dark chocolate, 1/2 cup heavy cream"
+],
+"st": [
+"Make the pastry cream: whisk the yolks, sugar and cornstarch, whisk in the hot milk, and cook, whisking, until thick and bubbling. Stir in the butter and vanilla, cover the surface and chill.",
+"Heat the oven to 350°F. Cream the butter and sugar until fluffy, beat in the eggs and vanilla, then add the dry ingredients and milk in turns.",
+"Bake in two greased 9-inch pans 20 to 25 minutes. Cool completely.",
+"Spread the pastry cream over one layer and top with the other.",
+"Pour the hot cream over the chopped chocolate, wait 2 minutes and stir until glossy.",
+"Pour the glaze over the cake and chill 1 hour."
+],
+"te": [
+"creaming",
+"custard",
+"ganache"
+],
+"q": "Boston cream pie recipe",
+"src": [],
+"nu": [
+430,
+7,
+56,
+21
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "snickerdoodles",
+"cu": "american",
+"n": "Snickerdoodles",
+"t": "30 min",
+"sv": 24,
+"lv": 1,
+"b": "Soft, tangy sugar cookies rolled in cinnamon sugar.",
+"ing": [
+"2 3/4 cups flour",
+"2 tsp cream of tartar",
+"1 tsp baking soda",
+"1/2 tsp salt",
+"1 cup butter, softened",
+"1.5 cups sugar",
+"2 eggs",
+"1 tsp vanilla",
+"Coating: 3 tbsp sugar and 1 tbsp cinnamon"
+],
+"st": [
+"Heat the oven to 375°F. Whisk the flour, cream of tartar, baking soda and salt.",
+"Cream the butter and sugar until pale and fluffy. Beat in the eggs and vanilla.",
+"Mix in the dry ingredients until just combined.",
+"Roll into 1.5-inch balls and coat in the cinnamon sugar. Space 2 inches apart on lined baking sheets.",
+"Bake 9 to 11 minutes, until the edges are set and the centers are still soft.",
+"Cool on the sheet 5 minutes."
+],
+"te": [
+"creaming"
+],
+"q": "soft snickerdoodles recipe",
+"src": [],
+"nu": [
+170,
+2,
+26,
+8,
+"1 cookie"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "vichyssoise",
+"cu": "french",
+"n": "Vichyssoise",
+"t": "45 min plus chilling",
+"sv": 6,
+"lv": 1,
+"b": "Silky chilled leek and potato soup, finished with cream and chives.",
+"ing": [
+"4 leeks, white and pale green parts, sliced and washed",
+"3 tbsp butter",
+"1 lb potatoes, peeled and diced",
+"4 cups chicken or vegetable stock",
+"1 cup heavy cream",
+"Salt and white pepper",
+"Chives"
+],
+"st": [
+"Sweat the leeks in the butter over low heat 10 minutes, without browning.",
+"Add the potatoes and stock and simmer 20 minutes until very soft.",
+"Blend until completely smooth, then pass through a sieve.",
+"Stir in the cream, season well and chill at least 4 hours.",
+"Taste again when cold; chilled soup needs more salt. Serve with chives."
+],
+"te": [
+"knife",
+"seasoning"
+],
+"q": "vichyssoise recipe",
+"src": [],
+"nu": [
+280,
+5,
+24,
+19
+],
+"k": [
+"soups",
+"veg"
+]
+},
+{
+"id": "steakfrites",
+"cu": "french",
+"n": "Steak frites",
+"t": "1 hr",
+"sv": 2,
+"lv": 2,
+"b": "The bistro standard: a seared steak with herb butter and crisp twice-fried potatoes.",
+"ing": [
+"2 sirloin or ribeye steaks, about 8 oz each",
+"1.5 lb russet potatoes, cut into 1/3-inch sticks",
+"Oil for frying",
+"3 tbsp soft butter mashed with 1 tbsp chopped parsley, 1 small minced shallot and a squeeze of lemon",
+"Salt and pepper"
+],
+"st": [
+"Soak the potato sticks in cold water 30 minutes, then dry them very well.",
+"Fry at 300°F for 5 minutes until soft but pale. Drain and rest.",
+"Salt the steaks. Sear in a very hot pan with a little oil, 3 to 4 minutes per side for medium-rare. Rest 5 minutes.",
+"Fry the potatoes again at 375°F until golden and crisp, 2 to 3 minutes. Drain and salt.",
+"Top each steak with herb butter and serve with the fries."
+],
+"te": [
+"sear",
+"fry"
+],
+"q": "steak frites bistro recipe",
+"src": [],
+"nu": [
+820,
+48,
+52,
+46
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "daube",
+"cu": "french",
+"n": "Daube provençale",
+"t": "3 hr 30 min plus marinating",
+"sv": 6,
+"lv": 2,
+"b": "Provençal beef stew braised in red wine with orange peel, olives and herbs.",
+"ing": [
+"3 lb beef chuck, in large cubes",
+"1 bottle red wine",
+"2 onions and 3 carrots, sliced",
+"4 garlic cloves",
+"2 strips orange peel",
+"Bouquet of thyme and bay leaf",
+"4 oz bacon lardons",
+"2 tbsp tomato paste",
+"1/2 cup black olives",
+"Olive oil, salt and pepper"
+],
+"st": [
+"Marinate the beef with the wine, vegetables, garlic, orange peel and herbs overnight in the fridge.",
+"Drain, keeping the wine. Pat the beef dry and brown it in olive oil in batches.",
+"Cook the lardons and the drained vegetables 5 minutes, then stir in the tomato paste.",
+"Return the beef, add the wine and bring to a simmer. Cover and cook in a 300°F oven for 3 hours.",
+"Add the olives for the last 20 minutes. Skim, season and serve with noodles or polenta."
+],
+"te": [
+"sear",
+"braise"
+],
+"q": "daube provencale recipe",
+"src": [],
+"nu": [
+560,
+48,
+12,
+28
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "basquaise",
+"cu": "french",
+"n": "Poulet basquaise",
+"t": "1 hr 15 min",
+"sv": 4,
+"lv": 2,
+"b": "Chicken braised with sweet peppers, tomato and Espelette pepper from the Basque country.",
+"ing": [
+"8 bone-in chicken thighs",
+"3 bell peppers (red and green), sliced",
+"2 onions, sliced",
+"4 garlic cloves",
+"4 oz cured ham, diced",
+"14 oz can chopped tomatoes",
+"1/2 cup dry white wine",
+"1 tsp piment d'Espelette or mild paprika",
+"Olive oil, thyme, salt"
+],
+"st": [
+"Salt the chicken and brown it skin side down in olive oil until golden. Set aside.",
+"Cook the onions, peppers, ham and garlic in the same pan 10 minutes.",
+"Add the wine and reduce by half, then the tomatoes, thyme and Espelette pepper.",
+"Nestle in the chicken, skin up. Cover and simmer 35 to 40 minutes.",
+"Uncover for the last 10 minutes to thicken. Serve with rice."
+],
+"te": [
+"sear",
+"braise"
+],
+"q": "poulet basquaise recipe",
+"src": [],
+"nu": [
+520,
+40,
+14,
+32
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "tartiflette",
+"cu": "french",
+"n": "Tartiflette",
+"t": "1 hr",
+"sv": 6,
+"lv": 1,
+"b": "Alpine potato, bacon and onion gratin under melted Reblochon cheese.",
+"ing": [
+"2.5 lb waxy potatoes",
+"8 oz bacon lardons",
+"2 onions, sliced",
+"1/2 cup dry white wine",
+"1/2 cup crème fraîche",
+"1 lb Reblochon (or a ripe washed-rind cheese), halved through the middle",
+"Salt and pepper"
+],
+"st": [
+"Boil the potatoes in salted water until just tender. Peel and slice thickly.",
+"Heat the oven to 400°F. Cook the lardons until golden, add the onions and soften 8 minutes.",
+"Add the wine and let it bubble away.",
+"Layer the potatoes and the onion mixture in a baking dish, dot with crème fraîche and season.",
+"Lay the cheese on top, rind side up, and bake 20 to 25 minutes until bubbling."
+],
+"te": [
+"saute"
+],
+"q": "tartiflette recipe",
+"src": [],
+"nu": [
+640,
+24,
+38,
+42
+],
+"k": [
+"meat",
+"veg"
+]
+},
+{
+"id": "galettes",
+"cu": "french",
+"n": "Buckwheat galettes complètes",
+"t": "45 min plus resting",
+"sv": 4,
+"lv": 2,
+"b": "Brittany's savory buckwheat crêpes folded around ham, cheese and an egg.",
+"ing": [
+"1 3/4 cups buckwheat flour",
+"1 tsp salt",
+"2 cups cold water",
+"1 egg for the batter",
+"Butter for the pan",
+"4 slices ham",
+"1.5 cups grated Gruyère",
+"4 eggs"
+],
+"st": [
+"Whisk the flour, salt, water and 1 egg into a smooth, thin batter. Rest 1 hour.",
+"Heat a large buttered pan over medium-high heat. Pour in a thin layer of batter and swirl to coat.",
+"When the edges lift, flip, or leave as is, and lower the heat.",
+"Scatter cheese in the center, lay on the ham and crack an egg in the middle.",
+"Fold the four sides in to make a square with the yolk showing. Cook until the white is set."
+],
+"te": [
+"eggs"
+],
+"q": "galette complete bretonne recipe",
+"src": [],
+"nu": [
+430,
+26,
+40,
+18
+],
+"k": [
+"breakfast",
+"street"
+]
+},
+{
+"id": "potaufeu",
+"cu": "french",
+"n": "Pot-au-feu",
+"t": "4 hr",
+"sv": 8,
+"lv": 2,
+"b": "France's boiled dinner: beef and vegetables poached slowly in their own clear broth.",
+"ing": [
+"2 lb beef shank or chuck",
+"2 lb beef short ribs",
+"1 marrow bone",
+"1 onion studded with 3 cloves",
+"Bouquet of parsley, thyme and bay leaf",
+"6 carrots",
+"4 leeks",
+"4 small turnips",
+"6 potatoes",
+"Coarse salt, cornichons and Dijon mustard"
+],
+"st": [
+"Cover the meats and bone with cold water. Bring slowly to a simmer and skim well.",
+"Add the onion, herbs and 1 tbsp salt. Simmer very gently 2.5 hours.",
+"Add the carrots, leeks and turnips and cook 40 minutes.",
+"Boil the potatoes separately in some of the broth.",
+"Serve the broth first, then the sliced meats and vegetables with salt, cornichons and mustard."
+],
+"te": [
+"poach",
+"stock"
+],
+"q": "pot au feu recipe",
+"src": [],
+"nu": [
+520,
+46,
+30,
+22
+],
+"k": [
+"meat",
+"soups"
+]
+},
+{
+"id": "tarteflambee",
+"cu": "french",
+"n": "Tarte flambée",
+"t": "40 min plus resting",
+"sv": 4,
+"lv": 2,
+"b": "Alsatian thin-crust tart with crème fraîche, onions and smoky bacon.",
+"ing": [
+"2 cups flour",
+"1/2 tsp salt",
+"2 tbsp oil",
+"2/3 cup water",
+"3/4 cup crème fraîche",
+"1/4 cup fromage blanc or thick yogurt",
+"1 onion, sliced paper thin",
+"5 oz bacon lardons",
+"Nutmeg, salt and pepper"
+],
+"st": [
+"Mix the flour, salt, oil and water into a smooth dough. Rest 30 minutes.",
+"Heat the oven and a baking sheet as hot as it goes, 500°F or more.",
+"Roll the dough very thin into two rectangles on parchment.",
+"Spread with the crème fraîche mixed with fromage blanc, nutmeg, salt and pepper. Scatter with onion and lardons.",
+"Slide onto the hot sheet and bake 8 to 10 minutes until blistered at the edges."
+],
+"te": [],
+"q": "tarte flambee flammkuchen recipe",
+"src": [],
+"nu": [
+540,
+16,
+52,
+29
+],
+"k": [
+"baking",
+"meat"
+]
+},
+{
+"id": "financiers",
+"cu": "french",
+"n": "Financiers",
+"t": "35 min",
+"sv": 12,
+"lv": 2,
+"b": "Small almond cakes made with browned butter: crisp edges, moist middle.",
+"ing": [
+"1/2 cup butter",
+"1 cup almond flour",
+"1 1/4 cups powdered sugar",
+"1/3 cup flour",
+"Pinch of salt",
+"4 egg whites",
+"1/2 tsp vanilla"
+],
+"st": [
+"Cook the butter over medium heat until it foams, smells nutty and the solids turn brown. Strain and cool.",
+"Heat the oven to 400°F and butter a financier or mini muffin pan.",
+"Whisk the almond flour, sugar, flour and salt. Stir in the egg whites, then the brown butter and vanilla.",
+"Fill the molds three-quarters full.",
+"Bake 12 to 14 minutes until golden at the edges. Cool on a rack."
+],
+"te": [],
+"q": "financiers brown butter almond cakes",
+"src": [],
+"nu": [
+170,
+3,
+18,
+10,
+"1 cake"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "saltimbocca",
+"cu": "italian",
+"n": "Saltimbocca alla romana",
+"t": "25 min",
+"sv": 4,
+"lv": 2,
+"b": "Veal cutlets with prosciutto and sage in a quick white wine and butter sauce.",
+"ing": [
+"8 thin veal cutlets (or pork or chicken)",
+"8 slices prosciutto",
+"8 sage leaves",
+"Flour for dusting",
+"3 tbsp butter",
+"1 tbsp olive oil",
+"1/2 cup dry white wine",
+"Pepper"
+],
+"st": [
+"Lay a slice of prosciutto and a sage leaf on each cutlet and secure with a toothpick.",
+"Dust the plain side lightly with flour.",
+"Heat the oil and half the butter. Cook the cutlets prosciutto side down 2 minutes, turn and cook 1 minute. Remove.",
+"Add the wine and scrape the pan. Reduce by half.",
+"Swirl in the remaining butter, return the cutlets to coat and serve at once."
+],
+"te": [
+"saute",
+"pansauce"
+],
+"q": "saltimbocca alla romana recipe",
+"src": [],
+"nu": [
+340,
+34,
+4,
+18
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "cacciatore",
+"cu": "italian",
+"n": "Pollo alla cacciatora",
+"t": "1 hr 10 min",
+"sv": 4,
+"lv": 1,
+"b": "Hunter's chicken braised with tomato, wine, olives and rosemary.",
+"ing": [
+"8 bone-in chicken thighs and drumsticks",
+"1 onion, sliced",
+"3 garlic cloves",
+"1 sprig rosemary",
+"1/2 cup red or white wine",
+"14 oz can whole tomatoes, crushed",
+"1/2 cup olives",
+"1 tbsp capers",
+"Olive oil, salt and pepper"
+],
+"st": [
+"Season the chicken and brown it well in olive oil. Set aside.",
+"Soften the onion in the same pan, add the garlic and rosemary for 1 minute.",
+"Pour in the wine and reduce by half.",
+"Add the tomatoes, olives and capers. Return the chicken, cover and simmer 40 minutes.",
+"Uncover to thicken the sauce for the last 10 minutes."
+],
+"te": [
+"sear",
+"braise"
+],
+"q": "pollo alla cacciatora recipe",
+"src": [],
+"nu": [
+460,
+38,
+8,
+29
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "ribollita",
+"cu": "italian",
+"n": "Ribollita",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 1,
+"b": "Thick Tuscan bread soup with white beans and black kale, better the next day.",
+"ing": [
+"2 tbsp olive oil plus more to finish",
+"1 onion, 2 carrots, 2 celery stalks, diced",
+"3 garlic cloves",
+"14 oz can chopped tomatoes",
+"1 bunch cavolo nero (black kale), shredded",
+"1/4 Savoy cabbage, shredded",
+"Two 15 oz cans cannellini beans",
+"6 cups water or stock",
+"8 oz stale country bread, torn"
+],
+"st": [
+"Soften the onion, carrot and celery in the oil 10 minutes. Add the garlic.",
+"Add the tomatoes, kale, cabbage, half the beans and the water.",
+"Mash the remaining beans and stir them in. Simmer 45 minutes.",
+"Stir in the bread and cook 10 minutes more, until thick. Season.",
+"Rest, then reheat (ribollita means reboiled). Serve with plenty of olive oil."
+],
+"te": [
+"beans"
+],
+"q": "ribollita tuscan bread soup",
+"src": [],
+"nu": [
+340,
+14,
+52,
+8
+],
+"k": [
+"soups",
+"veg"
+]
+},
+{
+"id": "puttanesca",
+"cu": "italian",
+"n": "Spaghetti alla puttanesca",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "A bold pantry sauce of tomatoes, olives, capers, anchovy and chile.",
+"ing": [
+"12 oz spaghetti",
+"3 tbsp olive oil",
+"4 garlic cloves, sliced",
+"6 anchovy fillets",
+"1/2 tsp chile flakes",
+"28 oz can whole tomatoes, crushed",
+"1/2 cup black olives, pitted",
+"2 tbsp capers",
+"Parsley"
+],
+"st": [
+"Warm the oil with the garlic, anchovies and chile until the anchovies melt.",
+"Add the tomatoes and simmer 12 minutes.",
+"Stir in the olives and capers.",
+"Boil the spaghetti in salted water until just short of al dente.",
+"Finish the pasta in the sauce with a splash of pasta water. Add parsley."
+],
+"te": [
+"pasta"
+],
+"q": "spaghetti alla puttanesca recipe",
+"src": [],
+"nu": [
+470,
+15,
+72,
+14
+],
+"k": [
+"pasta",
+"seafood"
+]
+},
+{
+"id": "polenta",
+"cu": "italian",
+"n": "Creamy polenta with mushrooms",
+"t": "50 min",
+"sv": 4,
+"lv": 1,
+"b": "Soft, buttery cornmeal topped with garlicky sautéed mushrooms.",
+"ing": [
+"1 cup coarse polenta (cornmeal)",
+"4.5 cups water or half water, half milk",
+"1.5 tsp salt",
+"3 tbsp butter",
+"1/2 cup grated Parmesan",
+"1 lb mixed mushrooms, sliced",
+"2 tbsp olive oil",
+"2 garlic cloves",
+"Thyme and parsley"
+],
+"st": [
+"Bring the water and salt to a boil. Rain in the polenta, whisking constantly.",
+"Lower the heat and cook 35 to 40 minutes, stirring often, until thick and creamy.",
+"Beat in the butter and Parmesan.",
+"Meanwhile sauté the mushrooms in the oil over high heat until browned. Add the garlic and herbs and season.",
+"Spoon the polenta into bowls and top with the mushrooms."
+],
+"te": [
+"saute"
+],
+"q": "creamy polenta with mushrooms recipe",
+"src": [],
+"nu": [
+340,
+10,
+36,
+17
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "bruschetta",
+"cu": "italian",
+"n": "Tomato bruschetta",
+"t": "15 min",
+"sv": 4,
+"lv": 1,
+"b": "Grilled bread rubbed with garlic and piled with ripe tomatoes and basil.",
+"ing": [
+"4 thick slices country bread",
+"1 lb ripe tomatoes, diced",
+"1 garlic clove, halved",
+"3 tbsp good olive oil",
+"Handful of basil, torn",
+"Flaky salt"
+],
+"st": [
+"Toss the tomatoes with 2 tbsp of the oil, the basil and a good pinch of salt. Let stand 10 minutes.",
+"Grill or toast the bread until charred at the edges.",
+"Rub one side of each slice with the cut garlic.",
+"Drizzle with the remaining oil.",
+"Spoon the tomatoes over and serve right away."
+],
+"te": [
+"seasoning"
+],
+"q": "tomato bruschetta recipe",
+"src": [],
+"nu": [
+220,
+5,
+26,
+11
+],
+"k": [
+"street",
+"veg"
+]
+},
+{
+"id": "frittata",
+"cu": "italian",
+"n": "Potato and onion frittata",
+"t": "35 min",
+"sv": 4,
+"lv": 1,
+"b": "An open Italian omelet, started on the stove and finished under the broiler.",
+"ing": [
+"8 eggs",
+"1/2 cup grated Parmesan",
+"3 tbsp olive oil",
+"1 onion, sliced",
+"2 potatoes, thinly sliced",
+"Parsley",
+"Salt and pepper"
+],
+"st": [
+"Cook the potatoes and onion in the oil in a 10-inch ovenproof pan, covered, until tender, about 12 minutes.",
+"Beat the eggs with the Parmesan, parsley, salt and pepper.",
+"Pour over the vegetables and cook on low heat until the edges set, 6 to 8 minutes.",
+"Slide under a hot broiler 2 to 3 minutes until just set and golden.",
+"Rest 5 minutes and cut into wedges."
+],
+"te": [
+"eggs"
+],
+"q": "frittata recipe italian",
+"src": [],
+"nu": [
+330,
+19,
+16,
+21
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "biscotti",
+"cu": "italian",
+"n": "Almond biscotti",
+"t": "1 hr 15 min",
+"sv": 30,
+"lv": 2,
+"b": "Twice-baked Tuscan almond cookies, made for dipping.",
+"ing": [
+"2 cups flour",
+"1 cup sugar",
+"1 tsp baking powder",
+"1/4 tsp salt",
+"3 eggs",
+"1 tsp vanilla",
+"Zest of 1 orange",
+"1 cup whole almonds, toasted"
+],
+"st": [
+"Heat the oven to 350°F. Whisk the flour, sugar, baking powder and salt.",
+"Mix in the eggs, vanilla and zest to make a sticky dough, then the almonds.",
+"Shape with floured hands into two logs on a lined baking sheet.",
+"Bake 25 to 30 minutes until firm. Cool 10 minutes.",
+"Slice 1/2 inch thick on the diagonal. Lay flat and bake 8 to 10 minutes per side until dry."
+],
+"te": [],
+"q": "almond biscotti cantucci recipe",
+"src": [],
+"nu": [
+85,
+2,
+14,
+3,
+"1 cookie"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "pastaefagioli",
+"cu": "italian",
+"n": "Pasta e fagioli",
+"t": "50 min",
+"sv": 6,
+"lv": 1,
+"b": "A thick soup of beans and small pasta: Italian comfort food.",
+"ing": [
+"2 tbsp olive oil",
+"3 oz pancetta, diced (optional)",
+"1 onion, 1 carrot, 1 celery stalk, diced",
+"3 garlic cloves",
+"1 sprig rosemary",
+"2 tbsp tomato paste",
+"Two 15 oz cans borlotti or cannellini beans",
+"5 cups stock",
+"6 oz ditalini or other small pasta",
+"Parmesan"
+],
+"st": [
+"Cook the pancetta, onion, carrot and celery in the oil until soft. Add the garlic, rosemary and tomato paste.",
+"Add the beans and stock and simmer 20 minutes.",
+"Blend about a quarter of the soup and return it to the pot.",
+"Add the pasta and cook until al dente, stirring so it does not stick.",
+"Rest 5 minutes. Serve with olive oil and Parmesan."
+],
+"te": [
+"beans",
+"pasta"
+],
+"q": "pasta e fagioli recipe",
+"src": [],
+"nu": [
+380,
+18,
+58,
+9
+],
+"k": [
+"soups",
+"pasta"
+]
+},
+{
+"id": "pastitsio",
+"cu": "med",
+"n": "Pastitsio",
+"t": "1 hr 45 min",
+"sv": 8,
+"lv": 2,
+"b": "Greek baked pasta layered with spiced meat sauce and thick béchamel.",
+"ing": [
+"1 lb bucatini or ziti",
+"1.5 lb ground beef or lamb",
+"1 onion, chopped",
+"2 garlic cloves",
+"14 oz can crushed tomatoes",
+"1/2 cup red wine",
+"1 tsp cinnamon and a pinch of cloves",
+"6 tbsp butter",
+"1/2 cup flour",
+"4 cups milk",
+"2 eggs",
+"1 cup grated kefalotyri or Parmesan",
+"Nutmeg"
+],
+"st": [
+"Brown the meat with the onion and garlic. Add the wine, tomatoes and spices and simmer 25 minutes.",
+"Boil the pasta until barely tender. Toss with a handful of cheese.",
+"Make a béchamel with the butter, flour and milk. Off the heat, beat in the eggs, half the cheese and nutmeg.",
+"Layer half the pasta, the meat sauce and the rest of the pasta in a deep dish. Pour the béchamel over and top with cheese.",
+"Bake at 350°F for 45 minutes until deep golden. Rest 20 minutes before cutting."
+],
+"te": [
+"mother",
+"roux"
+],
+"q": "pastitsio greek recipe",
+"src": [],
+"nu": [
+620,
+34,
+56,
+28
+],
+"k": [
+"pasta",
+"meat"
+]
+},
+{
+"id": "gigantes",
+"cu": "med",
+"n": "Gigantes plaki",
+"t": "2 hr plus soaking",
+"sv": 6,
+"lv": 1,
+"b": "Greek giant beans baked in tomato, olive oil and dill until creamy.",
+"ing": [
+"1 lb dried gigantes or large lima beans, soaked overnight",
+"1/2 cup olive oil",
+"2 onions, chopped",
+"3 garlic cloves",
+"2 carrots, diced",
+"14 oz can chopped tomatoes",
+"2 tbsp tomato paste",
+"1 tsp oregano",
+"Dill and parsley",
+"Salt and pepper"
+],
+"st": [
+"Simmer the soaked beans in fresh water until just tender, 45 to 60 minutes. Drain, saving 2 cups of liquid.",
+"Soften the onions, carrots and garlic in half the oil. Add the tomatoes, paste and oregano and cook 10 minutes.",
+"Combine with the beans, herbs and reserved liquid in a baking dish. Season.",
+"Pour the remaining oil over and bake at 350°F for 50 to 60 minutes, until thick and browned at the edges.",
+"Serve warm or at room temperature."
+],
+"te": [
+"beans"
+],
+"q": "gigantes plaki greek baked beans",
+"src": [],
+"nu": [
+430,
+17,
+50,
+19
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "kleftiko",
+"cu": "med",
+"n": "Lamb kleftiko",
+"t": "4 hr",
+"sv": 6,
+"lv": 2,
+"b": "Lamb slow-roasted in a parchment parcel with lemon, garlic and potatoes.",
+"ing": [
+"1 bone-in lamb shoulder, about 4 lb",
+"6 garlic cloves, slivered",
+"Juice of 2 lemons",
+"1/4 cup olive oil",
+"1 tbsp dried oregano",
+"2 lb potatoes, in wedges",
+"1 onion, in wedges",
+"4 oz feta",
+"Salt and pepper"
+],
+"st": [
+"Cut slits in the lamb and push in the garlic. Rub with the lemon, oil, oregano, salt and pepper. Marinate a few hours if you can.",
+"Line a roasting pan with long sheets of foil and parchment. Add the potatoes and onion, then the lamb and its marinade.",
+"Wrap into a tightly sealed parcel.",
+"Roast at 325°F for 3.5 hours.",
+"Open the parcel, crumble the feta over and roast at 425°F for 20 minutes to brown."
+],
+"te": [
+"roast",
+"braise"
+],
+"q": "lamb kleftiko recipe",
+"src": [],
+"nu": [
+690,
+48,
+28,
+42
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "albondigas",
+"cu": "med",
+"n": "Albóndigas en salsa",
+"t": "50 min",
+"sv": 4,
+"lv": 1,
+"b": "Spanish tapas meatballs simmered in a smoky tomato sauce.",
+"ing": [
+"1 lb ground beef and pork mix",
+"1/2 cup breadcrumbs soaked in 3 tbsp milk",
+"1 egg",
+"2 garlic cloves, minced",
+"Parsley",
+"Flour for dusting",
+"Olive oil",
+"1 onion, finely chopped",
+"14 oz can crushed tomatoes",
+"1/2 cup white wine",
+"1 tsp smoked paprika",
+"Salt"
+],
+"st": [
+"Mix the meat, breadcrumbs, egg, half the garlic, parsley and salt. Roll into small balls and dust with flour.",
+"Brown the meatballs in olive oil. Set aside.",
+"Soften the onion and remaining garlic in the same pan. Add the paprika, then the wine.",
+"Add the tomatoes and simmer 10 minutes.",
+"Return the meatballs and simmer 15 minutes. Serve with bread."
+],
+"te": [
+"sear"
+],
+"q": "albondigas spanish meatballs tapas",
+"src": [],
+"nu": [
+430,
+27,
+18,
+26
+],
+"k": [
+"meat",
+"street"
+]
+},
+{
+"id": "croquetas",
+"cu": "med",
+"n": "Croquetas de jamón",
+"t": "1 hr plus chilling",
+"sv": 6,
+"lv": 3,
+"b": "Crisp Spanish croquettes with a molten ham béchamel center.",
+"ing": [
+"5 tbsp butter",
+"1/2 onion, minced",
+"3/4 cup flour",
+"3 cups whole milk, warm",
+"5 oz serrano ham, finely chopped",
+"Nutmeg",
+"2 eggs, beaten",
+"2 cups fine breadcrumbs",
+"Oil for frying"
+],
+"st": [
+"Soften the onion in the butter. Add the ham for 1 minute, then stir in the flour and cook 2 minutes.",
+"Add the milk gradually, stirring constantly, and cook 10 minutes until very thick. Season with nutmeg.",
+"Spread in a dish, press plastic wrap on the surface and chill at least 4 hours.",
+"Shape into small logs. Coat in egg, then breadcrumbs.",
+"Fry at 350°F in batches until deep golden, about 2 minutes. Drain."
+],
+"te": [
+"roux",
+"mother",
+"breading",
+"fry"
+],
+"q": "croquetas de jamon recipe",
+"src": [],
+"nu": [
+390,
+14,
+34,
+22
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "salmorejo",
+"cu": "med",
+"n": "Salmorejo",
+"t": "15 min plus chilling",
+"sv": 4,
+"lv": 1,
+"b": "Córdoba's thick, creamy cold tomato soup, topped with egg and ham.",
+"ing": [
+"2 lb very ripe tomatoes",
+"5 oz day-old white bread, crusts removed",
+"1 garlic clove",
+"1/2 cup extra virgin olive oil",
+"1 tbsp sherry vinegar",
+"1 tsp salt",
+"2 hard-boiled eggs, chopped",
+"2 oz serrano ham, diced"
+],
+"st": [
+"Blend the tomatoes until smooth and strain out the skins and seeds.",
+"Soak the bread in the tomato purée 10 minutes.",
+"Blend with the garlic, vinegar and salt until smooth.",
+"With the blender running, pour in the oil slowly to make a thick, pale emulsion.",
+"Chill 2 hours. Serve topped with egg, ham and a thread of oil."
+],
+"te": [
+"emulsion"
+],
+"q": "salmorejo cordobes recipe",
+"src": [],
+"nu": [
+400,
+11,
+26,
+29
+],
+"k": [
+"soups",
+"veg"
+]
+},
+{
+"id": "imam",
+"cu": "med",
+"n": "İmam bayıldı",
+"t": "1 hr 15 min",
+"sv": 4,
+"lv": 1,
+"b": "Turkish eggplants stuffed with onion, tomato and garlic, braised in olive oil.",
+"ing": [
+"4 small eggplants",
+"1/2 cup olive oil",
+"3 onions, thinly sliced",
+"6 garlic cloves, sliced",
+"4 tomatoes, chopped",
+"1 tsp sugar",
+"Parsley",
+"Juice of 1/2 lemon",
+"Salt"
+],
+"st": [
+"Peel the eggplants in stripes. Salt them and let stand 20 minutes, then rinse and dry.",
+"Fry them in half the oil until lightly browned all over. Arrange in a baking dish and slit each one lengthwise.",
+"Soften the onions and garlic in the remaining oil 15 minutes. Add the tomatoes, sugar, parsley and salt and cook 5 minutes.",
+"Stuff the slits with the mixture. Add 1/2 cup water and the lemon juice to the dish.",
+"Cover and bake at 375°F for 45 minutes. Serve at room temperature."
+],
+"te": [
+"braise"
+],
+"q": "imam bayildi recipe",
+"src": [],
+"nu": [
+330,
+4,
+24,
+26
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "saganaki",
+"cu": "med",
+"n": "Saganaki",
+"t": "10 min",
+"sv": 4,
+"lv": 1,
+"b": "Greek pan-fried cheese: crisp crust, melting middle, a squeeze of lemon.",
+"ing": [
+"8 oz kefalotyri, graviera or halloumi, in a 1/2-inch slab",
+"Flour for dredging",
+"3 tbsp olive oil",
+"1 lemon",
+"Oregano"
+],
+"st": [
+"Wet the cheese briefly under cold water.",
+"Dredge it in flour and shake off the excess.",
+"Heat the oil in a small pan until shimmering.",
+"Fry the cheese 1 to 2 minutes per side until golden and crisp.",
+"Squeeze lemon over, sprinkle with oregano and serve at once with bread."
+],
+"te": [
+"saute"
+],
+"q": "saganaki greek fried cheese",
+"src": [],
+"nu": [
+290,
+14,
+6,
+23
+],
+"k": [
+"street",
+"veg"
+]
+},
+{
+"id": "portokalopita",
+"cu": "med",
+"n": "Portokalopita",
+"t": "1 hr 15 min plus soaking",
+"sv": 12,
+"lv": 2,
+"b": "Greek orange cake made with shredded phyllo and soaked in orange syrup.",
+"ing": [
+"1 lb phyllo pastry",
+"4 eggs",
+"1 cup sugar",
+"1 cup Greek yogurt",
+"1 cup light olive oil",
+"Zest of 2 oranges",
+"1 tbsp baking powder",
+"1 tsp vanilla",
+"Syrup: 1.5 cups sugar, 1.5 cups water, juice of 2 oranges, 1 cinnamon stick"
+],
+"st": [
+"Boil the syrup ingredients 5 minutes and cool completely.",
+"Tear the phyllo into pieces and leave to dry 20 minutes.",
+"Whisk the eggs and sugar until pale. Whisk in the yogurt, oil, zest, vanilla and baking powder.",
+"Fold in the phyllo, a handful at a time. Pour into an oiled 9x13-inch pan.",
+"Bake at 350°F for 40 to 45 minutes until deep golden. Pour the cold syrup over the hot cake and leave 1 hour."
+],
+"te": [],
+"q": "portokalopita greek orange cake",
+"src": [],
+"nu": [
+430,
+6,
+62,
+19
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "muffuletta",
+"cu": "creole",
+"n": "Muffuletta",
+"t": "30 min plus resting",
+"sv": 6,
+"lv": 1,
+"b": "New Orleans' big round sandwich of Italian meats, cheese and olive salad.",
+"ing": [
+"1 round sesame loaf, 9 to 10 inches",
+"1 cup green olives and 1/2 cup black olives, chopped",
+"1/2 cup giardiniera, chopped",
+"2 tbsp capers",
+"1 garlic clove, minced",
+"1/3 cup olive oil",
+"1 tbsp red wine vinegar",
+"1 tsp oregano",
+"4 oz each sliced salami, mortadella and ham",
+"4 oz each sliced provolone and mozzarella"
+],
+"st": [
+"Mix the olives, giardiniera, capers, garlic, oil, vinegar and oregano. Let stand at least 1 hour.",
+"Split the loaf and pull out a little of the soft crumb.",
+"Spread olive salad and its oil on both halves.",
+"Layer the meats and cheeses on the bottom and close the loaf.",
+"Wrap tightly and press under a weight 1 hour. Cut into wedges."
+],
+"te": [],
+"q": "muffuletta sandwich new orleans",
+"src": [],
+"nu": [
+640,
+29,
+44,
+39
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "courtbouillon",
+"cu": "creole",
+"n": "Catfish courtbouillon",
+"t": "1 hr",
+"sv": 6,
+"lv": 2,
+"b": "Louisiana fish stew (say coo-bee-yon) in a roux-thickened tomato gravy.",
+"ing": [
+"2 lb catfish or redfish fillets, in large pieces",
+"1/3 cup oil",
+"1/3 cup flour",
+"1 onion, 1 green bell pepper, 2 celery stalks, chopped",
+"4 garlic cloves",
+"14 oz can crushed tomatoes",
+"3 cups fish or shrimp stock",
+"2 bay leaves",
+"1 tsp Creole seasoning",
+"Lemon, scallions and parsley",
+"Hot cooked rice"
+],
+"st": [
+"Cook the oil and flour over medium heat, stirring constantly, to a peanut-butter-colored roux.",
+"Add the onion, pepper and celery and cook 6 minutes. Add the garlic.",
+"Stir in the tomatoes, stock, bay leaves and seasoning. Simmer 30 minutes.",
+"Season the fish and slide it into the gravy. Simmer gently 8 to 10 minutes without stirring.",
+"Finish with lemon, scallions and parsley. Serve over rice."
+],
+"te": [
+"roux",
+"poach"
+],
+"q": "catfish courtbouillon louisiana",
+"src": [],
+"nu": [
+430,
+34,
+34,
+17
+],
+"k": [
+"seafood",
+"soups"
+]
+},
+{
+"id": "bbqshrimp",
+"cu": "creole",
+"n": "New Orleans barbecue shrimp",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "No grill and no barbecue sauce: shrimp in a peppery Worcestershire butter sauce.",
+"ing": [
+"1.5 lb large shell-on shrimp",
+"1 tbsp Creole seasoning",
+"1 tbsp cracked black pepper",
+"4 garlic cloves, minced",
+"1/3 cup Worcestershire sauce",
+"Juice of 1 lemon",
+"1/2 cup beer or stock",
+"1/2 cup cold butter, cubed",
+"French bread"
+],
+"st": [
+"Toss the shrimp with the seasoning and pepper.",
+"Sear them in a hot skillet with a little butter 1 minute per side.",
+"Add the garlic, Worcestershire, lemon juice and beer. Simmer 2 minutes.",
+"Lower the heat and swirl in the cold butter a few cubes at a time, to make a glossy sauce.",
+"Serve in bowls with bread to mop up the sauce."
+],
+"te": [
+"pansauce",
+"emulsion"
+],
+"q": "New Orleans BBQ shrimp recipe",
+"src": [],
+"nu": [
+420,
+28,
+10,
+26
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "yakamein",
+"cu": "creole",
+"n": "Yaka mein",
+"t": "2 hr 30 min",
+"sv": 6,
+"lv": 1,
+"b": "New Orleans beef noodle soup with Creole seasoning, soy, egg and scallions.",
+"ing": [
+"2 lb beef chuck",
+"8 cups water",
+"2 tbsp Creole seasoning",
+"1/4 cup soy sauce",
+"1 tbsp Worcestershire sauce",
+"1 lb spaghetti",
+"6 hard-boiled eggs, halved",
+"Scallions, sliced",
+"Hot sauce"
+],
+"st": [
+"Simmer the beef with the water and Creole seasoning until tender, about 2 hours.",
+"Remove the beef and shred or chop it. Skim the broth.",
+"Season the broth with the soy and Worcestershire.",
+"Cook the spaghetti and divide among bowls.",
+"Top with beef, ladle the hot broth over, and add egg, scallions and hot sauce."
+],
+"te": [
+"stock"
+],
+"q": "yaka mein new orleans recipe",
+"src": [],
+"nu": [
+560,
+42,
+58,
+17
+],
+"k": [
+"soups",
+"pasta"
+]
+},
+{
+"id": "smotheredokra",
+"cu": "creole",
+"n": "Smothered okra and tomatoes",
+"t": "50 min",
+"sv": 6,
+"lv": 1,
+"b": "Okra cooked down slowly with tomatoes and the Cajun trinity until silky.",
+"ing": [
+"1.5 lb okra, sliced",
+"3 tbsp oil or bacon fat",
+"1 onion, 1 green bell pepper, 1 celery stalk, chopped",
+"3 garlic cloves",
+"14 oz can chopped tomatoes",
+"1 tsp Creole seasoning",
+"1 bay leaf",
+"Salt and hot sauce"
+],
+"st": [
+"Cook the okra in the oil over medium-high heat, stirring, 10 to 15 minutes until it is no longer stringy.",
+"Add the onion, pepper, celery and garlic and cook 8 minutes.",
+"Add the tomatoes, seasoning and bay leaf.",
+"Cover and simmer on low 20 to 25 minutes, stirring now and then.",
+"Season with salt and hot sauce. Serve with rice."
+],
+"te": [
+"saute"
+],
+"q": "smothered okra and tomatoes cajun",
+"src": [],
+"nu": [
+130,
+3,
+14,
+8
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "fricassee",
+"cu": "creole",
+"n": "Cajun chicken fricassee",
+"t": "1 hr 30 min",
+"sv": 6,
+"lv": 2,
+"b": "Chicken simmered in a dark roux gravy, served over rice.",
+"ing": [
+"1 chicken, cut into 8 pieces",
+"2 tsp Cajun seasoning",
+"1/2 cup oil",
+"1/2 cup flour",
+"2 onions, 1 green bell pepper, 2 celery stalks, chopped",
+"4 garlic cloves",
+"5 cups chicken stock",
+"2 bay leaves",
+"Scallions and parsley",
+"Hot cooked rice"
+],
+"st": [
+"Season the chicken and brown it in the oil. Set aside.",
+"Stir the flour into the oil and cook over medium heat, stirring constantly, to a milk-chocolate-colored roux, about 20 minutes.",
+"Add the onions, pepper and celery and cook 5 minutes. Add the garlic.",
+"Whisk in the stock, add the bay leaves and return the chicken. Simmer 45 minutes until tender.",
+"Finish with scallions and parsley and serve over rice."
+],
+"te": [
+"chicken",
+"roux",
+"braise"
+],
+"q": "cajun chicken fricassee recipe",
+"src": [],
+"nu": [
+620,
+40,
+40,
+32
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "iceboxpie",
+"cu": "creole",
+"n": "Lemon icebox pie",
+"t": "30 min plus chilling",
+"sv": 8,
+"lv": 1,
+"b": "A cool, tart Southern pie with a graham crust and condensed-milk filling.",
+"ing": [
+"1.5 cups graham cracker crumbs",
+"6 tbsp melted butter",
+"3 tbsp sugar",
+"Two 14 oz cans sweetened condensed milk",
+"1 cup fresh lemon juice (about 6 lemons)",
+"Zest of 2 lemons",
+"6 egg yolks",
+"Whipped cream"
+],
+"st": [
+"Heat the oven to 325°F. Mix the crumbs, butter and sugar and press into a 9-inch pie dish. Bake 10 minutes.",
+"Whisk the condensed milk, lemon juice, zest and yolks until smooth.",
+"Pour into the crust.",
+"Bake 20 to 25 minutes until just set with a slight wobble.",
+"Cool, then chill at least 6 hours. Serve very cold with whipped cream."
+],
+"te": [
+"custard"
+],
+"q": "lemon icebox pie recipe",
+"src": [],
+"nu": [
+520,
+10,
+78,
+20
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "stuffedpeppers",
+"cu": "creole",
+"n": "Creole stuffed bell peppers",
+"t": "1 hr 15 min",
+"sv": 6,
+"lv": 1,
+"b": "Bell peppers filled with beef, shrimp, rice and the Cajun trinity.",
+"ing": [
+"6 green bell peppers",
+"1 lb ground beef",
+"1/2 lb shrimp, chopped",
+"1 onion and 2 celery stalks, chopped",
+"3 garlic cloves",
+"2 cups cooked rice",
+"1 tsp Creole seasoning",
+"1/2 cup tomato sauce",
+"1/2 cup breadcrumbs",
+"2 tbsp butter"
+],
+"st": [
+"Cut the tops off the peppers and remove the seeds. Chop the tops. Boil the pepper shells 4 minutes and drain.",
+"Brown the beef. Add the onion, celery, chopped pepper tops and garlic and cook until soft.",
+"Stir in the shrimp, rice, seasoning and tomato sauce. Cook 3 minutes.",
+"Fill the peppers, top with breadcrumbs and dot with butter.",
+"Stand them in a baking dish with a splash of water and bake at 350°F for 35 minutes."
+],
+"te": [
+"blanch",
+"saute"
+],
+"q": "creole stuffed bell peppers shrimp",
+"src": [],
+"nu": [
+380,
+26,
+32,
+16
+],
+"k": [
+"meat",
+"rice"
+]
+},
+{
+"id": "karaage",
+"cu": "asian",
+"n": "Chicken karaage",
+"t": "40 min plus marinating",
+"sv": 4,
+"lv": 2,
+"b": "Japanese fried chicken: soy and ginger marinade, potato-starch crust.",
+"ing": [
+"1.5 lb boneless, skin-on chicken thighs, in large bite-size pieces",
+"3 tbsp soy sauce",
+"2 tbsp sake",
+"1 tbsp grated ginger",
+"2 garlic cloves, grated",
+"3/4 cup potato starch or cornstarch",
+"Oil for frying",
+"Lemon wedges and Japanese mayonnaise"
+],
+"st": [
+"Marinate the chicken with the soy, sake, ginger and garlic for 30 minutes.",
+"Drain and coat each piece well in potato starch.",
+"Fry at 325°F for 3 minutes. Remove and rest 4 minutes.",
+"Raise the oil to 375°F and fry again 1 minute until deep golden and crisp.",
+"Drain on a rack and serve with lemon and mayonnaise."
+],
+"te": [
+"fry",
+"brine"
+],
+"q": "chicken karaage recipe",
+"src": [],
+"nu": [
+480,
+32,
+22,
+28
+],
+"k": [
+"poultry",
+"street"
+]
+},
+{
+"id": "okonomiyaki",
+"cu": "asian",
+"n": "Okonomiyaki",
+"t": "35 min",
+"sv": 2,
+"lv": 2,
+"b": "Osaka's savory cabbage pancake with pork belly, sweet sauce and mayonnaise.",
+"ing": [
+"1 cup flour",
+"3/4 cup dashi or water",
+"2 eggs",
+"4 cups finely shredded cabbage",
+"2 scallions, sliced",
+"4 thin slices pork belly or bacon",
+"Oil",
+"Okonomiyaki sauce, Japanese mayonnaise, bonito flakes and aonori"
+],
+"st": [
+"Whisk the flour and dashi, then mix in the eggs, cabbage and scallions without overworking.",
+"Heat an oiled skillet over medium heat. Pile in half the batter in a thick round, about 3/4 inch high.",
+"Lay half the pork on top. Cook 5 minutes until the base is browned.",
+"Flip, cover and cook 5 minutes more. Flip again for 1 minute.",
+"Brush with sauce, zigzag with mayonnaise and scatter with bonito and aonori. Repeat."
+],
+"te": [],
+"q": "okonomiyaki osaka style recipe",
+"src": [],
+"nu": [
+560,
+24,
+58,
+25
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "misosoup",
+"cu": "asian",
+"n": "Miso soup",
+"t": "15 min",
+"sv": 4,
+"lv": 1,
+"b": "Dashi, miso, tofu and wakame: the everyday Japanese soup.",
+"ing": [
+"4 cups water",
+"1 piece kombu, 4 inches",
+"1 cup bonito flakes",
+"3 to 4 tbsp miso paste",
+"6 oz soft tofu, cubed",
+"1 tbsp dried wakame, soaked",
+"2 scallions, sliced"
+],
+"st": [
+"Warm the kombu in the water slowly and remove it just before the water boils.",
+"Add the bonito flakes, turn off the heat and steep 5 minutes. Strain.",
+"Bring the dashi back to a bare simmer and add the tofu and wakame.",
+"Dissolve the miso in a ladle of the hot dashi, then stir it into the pot.",
+"Do not boil once the miso is in. Serve with scallions."
+],
+"te": [
+"stock"
+],
+"q": "miso soup from scratch dashi",
+"src": [],
+"nu": [
+70,
+6,
+5,
+3
+],
+"k": [
+"soups",
+"veg"
+]
+},
+{
+"id": "tteokbokki",
+"cu": "asian",
+"n": "Tteokbokki",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Chewy Korean rice cakes in a sweet, fiery gochujang sauce.",
+"ing": [
+"1 lb cylinder rice cakes (tteok)",
+"3 cups anchovy-kelp stock or water",
+"3 tbsp gochujang",
+"1 tbsp gochugaru (Korean chile flakes)",
+"1 tbsp soy sauce",
+"1 tbsp sugar",
+"2 garlic cloves, minced",
+"6 oz fish cake, sliced",
+"3 scallions",
+"2 hard-boiled eggs"
+],
+"st": [
+"Soak the rice cakes in water 10 minutes if they are hard.",
+"Bring the stock to a boil and stir in the gochujang, gochugaru, soy, sugar and garlic.",
+"Add the rice cakes and simmer 8 to 10 minutes, stirring, until soft and the sauce thickens.",
+"Add the fish cake and scallions for the last 3 minutes.",
+"Serve with the halved eggs."
+],
+"te": [],
+"q": "tteokbokki recipe korean",
+"src": [],
+"nu": [
+420,
+13,
+82,
+5
+],
+"k": [
+"street"
+]
+},
+{
+"id": "kimchijjigae",
+"cu": "asian",
+"n": "Kimchi jjigae",
+"t": "35 min",
+"sv": 4,
+"lv": 1,
+"b": "Korean stew of well-fermented kimchi with pork belly and tofu.",
+"ing": [
+"8 oz pork belly, sliced",
+"2 cups ripe kimchi, chopped, plus 1/4 cup of its juice",
+"1/2 onion, sliced",
+"2 garlic cloves",
+"1 tbsp gochugaru",
+"1 tbsp gochujang",
+"1 tsp soy sauce",
+"3 cups water or stock",
+"8 oz tofu, sliced",
+"2 scallions",
+"Steamed rice"
+],
+"st": [
+"Cook the pork in a pot until some fat renders.",
+"Add the kimchi and onion and stir-fry 5 minutes.",
+"Add the garlic, gochugaru, gochujang, soy, kimchi juice and water. Simmer 20 minutes.",
+"Lay the tofu on top and simmer 5 minutes more.",
+"Top with scallions and serve bubbling hot with rice."
+],
+"te": [],
+"q": "kimchi jjigae recipe",
+"src": [],
+"nu": [
+390,
+19,
+12,
+30
+],
+"k": [
+"soups",
+"meat"
+]
+},
+{
+"id": "laksa",
+"cu": "asian",
+"n": "Curry laksa",
+"t": "45 min",
+"sv": 4,
+"lv": 2,
+"b": "Spicy coconut noodle soup from Malaysia and Singapore, with shrimp and tofu puffs.",
+"ing": [
+"1/3 cup laksa paste (or blend 4 dried chiles, 3 shallots, 3 garlic cloves, ginger, lemongrass, 1 tsp turmeric and 1 tbsp shrimp paste)",
+"2 tbsp oil",
+"4 cups chicken or shrimp stock",
+"14 oz can coconut milk",
+"1 tbsp fish sauce",
+"1 tsp sugar",
+"12 oz rice noodles",
+"12 large shrimp",
+"6 tofu puffs, halved",
+"Bean sprouts, boiled eggs, cilantro and lime"
+],
+"st": [
+"Fry the paste in the oil 3 to 4 minutes until fragrant and the oil separates.",
+"Add the stock and simmer 10 minutes. Stir in the coconut milk, fish sauce and sugar.",
+"Add the shrimp and tofu puffs and cook 3 minutes.",
+"Cook the noodles and divide among bowls with bean sprouts.",
+"Ladle the soup over and top with egg, cilantro and lime."
+],
+"te": [
+"wok"
+],
+"q": "curry laksa recipe",
+"src": [],
+"nu": [
+610,
+26,
+58,
+32
+],
+"k": [
+"soups",
+"seafood"
+]
+},
+{
+"id": "nasigoreng",
+"cu": "asian",
+"n": "Nasi goreng",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "Indonesian fried rice, dark with sweet soy and topped with a fried egg.",
+"ing": [
+"3 cups cold cooked rice",
+"2 tbsp oil",
+"2 shallots, 2 garlic cloves and 1 red chile, pounded or minced",
+"1 tsp shrimp paste (optional)",
+"6 oz chicken or shrimp, in small pieces",
+"2 tbsp kecap manis (sweet soy sauce)",
+"1 tbsp soy sauce",
+"2 eggs",
+"Cucumber, tomato and fried shallots"
+],
+"st": [
+"Heat a wok until very hot. Fry the shallot paste and shrimp paste in the oil 30 seconds.",
+"Add the chicken and stir-fry until cooked.",
+"Add the rice, breaking up clumps, and toss 2 minutes.",
+"Add the kecap manis and soy and fry until the rice is evenly colored and a little smoky.",
+"Fry the eggs and serve on top with cucumber, tomato and fried shallots."
+],
+"te": [
+"wok"
+],
+"q": "nasi goreng recipe",
+"src": [],
+"nu": [
+560,
+27,
+72,
+18
+],
+"k": [
+"rice"
+]
+},
+{
+"id": "adobo",
+"cu": "asian",
+"n": "Chicken adobo",
+"t": "1 hr",
+"sv": 4,
+"lv": 1,
+"b": "The Philippines' national dish: chicken braised in vinegar, soy, garlic and bay.",
+"ing": [
+"2.5 lb bone-in chicken thighs and drumsticks",
+"1/2 cup cane or white vinegar",
+"1/3 cup soy sauce",
+"8 garlic cloves, crushed",
+"3 bay leaves",
+"1 tsp black peppercorns",
+"1 cup water",
+"1 tbsp oil",
+"Steamed rice"
+],
+"st": [
+"Combine everything except the oil in a pot. Bring to a boil without stirring.",
+"Lower the heat, cover and simmer 30 minutes, turning the chicken once.",
+"Remove the chicken and pat dry. Boil the sauce until reduced by half.",
+"Brown the chicken in the oil in a skillet.",
+"Return it to the sauce to glaze. Serve over rice."
+],
+"te": [
+"braise",
+"sear"
+],
+"q": "filipino chicken adobo recipe",
+"src": [],
+"nu": [
+450,
+36,
+5,
+30
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "larb",
+"cu": "asian",
+"n": "Larb gai",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "Thai-Lao minced chicken salad with lime, chile, herbs and toasted rice powder.",
+"ing": [
+"2 tbsp raw sticky or jasmine rice",
+"1 lb ground chicken",
+"3 tbsp lime juice",
+"2 tbsp fish sauce",
+"1 to 2 tsp chile flakes",
+"1 tsp sugar",
+"3 shallots, thinly sliced",
+"Large handful each of mint and cilantro",
+"2 scallions",
+"Lettuce or cabbage leaves and sticky rice"
+],
+"st": [
+"Toast the raw rice in a dry pan until deep golden. Grind to a coarse powder.",
+"Cook the chicken in a pan with 1/4 cup water, breaking it up, until just cooked through.",
+"Off the heat, stir in the lime juice, fish sauce, chile flakes and sugar.",
+"Toss with the shallots, herbs, scallions and the rice powder.",
+"Taste: it should be sour, salty and hot. Serve with lettuce and sticky rice."
+],
+"te": [
+"seasoning"
+],
+"q": "larb gai thai recipe",
+"src": [],
+"nu": [
+220,
+24,
+9,
+10
+],
+"k": [
+"salads",
+"poultry"
+]
+},
+{
+"id": "hotandsour",
+"cu": "asian",
+"n": "Hot and sour soup",
+"t": "30 min",
+"sv": 4,
+"lv": 1,
+"b": "Sichuan-style soup, sour from black vinegar and hot from white pepper.",
+"ing": [
+"5 cups chicken stock",
+"6 dried shiitake, soaked and sliced",
+"1/4 cup dried wood ear mushrooms, soaked and sliced",
+"4 oz pork, in thin strips",
+"6 oz firm tofu, in strips",
+"1/2 cup bamboo shoots, in strips",
+"3 tbsp soy sauce",
+"3 tbsp cornstarch mixed with 1/4 cup water",
+"2 eggs, beaten",
+"3 tbsp Chinkiang black vinegar",
+"1 tsp ground white pepper",
+"1 tsp sesame oil",
+"Scallions"
+],
+"st": [
+"Bring the stock to a simmer with the mushrooms, pork, tofu, bamboo shoots and soy. Cook 5 minutes.",
+"Stir in the cornstarch mixture and simmer until lightly thickened.",
+"Stir the soup in one direction and pour in the egg in a thin stream to make ribbons.",
+"Off the heat, add the vinegar, white pepper and sesame oil.",
+"Taste and adjust the vinegar and pepper. Top with scallions."
+],
+"te": [],
+"q": "hot and sour soup recipe",
+"src": [],
+"nu": [
+190,
+15,
+13,
+8
+],
+"k": [
+"soups"
+]
+},
+{
+"id": "alpastor",
+"cu": "mexican",
+"n": "Tacos al pastor",
+"t": "1 hr plus marinating",
+"sv": 6,
+"lv": 2,
+"b": "Chile-and-pineapple marinated pork, roasted hot and served on corn tortillas.",
+"ing": [
+"2 lb boneless pork shoulder, sliced 1/4 inch thick",
+"4 guajillo chiles, seeded and soaked",
+"2 tbsp achiote paste",
+"1/4 cup pineapple juice",
+"2 tbsp white vinegar",
+"3 garlic cloves",
+"1 tsp oregano and 1/2 tsp cumin",
+"1.5 tsp salt",
+"1/2 pineapple, in slices",
+"Corn tortillas, chopped onion, cilantro and lime"
+],
+"st": [
+"Blend the chiles, achiote, pineapple juice, vinegar, garlic, spices and salt until smooth.",
+"Coat the pork and marinate at least 4 hours.",
+"Grill or broil the pork in a single layer over high heat until charred at the edges, 3 to 4 minutes per side.",
+"Char the pineapple slices and chop them.",
+"Chop the pork and serve on warm tortillas with pineapple, onion, cilantro and lime."
+],
+"te": [
+"brine",
+"grill"
+],
+"q": "tacos al pastor at home",
+"src": [],
+"nu": [
+430,
+32,
+36,
+17
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "birria",
+"cu": "mexican",
+"n": "Birria de res with consommé",
+"t": "4 hr",
+"sv": 8,
+"lv": 2,
+"b": "Jalisco-style beef stewed in dried chiles, served with its rich broth for dipping.",
+"ing": [
+"3 lb beef chuck and 1 lb short ribs",
+"5 guajillo, 2 ancho and 2 árbol chiles, seeded",
+"1 onion",
+"6 garlic cloves",
+"2 tomatoes",
+"2 tbsp cider vinegar",
+"1 tsp each cumin and oregano, 1/2 tsp cinnamon, 3 cloves",
+"2 bay leaves",
+"6 cups beef stock",
+"Corn tortillas, Oaxaca cheese, onion, cilantro and lime"
+],
+"st": [
+"Toast the chiles briefly, then soak in hot water 15 minutes.",
+"Blend the chiles with the onion, garlic, tomatoes, vinegar and spices until smooth.",
+"Salt the beef and brown it. Add the sauce, bay leaves and stock.",
+"Cover and simmer 3 to 3.5 hours until the beef shreds easily. Shred it and skim the fat into a bowl.",
+"For quesabirria, dip tortillas in the fat, fill with beef and cheese and griddle until crisp. Serve with cups of consommé."
+],
+"te": [
+"braise",
+"sear"
+],
+"q": "birria de res consomme recipe",
+"src": [],
+"nu": [
+540,
+46,
+22,
+29
+],
+"k": [
+"meat",
+"soups"
+]
+},
+{
+"id": "mole",
+"cu": "mexican",
+"n": "Chicken in mole poblano",
+"t": "2 hr",
+"sv": 6,
+"lv": 3,
+"b": "Puebla's celebrated sauce of dried chiles, nuts, spices and a little chocolate.",
+"ing": [
+"3 lb chicken pieces, poached, with 4 cups of the broth",
+"4 ancho, 3 pasilla and 3 mulato chiles, seeded",
+"1/4 cup each almonds, peanuts and sesame seeds",
+"1/4 cup raisins",
+"1 corn tortilla, torn",
+"1 onion and 3 garlic cloves",
+"2 tomatoes",
+"1/2 tsp cinnamon, 3 cloves, 1/2 tsp anise",
+"2 oz Mexican chocolate",
+"3 tbsp lard or oil",
+"Salt and sugar"
+],
+"st": [
+"Fry the chiles in a little oil a few seconds per side, then soak in hot broth 20 minutes.",
+"Fry the nuts, seeds, raisins and tortilla until golden. Char the onion, garlic and tomatoes.",
+"Blend everything with the spices and enough broth to make a very smooth purée. Strain.",
+"Fry the purée in hot lard, stirring, 10 minutes. Add 2 to 3 cups broth and the chocolate.",
+"Simmer 45 minutes, stirring often, until thick and glossy. Season with salt and sugar and serve over the chicken with sesame seeds."
+],
+"te": [
+"poach"
+],
+"q": "mole poblano recipe from scratch",
+"src": [],
+"nu": [
+610,
+44,
+30,
+36
+],
+"k": [
+"poultry",
+"sauces"
+]
+},
+{
+"id": "rellenos",
+"cu": "mexican",
+"n": "Chiles rellenos",
+"t": "1 hr",
+"sv": 4,
+"lv": 3,
+"b": "Roasted poblano chiles stuffed with cheese, fried in a fluffy egg batter.",
+"ing": [
+"4 large poblano chiles",
+"8 oz Oaxaca or Monterey Jack cheese, in sticks",
+"4 eggs, separated",
+"1/2 cup flour",
+"Oil for frying",
+"Sauce: 4 tomatoes, 1/4 onion, 1 garlic clove, 1 cup stock"
+],
+"st": [
+"Char the chiles over a flame or under the broiler. Steam in a covered bowl 10 minutes, then peel.",
+"Slit each one, remove the seeds and stuff with cheese. Secure with toothpicks.",
+"Blend and simmer the sauce ingredients 15 minutes. Season.",
+"Whip the egg whites to stiff peaks and fold in the yolks.",
+"Dust the chiles with flour, dip in the batter and fry in 1 inch of oil at 350°F until golden on both sides. Serve in the sauce."
+],
+"te": [
+"fold",
+"fry"
+],
+"q": "chiles rellenos recipe",
+"src": [],
+"nu": [
+460,
+22,
+24,
+31
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "quesadillas",
+"cu": "mexican",
+"n": "Quesadillas",
+"t": "15 min",
+"sv": 4,
+"lv": 1,
+"b": "Tortillas griddled until crisp around melted cheese.",
+"ing": [
+"8 flour or corn tortillas",
+"12 oz Oaxaca, Chihuahua or Monterey Jack cheese, shredded",
+"1 poblano chile, roasted and sliced (optional)",
+"Salsa and guacamole"
+],
+"st": [
+"Heat a dry skillet or griddle over medium heat.",
+"Lay a tortilla in the pan and cover half with cheese and a few chile strips.",
+"Fold over and press lightly.",
+"Cook 2 to 3 minutes per side until the tortilla is crisp and the cheese has melted.",
+"Cut into wedges and serve with salsa and guacamole."
+],
+"te": [],
+"q": "authentic quesadillas recipe",
+"src": [],
+"nu": [
+470,
+22,
+36,
+26
+],
+"k": [
+"street",
+"veg"
+]
+},
+{
+"id": "pico",
+"cu": "mexican",
+"n": "Pico de gallo",
+"t": "10 min",
+"sv": 6,
+"lv": 1,
+"b": "Fresh chopped salsa of tomato, onion, chile, cilantro and lime.",
+"ing": [
+"1 lb ripe tomatoes, seeded and diced",
+"1/2 white onion, finely diced",
+"1 to 2 jalapeños or serranos, minced",
+"1/2 cup chopped cilantro",
+"Juice of 1 lime",
+"1/2 tsp salt"
+],
+"st": [
+"Combine the tomatoes, onion, chiles and cilantro.",
+"Add the lime juice and salt and toss.",
+"Let stand 10 minutes so the flavors come together.",
+"Taste and adjust the salt and lime. Drain off excess juice before serving."
+],
+"te": [
+"knife",
+"seasoning"
+],
+"q": "pico de gallo recipe",
+"src": [],
+"nu": [
+20,
+1,
+5,
+0
+],
+"k": [
+"sauces",
+"veg"
+]
+},
+{
+"id": "charros",
+"cu": "mexican",
+"n": "Frijoles charros",
+"t": "2 hr",
+"sv": 8,
+"lv": 1,
+"b": "Northern Mexican cowboy beans simmered with bacon, chorizo, tomato and chile.",
+"ing": [
+"1 lb dried pinto beans, rinsed",
+"6 slices bacon, chopped",
+"6 oz Mexican chorizo",
+"1 onion, chopped",
+"3 garlic cloves",
+"2 jalapeños, chopped",
+"2 tomatoes, chopped",
+"Cilantro",
+"Salt"
+],
+"st": [
+"Simmer the beans in 10 cups of water until tender, 1.5 to 2 hours. Salt near the end.",
+"Cook the bacon until crisp, then add the chorizo and cook through.",
+"Add the onion, garlic and jalapeños and soften.",
+"Add the tomatoes and cook 5 minutes.",
+"Stir the mixture into the beans and their broth. Simmer 20 minutes and finish with cilantro."
+],
+"te": [
+"beans"
+],
+"q": "frijoles charros recipe",
+"src": [],
+"nu": [
+340,
+19,
+38,
+12
+],
+"k": [
+"soups",
+"meat"
+]
+},
+{
+"id": "aguachile",
+"cu": "mexican",
+"n": "Aguachile verde",
+"t": "20 min",
+"sv": 4,
+"lv": 2,
+"b": "Sinaloa's fiery shrimp in a fresh lime, chile and cilantro bath.",
+"ing": [
+"1 lb very fresh large shrimp, peeled, deveined and butterflied",
+"3/4 cup fresh lime juice",
+"3 serrano chiles",
+"1/2 cup cilantro",
+"1/2 cucumber, peeled, plus 1/2 sliced thin",
+"1/2 red onion, thinly sliced",
+"1 avocado",
+"Salt",
+"Tostadas"
+],
+"st": [
+"Lay the shrimp in a shallow dish and salt them.",
+"Blend the lime juice, chiles, cilantro, the peeled cucumber and 1/2 tsp salt until smooth.",
+"Pour over the shrimp and let stand 10 to 15 minutes, until they turn opaque at the edges.",
+"Add the sliced cucumber and onion.",
+"Serve at once with avocado and tostadas. Use only sushi-grade or previously frozen shrimp."
+],
+"te": [
+"pickle"
+],
+"q": "aguachile verde recipe",
+"src": [],
+"nu": [
+190,
+24,
+11,
+6
+],
+"k": [
+"seafood"
+]
+},
+{
+"id": "bunuelos",
+"cu": "mexican",
+"n": "Buñuelos",
+"t": "45 min plus resting",
+"sv": 12,
+"lv": 2,
+"b": "Thin, crisp fried pastry rounds coated in cinnamon sugar.",
+"ing": [
+"2 cups flour",
+"1 tsp baking powder",
+"1/2 tsp salt",
+"1 tbsp sugar",
+"2 tbsp butter, melted",
+"1 egg",
+"1/2 cup warm water",
+"Oil for frying",
+"Coating: 1/2 cup sugar and 1 tbsp cinnamon"
+],
+"st": [
+"Mix the flour, baking powder, salt and sugar. Add the butter, egg and water and knead to a smooth dough. Rest 30 minutes.",
+"Divide into 12 balls. Roll each one as thin as you can.",
+"Fry one at a time at 350°F, pressing it under the oil, about 45 seconds per side until golden and blistered.",
+"Drain on a rack.",
+"Coat with cinnamon sugar while still warm."
+],
+"te": [
+"fry"
+],
+"q": "bunuelos mexicanos recipe",
+"src": [],
+"nu": [
+190,
+3,
+30,
+7,
+"1 piece"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "aloogobi",
+"cu": "indian",
+"n": "Aloo gobi",
+"t": "40 min",
+"sv": 4,
+"lv": 1,
+"b": "Dry-spiced potatoes and cauliflower with turmeric, cumin and ginger.",
+"ing": [
+"1 lb potatoes, in 1-inch cubes",
+"1 small cauliflower, in florets",
+"3 tbsp oil",
+"1 tsp cumin seeds",
+"1 onion, chopped",
+"1 tbsp grated ginger and 3 garlic cloves",
+"1 green chile",
+"1 tsp turmeric",
+"1 tsp ground coriander",
+"1/2 tsp chile powder",
+"2 tomatoes, chopped",
+"1/2 tsp garam masala",
+"Cilantro and salt"
+],
+"st": [
+"Sizzle the cumin seeds in the oil until they darken.",
+"Add the onion and cook until golden. Add the ginger, garlic and chile.",
+"Stir in the turmeric, coriander and chile powder, then the tomatoes. Cook until soft.",
+"Add the potatoes, cauliflower, salt and 1/4 cup water. Cover and cook on low 20 minutes, stirring gently now and then.",
+"Uncover to dry out. Finish with garam masala and cilantro."
+],
+"te": [
+"wok"
+],
+"q": "aloo gobi recipe",
+"src": [],
+"nu": [
+230,
+6,
+32,
+10
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "vindaloo",
+"cu": "indian",
+"n": "Pork vindaloo",
+"t": "1 hr 30 min plus marinating",
+"sv": 6,
+"lv": 2,
+"b": "Goa's hot and sour curry, sharp with vinegar and garlic.",
+"ing": [
+"2 lb pork shoulder, cubed",
+"8 dried Kashmiri chiles, soaked",
+"8 garlic cloves",
+"1 inch ginger",
+"1/3 cup malt or cider vinegar",
+"1 tsp cumin seeds, 1 tsp mustard seeds, 6 peppercorns, 4 cloves, 1 small cinnamon stick, toasted",
+"1 tsp turmeric",
+"2 onions, sliced",
+"3 tbsp oil",
+"1 tsp sugar",
+"Salt"
+],
+"st": [
+"Grind the chiles, garlic, ginger, toasted spices, turmeric and vinegar to a smooth paste.",
+"Coat the pork and marinate at least 4 hours.",
+"Fry the onions in the oil until deep golden.",
+"Add the pork and its marinade and fry 5 minutes.",
+"Add 1.5 cups water, the sugar and salt. Cover and simmer 1 hour until tender and the sauce is thick."
+],
+"te": [
+"brine",
+"braise"
+],
+"q": "goan pork vindaloo recipe",
+"src": [],
+"nu": [
+470,
+36,
+10,
+31
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "korma",
+"cu": "indian",
+"n": "Chicken korma",
+"t": "1 hr",
+"sv": 4,
+"lv": 2,
+"b": "Mild, fragrant Mughlai curry enriched with yogurt, cashews and cream.",
+"ing": [
+"1.5 lb boneless chicken thighs, in pieces",
+"1/2 cup yogurt",
+"1 tbsp ginger-garlic paste",
+"2 onions, sliced",
+"1/3 cup cashews, soaked",
+"3 tbsp ghee or oil",
+"4 cardamom pods, 4 cloves, 1 cinnamon stick, 1 bay leaf",
+"1 tsp ground coriander, 1/2 tsp cumin, 1/2 tsp white pepper",
+"1/4 cup cream",
+"Salt"
+],
+"st": [
+"Marinate the chicken in the yogurt, ginger-garlic paste and salt 30 minutes.",
+"Fry the onions in the ghee until golden. Blend them with the cashews and a little water to a smooth paste.",
+"Sizzle the whole spices in the same pan. Add the chicken and cook 5 minutes.",
+"Add the paste, ground spices and 3/4 cup water. Simmer, covered, 20 minutes.",
+"Stir in the cream and simmer 2 minutes. Serve with naan or rice."
+],
+"te": [
+"braise"
+],
+"q": "chicken korma recipe",
+"src": [],
+"nu": [
+520,
+36,
+14,
+36
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "tandoori",
+"cu": "indian",
+"n": "Tandoori chicken",
+"t": "45 min plus marinating",
+"sv": 4,
+"lv": 2,
+"b": "Yogurt-and-spice marinated chicken roasted at high heat until charred at the edges.",
+"ing": [
+"8 bone-in chicken legs or thighs, skin removed",
+"Juice of 1 lemon",
+"1 cup thick yogurt",
+"2 tbsp ginger-garlic paste",
+"1 tbsp Kashmiri chile powder",
+"1 tsp each ground cumin, coriander and garam masala",
+"1/2 tsp turmeric",
+"1.5 tsp salt",
+"2 tbsp oil or melted butter",
+"Onion rings and lemon wedges"
+],
+"st": [
+"Cut deep slashes in the chicken. Rub with the lemon juice and salt and leave 15 minutes.",
+"Mix the yogurt, ginger-garlic paste and spices. Coat the chicken and marinate at least 4 hours.",
+"Heat the oven to 475°F, or prepare a hot grill. Set the chicken on a rack.",
+"Roast 25 to 30 minutes, turning once and basting with oil, until charred in spots and cooked through.",
+"Rest 5 minutes. Serve with onion and lemon."
+],
+"te": [
+"brine",
+"grill"
+],
+"q": "tandoori chicken at home oven",
+"src": [],
+"nu": [
+330,
+38,
+6,
+16
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "rajma",
+"cu": "indian",
+"n": "Rajma masala",
+"t": "1 hr 30 min plus soaking",
+"sv": 6,
+"lv": 1,
+"b": "Punjabi red kidney beans in a thick onion-tomato gravy, served with rice.",
+"ing": [
+"1.5 cups dried red kidney beans, soaked overnight",
+"3 tbsp oil or ghee",
+"1 tsp cumin seeds",
+"2 onions, finely chopped",
+"1 tbsp ginger-garlic paste",
+"3 tomatoes, puréed",
+"1 tsp each ground coriander and chile powder",
+"1/2 tsp turmeric",
+"1 tsp garam masala",
+"Cilantro and salt"
+],
+"st": [
+"Boil the soaked beans hard for 10 minutes, then simmer until completely soft, about 1 hour. Keep the cooking liquid.",
+"Sizzle the cumin in the oil. Add the onions and cook until deep golden.",
+"Add the ginger-garlic paste, then the tomatoes and ground spices. Cook until the oil separates.",
+"Add the beans with 2 cups of their liquid. Simmer 25 minutes, mashing a few beans to thicken.",
+"Finish with garam masala and cilantro."
+],
+"te": [
+"beans"
+],
+"q": "rajma masala recipe punjabi",
+"src": [],
+"nu": [
+310,
+15,
+46,
+8
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "pakoras",
+"cu": "indian",
+"n": "Onion pakoras",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Crisp chickpea-flour fritters of onion and spice, for tea time or rain.",
+"ing": [
+"2 large onions, thinly sliced",
+"1 cup chickpea flour (besan)",
+"2 tbsp rice flour",
+"1 green chile, chopped",
+"1 tsp cumin seeds",
+"1/2 tsp turmeric",
+"1/2 tsp chile powder",
+"Cilantro",
+"1 tsp salt",
+"Oil for frying"
+],
+"st": [
+"Toss the onions with the salt and let stand 10 minutes to release moisture.",
+"Add the flours, chile, spices and cilantro. Mix, adding water a spoonful at a time, just until the onions are thickly coated.",
+"Heat 2 inches of oil to 350°F.",
+"Drop in loose spoonfuls and fry 3 to 4 minutes, turning, until deep golden.",
+"Drain on a rack and serve with chutney."
+],
+"te": [
+"fry"
+],
+"q": "onion pakora bhaji recipe",
+"src": [],
+"nu": [
+240,
+7,
+26,
+12
+],
+"k": [
+"street",
+"veg"
+]
+},
+{
+"id": "alooparatha",
+"cu": "indian",
+"n": "Aloo paratha",
+"t": "50 min",
+"sv": 4,
+"lv": 2,
+"b": "Whole-wheat flatbreads stuffed with spiced potato and griddled with ghee.",
+"ing": [
+"2 cups whole-wheat flour (atta)",
+"3/4 cup water",
+"1/2 tsp salt",
+"3 potatoes, boiled and mashed",
+"1 green chile, minced",
+"1 tsp grated ginger",
+"1/2 tsp each cumin, chile powder and amchur or lemon juice",
+"Cilantro",
+"Ghee"
+],
+"st": [
+"Knead the flour, salt and water into a soft dough. Rest 20 minutes.",
+"Mix the potatoes with the chile, ginger, spices, cilantro and salt. Divide into 8 balls.",
+"Roll a piece of dough to 4 inches, set a potato ball in the center, gather the edges over and seal.",
+"Flatten and roll gently to 7 inches.",
+"Cook on a hot griddle, brushing both sides with ghee, until golden brown spots appear. Serve with yogurt."
+],
+"te": [],
+"q": "aloo paratha recipe",
+"src": [],
+"nu": [
+330,
+8,
+56,
+9
+],
+"k": [
+"breakfast",
+"baking"
+]
+},
+{
+"id": "upma",
+"cu": "indian",
+"n": "Upma",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "South Indian savory semolina porridge with mustard seeds, curry leaves and vegetables.",
+"ing": [
+"1 cup coarse semolina (rava)",
+"2 tbsp oil or ghee",
+"1 tsp mustard seeds",
+"1 tsp urad dal and 1 tsp chana dal (optional)",
+"10 curry leaves",
+"1 onion, chopped",
+"1 green chile and 1 tsp grated ginger",
+"1/2 cup peas and diced carrot",
+"2.5 cups hot water",
+"Salt, lemon and cilantro"
+],
+"st": [
+"Dry-roast the semolina in a pan 4 to 5 minutes until fragrant. Set aside.",
+"Pop the mustard seeds in the oil. Add the dals and fry until golden, then the curry leaves.",
+"Add the onion, chile and ginger and soften. Add the vegetables.",
+"Pour in the hot water and salt and bring to a boil.",
+"Pour in the semolina in a steady stream, stirring. Cover and cook on low 3 minutes. Finish with lemon and cilantro."
+],
+"te": [
+"wok"
+],
+"q": "upma recipe south indian",
+"src": [],
+"nu": [
+260,
+7,
+40,
+8
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "ladoo",
+"cu": "indian",
+"n": "Besan ladoo",
+"t": "35 min",
+"sv": 14,
+"lv": 2,
+"b": "Festival sweets of roasted chickpea flour, ghee and sugar, scented with cardamom.",
+"ing": [
+"2 cups chickpea flour (besan)",
+"1/2 cup ghee",
+"1 cup powdered sugar",
+"1/2 tsp ground cardamom",
+"2 tbsp chopped cashews or pistachios"
+],
+"st": [
+"Melt the ghee in a heavy pan over low heat and add the besan.",
+"Roast, stirring constantly, 15 to 20 minutes until golden, loose and nutty smelling.",
+"Transfer to a bowl and cool until just warm.",
+"Mix in the sugar, cardamom and nuts.",
+"Press and roll into balls. They firm up as they cool."
+],
+"te": [],
+"q": "besan ladoo recipe",
+"src": [],
+"nu": [
+170,
+3,
+20,
+9,
+"1 piece"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "picadillo",
+"cu": "latin",
+"n": "Cuban picadillo",
+"t": "40 min",
+"sv": 6,
+"lv": 1,
+"b": "Ground beef hash with tomato, olives and raisins: salty, sweet and savory.",
+"ing": [
+"1.5 lb ground beef",
+"2 tbsp olive oil",
+"1 onion and 1 green bell pepper, chopped",
+"4 garlic cloves",
+"1 tsp cumin and 1 tsp oregano",
+"8 oz can tomato sauce",
+"1/4 cup dry white wine",
+"1/2 cup green olives, halved",
+"1/4 cup raisins",
+"1 tbsp capers",
+"White rice"
+],
+"st": [
+"Soften the onion and pepper in the oil. Add the garlic.",
+"Add the beef and brown it, breaking it up.",
+"Stir in the cumin, oregano, tomato sauce and wine.",
+"Add the olives, raisins and capers and simmer 15 to 20 minutes.",
+"Season and serve over white rice."
+],
+"te": [
+"saute"
+],
+"q": "cuban picadillo recipe",
+"src": [],
+"nu": [
+420,
+26,
+16,
+27
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "cubano",
+"cu": "latin",
+"n": "Cuban sandwich",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "Roast pork, ham, Swiss cheese, pickles and mustard, pressed until crisp.",
+"ing": [
+"1 loaf Cuban bread or 2 soft sub rolls",
+"Yellow mustard",
+"6 oz roast pork, sliced",
+"4 oz sliced ham",
+"4 slices Swiss cheese",
+"Dill pickle slices",
+"2 tbsp butter"
+],
+"st": [
+"Split the bread and spread both sides with mustard.",
+"Layer the cheese, pickles, ham and pork, and close.",
+"Butter the outside of the bread.",
+"Cook in a skillet over medium heat with a heavy pan pressing down on top, 3 to 4 minutes per side.",
+"When the bread is crisp and the cheese has melted, cut on the diagonal."
+],
+"te": [],
+"q": "cuban sandwich cubano recipe",
+"src": [],
+"nu": [
+690,
+46,
+48,
+34
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "ajidegallina",
+"cu": "latin",
+"n": "Ají de gallina",
+"t": "1 hr",
+"sv": 6,
+"lv": 2,
+"b": "Peruvian shredded chicken in a creamy yellow chile and walnut sauce.",
+"ing": [
+"1.5 lb chicken breast",
+"4 slices white bread, crusts removed",
+"1 cup evaporated milk",
+"3 tbsp oil",
+"1 onion, finely chopped",
+"3 garlic cloves",
+"1/3 cup ají amarillo paste",
+"1/2 cup walnuts, ground",
+"1/2 cup grated Parmesan",
+"Boiled potatoes, rice, black olives and boiled eggs"
+],
+"st": [
+"Poach the chicken in salted water until cooked. Shred it and keep 2 cups of the broth.",
+"Soak the bread in the milk and blend until smooth.",
+"Soften the onion and garlic in the oil. Add the ají paste and cook 5 minutes.",
+"Add the bread mixture and a cup of broth and simmer until thick.",
+"Stir in the chicken, walnuts and Parmesan. Serve over potatoes with rice, olives and egg."
+],
+"te": [
+"poach"
+],
+"q": "aji de gallina recipe",
+"src": [],
+"nu": [
+470,
+36,
+28,
+23
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "sancocho",
+"cu": "latin",
+"n": "Sancocho",
+"t": "2 hr",
+"sv": 8,
+"lv": 1,
+"b": "A hearty stew of meats, corn and root vegetables, loved across Latin America.",
+"ing": [
+"1.5 lb beef short ribs or stew beef",
+"1.5 lb bone-in chicken pieces",
+"1 onion, 1 bell pepper and 4 garlic cloves, chopped",
+"2 green plantains, in chunks",
+"1 lb cassava (yuca), peeled, in chunks",
+"1 lb potatoes",
+"2 ears corn, in rounds",
+"1/2 lb squash",
+"Cilantro",
+"Lime, avocado and rice"
+],
+"st": [
+"Brown the beef. Add the onion, pepper and garlic and soften.",
+"Cover with 10 cups water and simmer 45 minutes.",
+"Add the chicken, plantains and cassava and simmer 25 minutes.",
+"Add the potatoes, corn and squash and cook 20 to 25 minutes until everything is tender.",
+"Season, add cilantro and serve with lime, avocado and rice."
+],
+"te": [
+"stock"
+],
+"q": "sancocho recipe",
+"src": [],
+"nu": [
+480,
+34,
+48,
+16
+],
+"k": [
+"soups",
+"meat"
+]
+},
+{
+"id": "coxinha",
+"cu": "latin",
+"n": "Coxinha",
+"t": "1 hr 30 min",
+"sv": 8,
+"lv": 3,
+"b": "Brazil's teardrop croquettes of creamy shredded chicken in a soft dough shell.",
+"ing": [
+"1 lb chicken breast",
+"3 cups chicken broth (from poaching)",
+"2 tbsp butter",
+"2.5 cups flour",
+"1 onion, chopped",
+"2 garlic cloves",
+"4 oz cream cheese",
+"Parsley",
+"2 eggs, beaten",
+"2 cups fine breadcrumbs",
+"Oil for frying"
+],
+"st": [
+"Poach the chicken, shred it finely and keep the broth.",
+"Sauté the onion and garlic, add the chicken and parsley, then stir in the cream cheese. Cool.",
+"Boil 2.5 cups broth with the butter. Add the flour all at once and stir hard until the dough pulls from the pan. Knead briefly when cool enough.",
+"Flatten a ball of dough, fill with chicken and pinch closed into a teardrop.",
+"Coat in egg and breadcrumbs. Fry at 350°F until golden."
+],
+"te": [
+"poach",
+"breading",
+"fry"
+],
+"q": "coxinha brazilian recipe",
+"src": [],
+"nu": [
+340,
+18,
+38,
+12
+],
+"k": [
+"street",
+"poultry"
+]
+},
+{
+"id": "anticuchos",
+"cu": "latin",
+"n": "Anticuchos",
+"t": "30 min plus marinating",
+"sv": 4,
+"lv": 2,
+"b": "Peruvian grilled skewers in a smoky chile, vinegar and cumin marinade.",
+"ing": [
+"1.5 lb beef heart, trimmed, or sirloin, in 1-inch cubes",
+"3 tbsp ají panca paste",
+"3 tbsp red wine vinegar",
+"4 garlic cloves, minced",
+"1 tsp cumin",
+"1 tsp oregano",
+"2 tbsp oil",
+"Salt and pepper",
+"Boiled potatoes and corn"
+],
+"st": [
+"Mix the ají panca, vinegar, garlic, cumin, oregano, oil, salt and pepper.",
+"Marinate the meat at least 3 hours.",
+"Thread onto skewers.",
+"Grill over high heat 2 to 3 minutes per side, basting with the marinade, until charred but still juicy.",
+"Serve with potatoes and corn."
+],
+"te": [
+"brine",
+"grill"
+],
+"q": "anticuchos peruanos recipe",
+"src": [],
+"nu": [
+300,
+36,
+4,
+15
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "causa",
+"cu": "latin",
+"n": "Causa limeña",
+"t": "45 min plus chilling",
+"sv": 6,
+"lv": 2,
+"b": "Layers of lime-and-chile mashed potato with a chicken or tuna salad filling.",
+"ing": [
+"2 lb yellow potatoes",
+"3 tbsp ají amarillo paste",
+"Juice of 2 limes",
+"3 tbsp oil",
+"2 cups shredded cooked chicken or 2 cans tuna",
+"1/3 cup mayonnaise",
+"1/4 red onion, minced",
+"1 avocado, sliced",
+"Boiled eggs and olives",
+"Salt"
+],
+"st": [
+"Boil the potatoes until tender. Peel and rice or mash them until very smooth.",
+"Work in the ají paste, lime juice, oil and salt to make a soft dough. Cool.",
+"Mix the chicken with the mayonnaise and onion.",
+"Press half the potato into a lined dish or ring. Add the avocado, then the chicken, then the rest of the potato.",
+"Chill 1 hour. Unmold and garnish with egg and olives."
+],
+"te": [
+"emulsion"
+],
+"q": "causa limena recipe",
+"src": [],
+"nu": [
+360,
+18,
+36,
+17
+],
+"k": [
+"salads",
+"poultry"
+]
+},
+{
+"id": "choripan",
+"cu": "latin",
+"n": "Choripán",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "Argentina's grilled chorizo in crusty bread with chimichurri.",
+"ing": [
+"4 fresh Argentine-style chorizo sausages",
+"4 crusty rolls",
+"1/2 cup chimichurri",
+"Salsa criolla: 1 tomato, 1/2 onion and 1/2 bell pepper, diced, with oil, vinegar and salt"
+],
+"st": [
+"Grill the sausages over medium heat 12 to 15 minutes, turning, until cooked through.",
+"Split them lengthwise (butterfly) and grill the cut side 1 minute.",
+"Toast the split rolls on the grill.",
+"Mix the salsa criolla.",
+"Put a sausage in each roll and spoon on chimichurri and salsa."
+],
+"te": [
+"grill"
+],
+"q": "choripan argentino recipe",
+"src": [],
+"nu": [
+610,
+24,
+40,
+39
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "bolodecenoura",
+"cu": "latin",
+"n": "Bolo de cenoura",
+"t": "55 min",
+"sv": 12,
+"lv": 1,
+"b": "Brazilian blender carrot cake with a glossy chocolate topping.",
+"ing": [
+"3 carrots (about 10 oz), chopped",
+"3 eggs",
+"3/4 cup oil",
+"1.5 cups sugar",
+"2 cups flour",
+"1 tbsp baking powder",
+"Pinch of salt",
+"Topping: 3 tbsp butter, 4 tbsp cocoa, 1/2 cup sugar, 1/4 cup milk"
+],
+"st": [
+"Heat the oven to 350°F and grease a 9x13-inch or tube pan.",
+"Blend the carrots, eggs and oil until completely smooth. Blend in the sugar.",
+"Whisk in the flour, baking powder and salt by hand.",
+"Bake 35 to 40 minutes until a toothpick comes out clean.",
+"Boil the topping ingredients 2 to 3 minutes, stirring, until glossy. Pour over the warm cake."
+],
+"te": [
+"creaming"
+],
+"q": "bolo de cenoura recipe",
+"src": [],
+"nu": [
+390,
+4,
+58,
+17
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "bunnychow",
+"cu": "african",
+"n": "Bunny chow",
+"t": "1 hr 15 min",
+"sv": 4,
+"lv": 2,
+"b": "Durban street food: a hollowed bread loaf filled with spicy curry.",
+"ing": [
+"1.5 lb lamb or chicken, cubed",
+"3 tbsp oil",
+"1 onion, chopped",
+"1 cinnamon stick, 3 cardamom pods, 1 tsp cumin seeds",
+"10 curry leaves",
+"1 tbsp ginger-garlic paste",
+"3 tbsp Durban masala or hot curry powder",
+"2 tomatoes, chopped",
+"2 potatoes, cubed",
+"2 small unsliced white loaves",
+"Cilantro"
+],
+"st": [
+"Sizzle the whole spices and curry leaves in the oil. Add the onion and cook until golden.",
+"Add the ginger-garlic paste and curry powder, then the tomatoes. Cook to a paste.",
+"Add the meat and brown it. Add 2 cups water and simmer 30 minutes.",
+"Add the potatoes and cook 20 minutes until tender and the gravy is thick.",
+"Halve the loaves, hollow them out and fill with curry. Serve the scooped bread on the side."
+],
+"te": [
+"braise"
+],
+"q": "durban bunny chow recipe",
+"src": [],
+"nu": [
+690,
+38,
+84,
+22
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "egusi",
+"cu": "african",
+"n": "Egusi soup",
+"t": "1 hr",
+"sv": 6,
+"lv": 2,
+"b": "Nigerian stew thickened with ground melon seeds, with greens and meat.",
+"ing": [
+"1.5 cups ground egusi (melon seeds)",
+"1.5 lb beef or goat, cubed, boiled until tender, with its stock",
+"1/3 cup palm oil",
+"1 onion",
+"3 red bell peppers and 1 scotch bonnet, blended",
+"2 tbsp ground crayfish",
+"8 oz spinach or bitterleaf, chopped",
+"Stock cubes and salt"
+],
+"st": [
+"Mix the egusi with a little water and chopped onion to a thick paste.",
+"Heat the palm oil and fry the pepper blend 10 minutes.",
+"Drop in spoonfuls of the egusi paste. Cover and cook 10 minutes without stirring, then break it up gently.",
+"Add the meat, 2 cups stock and the crayfish. Simmer 15 minutes.",
+"Stir in the greens and cook 5 minutes. Serve with pounded yam, eba or rice."
+],
+"te": [],
+"q": "egusi soup recipe nigerian",
+"src": [],
+"nu": [
+520,
+34,
+12,
+39
+],
+"k": [
+"soups",
+"meat"
+]
+},
+{
+"id": "yassa",
+"cu": "african",
+"n": "Chicken yassa",
+"t": "1 hr 15 min plus marinating",
+"sv": 4,
+"lv": 1,
+"b": "Senegalese chicken with a mountain of onions cooked down in lemon and mustard.",
+"ing": [
+"8 bone-in chicken thighs",
+"4 large onions, sliced",
+"Juice of 4 lemons",
+"3 tbsp Dijon mustard",
+"4 garlic cloves",
+"1 scotch bonnet, pierced",
+"1/4 cup oil",
+"1 bay leaf",
+"1/2 cup green olives",
+"Rice"
+],
+"st": [
+"Marinate the chicken with the onions, lemon juice, mustard, garlic, salt and pepper at least 3 hours.",
+"Lift out the chicken and grill or broil it until browned.",
+"Cook the onions from the marinade in the oil 20 minutes until soft and golden.",
+"Add the marinade, chile, bay leaf and 1 cup water. Add the chicken.",
+"Simmer 30 minutes. Add the olives and serve over rice."
+],
+"te": [
+"brine",
+"braise"
+],
+"q": "poulet yassa senegal recipe",
+"src": [],
+"nu": [
+470,
+36,
+20,
+27
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "thieboudienne",
+"cu": "african",
+"n": "Thieboudienne",
+"t": "1 hr 45 min",
+"sv": 6,
+"lv": 3,
+"b": "Senegal's national dish: fish and vegetables with rice cooked in the tomato broth.",
+"ing": [
+"2 lb firm white fish steaks",
+"Stuffing: parsley, 3 garlic cloves, 1 chile and salt, pounded",
+"1/3 cup oil",
+"1 onion, chopped",
+"1/3 cup tomato paste",
+"6 cups water",
+"1/2 cabbage, in wedges",
+"2 carrots, 1 eggplant and 1 cassava or sweet potato, in large pieces",
+"1 scotch bonnet, whole",
+"2.5 cups broken or jasmine rice",
+"Lime"
+],
+"st": [
+"Cut slits in the fish and fill with the parsley stuffing. Fry in the oil until browned. Set aside.",
+"Fry the onion and tomato paste in the same oil 8 minutes until dark.",
+"Add the water, vegetables, chile and salt. Simmer 25 minutes. Return the fish for 10 minutes.",
+"Lift out the fish and vegetables and keep warm. Measure the broth: you need about 4 cups.",
+"Cook the rinsed rice in the broth, covered, on low heat until tender. Serve with the fish, vegetables and lime."
+],
+"te": [
+"rice"
+],
+"q": "thieboudienne recipe senegal",
+"src": [],
+"nu": [
+640,
+40,
+78,
+18
+],
+"k": [
+"rice",
+"seafood"
+]
+},
+{
+"id": "kelewele",
+"cu": "african",
+"n": "Kelewele",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "Ghanaian fried plantain cubes spiced with ginger, chile and clove.",
+"ing": [
+"4 very ripe plantains",
+"1 tbsp grated ginger",
+"1/2 onion, grated",
+"1/2 tsp cayenne",
+"1/4 tsp ground cloves",
+"1/2 tsp salt",
+"Oil for frying",
+"Roasted peanuts"
+],
+"st": [
+"Peel the plantains and cut into 3/4-inch cubes.",
+"Toss with the ginger, onion, cayenne, cloves and salt. Let stand 10 minutes.",
+"Heat 1 inch of oil to 350°F.",
+"Fry in batches 3 to 4 minutes until deep golden brown.",
+"Drain and serve hot with peanuts."
+],
+"te": [
+"fry"
+],
+"q": "kelewele recipe ghana",
+"src": [],
+"nu": [
+290,
+2,
+52,
+10
+],
+"k": [
+"street",
+"veg"
+]
+},
+{
+"id": "tibs",
+"cu": "african",
+"n": "Beef tibs",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Ethiopian sautéed beef with onion, rosemary, chile and spiced butter.",
+"ing": [
+"1.5 lb beef sirloin, in small cubes",
+"3 tbsp niter kibbeh (spiced butter) or ghee",
+"1 large red onion, sliced",
+"3 garlic cloves and 1 tbsp ginger, minced",
+"1 tbsp berbere",
+"2 tomatoes, chopped",
+"2 jalapeños, sliced",
+"1 sprig rosemary",
+"Salt",
+"Injera or flatbread"
+],
+"st": [
+"Heat a wide pan until very hot. Sear the beef in half the butter in batches. Set aside.",
+"Cook the onion in the remaining butter until soft.",
+"Add the garlic, ginger and berbere for 1 minute.",
+"Add the tomatoes, jalapeños and rosemary and cook 3 minutes.",
+"Return the beef, toss 1 to 2 minutes and season. Serve with injera."
+],
+"te": [
+"sear",
+"saute"
+],
+"q": "ethiopian beef tibs recipe",
+"src": [],
+"nu": [
+390,
+38,
+8,
+23
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "zaalouk",
+"cu": "african",
+"n": "Zaalouk",
+"t": "40 min",
+"sv": 6,
+"lv": 1,
+"b": "Moroccan cooked salad of smoky eggplant and tomato with cumin and paprika.",
+"ing": [
+"2 large eggplants",
+"4 tomatoes, peeled and chopped",
+"4 garlic cloves, minced",
+"1/4 cup olive oil",
+"1 tsp cumin",
+"1 tsp paprika",
+"Pinch of cayenne",
+"Cilantro and parsley",
+"Juice of 1/2 lemon",
+"Salt"
+],
+"st": [
+"Char the eggplants over a flame or under the broiler until collapsed. Peel and chop the flesh.",
+"Cook the tomatoes and garlic in the oil with the spices 10 minutes.",
+"Add the eggplant and mash as it cooks, 10 to 15 minutes, until thick.",
+"Stir in the herbs and lemon juice and season.",
+"Serve warm or cold with bread."
+],
+"te": [
+"seasoning"
+],
+"q": "zaalouk moroccan eggplant salad",
+"src": [],
+"nu": [
+130,
+2,
+10,
+10
+],
+"k": [
+"salads",
+"veg"
+]
+},
+{
+"id": "mandazi",
+"cu": "african",
+"n": "Mandazi",
+"t": "40 min plus resting",
+"sv": 8,
+"lv": 2,
+"b": "East African fried dough, lightly sweet with coconut milk and cardamom.",
+"ing": [
+"3 cups flour",
+"1/3 cup sugar",
+"2 tsp baking powder",
+"1 tsp ground cardamom",
+"1/4 tsp salt",
+"1 egg",
+"3/4 cup coconut milk",
+"2 tbsp melted butter",
+"Oil for frying"
+],
+"st": [
+"Whisk the flour, sugar, baking powder, cardamom and salt.",
+"Add the egg, coconut milk and butter and knead to a soft, smooth dough. Rest 30 minutes.",
+"Roll out 1/2 inch thick and cut into triangles.",
+"Fry at 350°F for 2 to 3 minutes per side until puffed and golden.",
+"Drain and serve warm with tea."
+],
+"te": [
+"fry"
+],
+"q": "mandazi recipe east african",
+"src": [],
+"nu": [
+290,
+5,
+42,
+11
+],
+"k": [
+"breakfast",
+"baking"
+]
+},
+{
+"id": "sukumawiki",
+"cu": "african",
+"n": "Sukuma wiki",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "Kenyan braised collard greens with onion and tomato, eaten with ugali.",
+"ing": [
+"1.5 lb collard greens or kale, stems removed, finely shredded",
+"2 tbsp oil",
+"1 onion, chopped",
+"2 tomatoes, chopped",
+"2 garlic cloves",
+"1/2 tsp cumin (optional)",
+"Salt"
+],
+"st": [
+"Soften the onion in the oil.",
+"Add the garlic and tomatoes and cook until they break down.",
+"Add the greens a handful at a time, with the salt and cumin.",
+"Cook 6 to 8 minutes, stirring, until tender but still bright green.",
+"Serve with ugali or rice."
+],
+"te": [
+"saute"
+],
+"q": "sukuma wiki recipe kenya",
+"src": [],
+"nu": [
+120,
+5,
+12,
+7
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "kibbeh",
+"cu": "mideast",
+"n": "Fried kibbeh",
+"t": "1 hr 15 min",
+"sv": 8,
+"lv": 3,
+"b": "Lebanese torpedo-shaped croquettes of bulgur and meat with a spiced filling.",
+"ing": [
+"1.5 cups fine bulgur, soaked 20 minutes and squeezed dry",
+"1 lb lean ground lamb or beef for the shell",
+"1 onion, grated",
+"1 tsp each allspice and cinnamon",
+"Filling: 1/2 lb ground lamb, 1 onion, chopped, 1/4 cup pine nuts, 1/2 tsp allspice",
+"Oil for frying",
+"Salt"
+],
+"st": [
+"Process the shell meat, grated onion, bulgur, spices and salt to a smooth paste. Chill.",
+"Cook the filling onion, then the meat, until browned. Add the pine nuts and allspice.",
+"With wet hands, shape a ball of shell mixture, poke a hole with your finger and thin the walls.",
+"Fill, pinch closed and shape into a pointed oval.",
+"Fry at 350°F for 4 to 5 minutes until deep brown. Serve with yogurt."
+],
+"te": [
+"fry"
+],
+"q": "kibbeh recipe lebanese",
+"src": [],
+"nu": [
+380,
+22,
+26,
+21
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "shishtawook",
+"cu": "mideast",
+"n": "Shish tawook",
+"t": "30 min plus marinating",
+"sv": 4,
+"lv": 1,
+"b": "Lebanese chicken skewers in a yogurt, lemon and garlic marinade.",
+"ing": [
+"2 lb boneless chicken breast or thigh, cubed",
+"1/2 cup yogurt",
+"1/4 cup lemon juice",
+"3 tbsp olive oil",
+"6 garlic cloves, crushed",
+"1 tbsp tomato paste",
+"1 tsp paprika",
+"1/2 tsp each oregano and ginger",
+"1.5 tsp salt",
+"Garlic sauce (toum), pickles and flatbread"
+],
+"st": [
+"Mix the yogurt, lemon, oil, garlic, tomato paste, spices and salt.",
+"Marinate the chicken at least 4 hours.",
+"Thread onto skewers.",
+"Grill over medium-high heat 10 to 12 minutes, turning, until charred in spots and cooked through.",
+"Serve with toum, pickles and flatbread."
+],
+"te": [
+"brine",
+"grill"
+],
+"q": "shish tawook recipe",
+"src": [],
+"nu": [
+330,
+46,
+5,
+13
+],
+"k": [
+"poultry",
+"street"
+]
+},
+{
+"id": "maqluba",
+"cu": "mideast",
+"n": "Maqluba",
+"t": "1 hr 45 min",
+"sv": 8,
+"lv": 3,
+"b": "The upside-down pot: layers of chicken, fried vegetables and spiced rice, flipped to serve.",
+"ing": [
+"3 lb bone-in chicken pieces",
+"1 onion, 2 bay leaves, 1 cinnamon stick",
+"2 eggplants, sliced and fried",
+"1 cauliflower, in florets, fried",
+"2 tomatoes, sliced",
+"2.5 cups basmati rice, soaked 30 minutes",
+"2 tsp baharat or allspice",
+"1 tsp turmeric",
+"Toasted almonds, pine nuts and parsley",
+"Oil and salt"
+],
+"st": [
+"Brown the chicken, then simmer it with the onion, bay and cinnamon in 6 cups water for 35 minutes. Keep the broth.",
+"Line the bottom of a heavy pot with the tomato slices. Layer in the chicken, then the eggplant and cauliflower.",
+"Mix the drained rice with the spices and salt and spread it on top.",
+"Pour in 4 cups broth. Bring to a boil, cover and cook on low 35 minutes. Rest 15 minutes.",
+"Put a large platter over the pot, flip it and lift the pot off slowly. Top with nuts and parsley."
+],
+"te": [
+"rice",
+"fry"
+],
+"q": "maqluba recipe",
+"src": [],
+"nu": [
+640,
+38,
+62,
+26
+],
+"k": [
+"rice",
+"poultry"
+]
+},
+{
+"id": "labneh",
+"cu": "mideast",
+"n": "Labneh",
+"t": "10 min plus draining",
+"sv": 8,
+"lv": 1,
+"b": "Thick strained yogurt, served with olive oil and za'atar.",
+"ing": [
+"4 cups whole-milk yogurt",
+"1 tsp salt",
+"Olive oil",
+"Za'atar",
+"Flatbread, olives and vegetables"
+],
+"st": [
+"Stir the salt into the yogurt.",
+"Line a sieve with cheesecloth and set it over a bowl. Pour in the yogurt.",
+"Fold the cloth over and refrigerate 12 to 24 hours; longer makes it thicker.",
+"Spread in a shallow dish and make a well with a spoon.",
+"Pour olive oil over and sprinkle with za'atar."
+],
+"te": [],
+"q": "how to make labneh",
+"src": [],
+"nu": [
+90,
+5,
+5,
+6
+],
+"k": [
+"breakfast",
+"sauces"
+]
+},
+{
+"id": "fesenjan",
+"cu": "mideast",
+"n": "Khoresh fesenjan",
+"t": "1 hr 45 min",
+"sv": 6,
+"lv": 2,
+"b": "Persian chicken stew in a dark sauce of ground walnuts and pomegranate molasses.",
+"ing": [
+"2 cups walnuts",
+"2 lb bone-in chicken thighs",
+"1 onion, finely chopped",
+"2 tbsp oil",
+"1/2 tsp turmeric",
+"1/2 cup pomegranate molasses",
+"2 cups water or stock",
+"1 to 2 tbsp sugar",
+"Salt",
+"Pomegranate seeds and saffron rice"
+],
+"st": [
+"Toast the walnuts and grind them finely.",
+"Brown the chicken in the oil. Set aside and cook the onion until golden with the turmeric.",
+"Add the walnuts and stir 2 minutes. Add the water and simmer, covered, 30 minutes until the oil begins to rise.",
+"Stir in the pomegranate molasses and return the chicken. Simmer on low 45 minutes.",
+"Balance with sugar and salt: it should be sweet and sour. Serve with rice and pomegranate seeds."
+],
+"te": [
+"braise"
+],
+"q": "fesenjan recipe persian",
+"src": [],
+"nu": [
+590,
+34,
+24,
+41
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "koshari",
+"cu": "mideast",
+"n": "Koshari",
+"t": "1 hr",
+"sv": 6,
+"lv": 2,
+"b": "Egypt's street dish of rice, lentils and pasta with spiced tomato sauce and crisp onions.",
+"ing": [
+"1 cup brown lentils",
+"1 cup rice",
+"1 cup small elbow pasta",
+"15 oz can chickpeas",
+"3 onions, thinly sliced",
+"1/2 cup oil",
+"Sauce: 4 garlic cloves, 14 oz can crushed tomatoes, 1 tsp cumin, 1/2 tsp chile flakes, 2 tbsp vinegar",
+"Salt"
+],
+"st": [
+"Fry the onions in the oil over medium heat until deep brown and crisp, 15 to 20 minutes. Drain; keep the oil.",
+"Boil the lentils 15 minutes. Add the rice, 2 tbsp of the onion oil and salt, cover and cook 18 minutes.",
+"Boil the pasta and drain.",
+"Fry the garlic in a little onion oil, add the tomatoes, cumin and chile and simmer 15 minutes. Add the vinegar.",
+"Layer the rice and lentils, pasta and chickpeas. Top with sauce and onions."
+],
+"te": [
+"rice",
+"beans"
+],
+"q": "koshari recipe egyptian",
+"src": [],
+"nu": [
+560,
+20,
+92,
+13
+],
+"k": [
+"rice",
+"pasta",
+"street"
+]
+},
+{
+"id": "musakhan",
+"cu": "mideast",
+"n": "Musakhan",
+"t": "1 hr 15 min",
+"sv": 4,
+"lv": 2,
+"b": "Palestinian roast chicken with sumac and sweet onions on flatbread.",
+"ing": [
+"4 chicken leg quarters",
+"4 large onions, sliced",
+"1/2 cup olive oil",
+"3 tbsp sumac",
+"1 tsp allspice",
+"1/2 tsp cinnamon",
+"4 pieces taboon bread or naan",
+"1/4 cup pine nuts, toasted",
+"Salt and parsley"
+],
+"st": [
+"Rub the chicken with half the sumac, the allspice, cinnamon, salt and 2 tbsp oil.",
+"Roast at 400°F for 45 minutes until the skin is crisp.",
+"Meanwhile cook the onions slowly in the remaining oil 25 minutes until very soft. Stir in the rest of the sumac.",
+"Spread the onions over the bread and set the chicken on top.",
+"Return to the oven 5 minutes. Scatter with pine nuts and parsley."
+],
+"te": [
+"roast"
+],
+"q": "musakhan recipe palestinian",
+"src": [],
+"nu": [
+780,
+42,
+52,
+45
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "koobideh",
+"cu": "mideast",
+"n": "Kabab koobideh",
+"t": "40 min plus resting",
+"sv": 4,
+"lv": 2,
+"b": "Persian ground-meat kebabs, juicy with grated onion, grilled on flat skewers.",
+"ing": [
+"1.5 lb ground lamb and beef mix (20% fat)",
+"1 large onion, grated and squeezed very dry",
+"1.5 tsp salt",
+"1/2 tsp black pepper",
+"1/2 tsp turmeric",
+"1 tbsp sumac plus more to serve",
+"Grilled tomatoes, saffron rice and butter"
+],
+"st": [
+"Knead the meat, onion, salt, pepper, turmeric and sumac 5 minutes until sticky. Chill 1 hour.",
+"With wet hands, press the meat around wide flat skewers in long, thin sausages. Pinch ridges along them.",
+"Grill over high heat, turning every 30 seconds at first so the meat sets and does not fall.",
+"Cook 8 to 10 minutes in all.",
+"Slide onto rice with a knob of butter, grilled tomatoes and sumac."
+],
+"te": [
+"grill"
+],
+"q": "kabab koobideh recipe",
+"src": [],
+"nu": [
+470,
+32,
+4,
+36
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "maamoul",
+"cu": "mideast",
+"n": "Ma'amoul",
+"t": "1 hr 15 min plus resting",
+"sv": 24,
+"lv": 3,
+"b": "Buttery semolina shortbread cookies filled with dates.",
+"ing": [
+"2 cups fine semolina",
+"1 cup flour",
+"1 cup butter or ghee, melted",
+"1/4 cup sugar",
+"1/4 cup milk",
+"2 tbsp orange blossom water",
+"Filling: 12 oz date paste, 1 tbsp butter, 1/2 tsp cinnamon",
+"Powdered sugar"
+],
+"st": [
+"Rub the semolina, flour and sugar with the melted butter. Cover and rest several hours or overnight.",
+"Knead in the milk and orange blossom water to make a soft dough.",
+"Mix the date paste with the butter and cinnamon and roll into 24 small balls.",
+"Wrap each date ball in dough. Press into a ma'amoul mold or mark with a fork.",
+"Bake at 350°F for 15 to 18 minutes; they should stay pale. Dust with powdered sugar when cool."
+],
+"te": [],
+"q": "maamoul date cookies recipe",
+"src": [],
+"nu": [
+170,
+2,
+25,
+8,
+"1 cookie"
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "sauerbraten",
+"cu": "european",
+"n": "Sauerbraten",
+"t": "4 hr plus 3 days marinating",
+"sv": 8,
+"lv": 3,
+"b": "German pot roast marinated for days in vinegar and spices, with a sweet-sour gravy.",
+"ing": [
+"4 lb beef bottom round or rump roast",
+"2 cups red wine vinegar",
+"2 cups water",
+"2 onions, 2 carrots, sliced",
+"10 juniper berries, 6 cloves, 10 peppercorns, 3 bay leaves",
+"2 tbsp oil",
+"1/2 cup crushed gingersnaps",
+"1/4 cup raisins (optional)",
+"Salt and sugar"
+],
+"st": [
+"Boil the vinegar, water, vegetables and spices. Cool and pour over the beef. Marinate in the fridge 3 days, turning daily.",
+"Remove the beef and pat dry. Strain the marinade and keep it.",
+"Brown the beef well in the oil. Add 3 cups of the marinade.",
+"Cover and braise at 325°F for 3 hours until tender.",
+"Strain the liquid and whisk in the gingersnaps and raisins. Simmer until thick, season with salt and sugar, and serve over the sliced beef."
+],
+"te": [
+"brine",
+"sear",
+"braise"
+],
+"q": "sauerbraten recipe german",
+"src": [],
+"nu": [
+520,
+52,
+16,
+24
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "bigos",
+"cu": "european",
+"n": "Bigos",
+"t": "3 hr",
+"sv": 8,
+"lv": 2,
+"b": "Polish hunter's stew of sauerkraut, cabbage, sausage and mixed meats.",
+"ing": [
+"1.5 lb sauerkraut, rinsed",
+"1 lb white cabbage, shredded",
+"1 lb pork shoulder, cubed",
+"1 lb kielbasa, sliced",
+"4 oz bacon, chopped",
+"1 onion, chopped",
+"1 oz dried wild mushrooms, soaked",
+"8 prunes, chopped",
+"1 cup red wine",
+"2 tbsp tomato paste",
+"2 bay leaves, 5 allspice berries, 5 juniper berries"
+],
+"st": [
+"Cook the bacon, then brown the pork and kielbasa in its fat. Add the onion.",
+"Add the sauerkraut, cabbage, mushrooms with their soaking liquid, prunes, wine, tomato paste and spices.",
+"Add water just to cover.",
+"Cover and simmer on low heat 2 to 2.5 hours, stirring now and then.",
+"Season. Bigos improves over several days of reheating."
+],
+"te": [
+"braise"
+],
+"q": "bigos polish hunters stew",
+"src": [],
+"nu": [
+480,
+32,
+18,
+30
+],
+"k": [
+"meat",
+"soups"
+]
+},
+{
+"id": "paprikash",
+"cu": "european",
+"n": "Chicken paprikash",
+"t": "1 hr",
+"sv": 4,
+"lv": 1,
+"b": "Hungarian chicken in a sweet paprika and sour cream sauce.",
+"ing": [
+"8 bone-in chicken thighs and drumsticks",
+"2 tbsp lard or oil",
+"2 onions, finely chopped",
+"3 tbsp sweet Hungarian paprika",
+"1 tomato and 1 pepper, chopped",
+"1.5 cups chicken stock",
+"3/4 cup sour cream",
+"1 tbsp flour",
+"Egg noodles or dumplings",
+"Salt"
+],
+"st": [
+"Brown the chicken in the lard. Set aside.",
+"Cook the onions slowly until golden.",
+"Take the pan off the heat and stir in the paprika so it does not burn. Add the tomato, pepper and stock.",
+"Return the chicken, cover and simmer 35 minutes.",
+"Whisk the sour cream with the flour and a ladle of sauce, then stir it in. Simmer 5 minutes and serve over noodles."
+],
+"te": [
+"sear",
+"braise"
+],
+"q": "chicken paprikash recipe hungarian",
+"src": [],
+"nu": [
+520,
+38,
+12,
+35
+],
+"k": [
+"poultry"
+]
+},
+{
+"id": "cullenskink",
+"cu": "european",
+"n": "Cullen skink",
+"t": "40 min",
+"sv": 4,
+"lv": 1,
+"b": "Scottish smoked haddock, potato and leek soup.",
+"ing": [
+"1 lb smoked haddock (undyed)",
+"2.5 cups milk",
+"1 bay leaf",
+"2 tbsp butter",
+"1 onion or leek, chopped",
+"1 lb floury potatoes, diced",
+"1.5 cups water",
+"Chives or parsley",
+"Pepper"
+],
+"st": [
+"Poach the haddock in the milk with the bay leaf 5 minutes. Lift out and flake, discarding skin and bones. Keep the milk.",
+"Soften the onion in the butter.",
+"Add the potatoes and water and simmer 12 minutes until tender.",
+"Mash some of the potatoes in the pot to thicken. Add the milk and fish and heat through gently.",
+"Season with pepper and serve with chives."
+],
+"te": [
+"poach"
+],
+"q": "cullen skink recipe",
+"src": [],
+"nu": [
+340,
+30,
+30,
+11
+],
+"k": [
+"soups",
+"seafood"
+]
+},
+{
+"id": "rarebit",
+"cu": "european",
+"n": "Welsh rarebit",
+"t": "15 min",
+"sv": 4,
+"lv": 1,
+"b": "Toast under a bubbling sauce of sharp cheddar, ale and mustard.",
+"ing": [
+"4 thick slices bread",
+"2 tbsp butter",
+"2 tbsp flour",
+"1/2 cup dark ale",
+"8 oz sharp cheddar, grated",
+"1 tsp English mustard",
+"2 tsp Worcestershire sauce",
+"Pepper"
+],
+"st": [
+"Toast the bread on both sides.",
+"Melt the butter, stir in the flour and cook 1 minute.",
+"Whisk in the ale and simmer until thick.",
+"Off the heat, stir in the cheese, mustard, Worcestershire and pepper until smooth.",
+"Spread thickly on the toast and broil until bubbling and browned."
+],
+"te": [
+"roux"
+],
+"q": "welsh rarebit recipe",
+"src": [],
+"nu": [
+410,
+18,
+24,
+26
+],
+"k": [
+"breakfast",
+"street"
+]
+},
+{
+"id": "toadinthehole",
+"cu": "european",
+"n": "Toad in the hole",
+"t": "50 min",
+"sv": 4,
+"lv": 2,
+"b": "Sausages baked in a puffed, crisp Yorkshire pudding batter, with onion gravy.",
+"ing": [
+"8 pork sausages",
+"1 cup flour",
+"3 eggs",
+"1 cup milk",
+"1/2 tsp salt",
+"3 tbsp beef dripping or oil",
+"Onion gravy"
+],
+"st": [
+"Whisk the flour, eggs, milk and salt into a smooth batter. Rest 30 minutes.",
+"Heat the oven to 425°F. Put the dripping and sausages in a roasting pan and roast 10 minutes.",
+"The fat must be smoking hot. Quickly pour the batter around the sausages.",
+"Bake 25 to 30 minutes without opening the oven, until risen and deep golden.",
+"Serve at once with onion gravy."
+],
+"te": [
+"roast"
+],
+"q": "toad in the hole recipe",
+"src": [],
+"nu": [
+560,
+24,
+32,
+37
+],
+"k": [
+"meat",
+"baking"
+]
+},
+{
+"id": "colcannon",
+"cu": "european",
+"n": "Colcannon",
+"t": "35 min",
+"sv": 6,
+"lv": 1,
+"b": "Irish mashed potatoes with cabbage or kale, scallions and a pool of butter.",
+"ing": [
+"2.5 lb floury potatoes, peeled",
+"1/2 head green cabbage or 1 bunch kale, shredded",
+"4 scallions, sliced",
+"1 cup milk",
+"6 tbsp butter",
+"Salt and pepper"
+],
+"st": [
+"Boil the potatoes in salted water until tender. Drain and steam dry.",
+"Cook the cabbage in a little water and 1 tbsp butter until tender.",
+"Warm the milk with the scallions.",
+"Mash the potatoes with the milk and 3 tbsp butter. Fold in the cabbage and season.",
+"Serve with a well of melted butter in the center."
+],
+"te": [
+"seasoning"
+],
+"q": "colcannon recipe irish",
+"src": [],
+"nu": [
+280,
+6,
+42,
+11
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "fondue",
+"cu": "european",
+"n": "Swiss cheese fondue",
+"t": "25 min",
+"sv": 4,
+"lv": 2,
+"b": "Melted Gruyère and Emmental with white wine and kirsch, for dipping bread.",
+"ing": [
+"1 garlic clove, halved",
+"1.25 cups dry white wine",
+"8 oz Gruyère, grated",
+"8 oz Emmental or Vacherin, grated",
+"1 tbsp cornstarch",
+"1 tbsp kirsch",
+"1 tsp lemon juice",
+"Nutmeg and pepper",
+"Crusty bread, in cubes"
+],
+"st": [
+"Rub a heavy pot with the garlic. Add the wine and lemon juice and heat until steaming.",
+"Toss the cheese with the cornstarch.",
+"Add the cheese a handful at a time, stirring in a figure-eight until each addition melts.",
+"Stir in the kirsch, nutmeg and pepper. Do not let it boil.",
+"Keep warm over a low flame and dip the bread."
+],
+"te": [
+"emulsion"
+],
+"q": "swiss cheese fondue recipe",
+"src": [],
+"nu": [
+620,
+34,
+40,
+33
+],
+"k": [
+"veg"
+]
+},
+{
+"id": "kaiserschmarrn",
+"cu": "european",
+"n": "Kaiserschmarrn",
+"t": "25 min",
+"sv": 2,
+"lv": 2,
+"b": "Austria's torn, caramelized pancake with raisins and plum compote.",
+"ing": [
+"4 eggs, separated",
+"1 cup flour",
+"1 cup milk",
+"2 tbsp sugar plus more to caramelize",
+"Pinch of salt",
+"1/4 cup raisins, soaked in rum or water",
+"3 tbsp butter",
+"Powdered sugar",
+"Plum or apple compote"
+],
+"st": [
+"Whisk the yolks, flour, milk and salt into a smooth batter.",
+"Whip the egg whites with the sugar to soft peaks and fold them in.",
+"Melt 2 tbsp butter in a large pan over medium heat. Pour in the batter and scatter with raisins.",
+"When the base is golden, cut into quarters and flip. Tear into pieces with two forks.",
+"Add the remaining butter and a spoonful of sugar and toss until caramelized. Dust with powdered sugar and serve with compote."
+],
+"te": [
+"fold"
+],
+"q": "kaiserschmarrn recipe",
+"src": [],
+"nu": [
+620,
+22,
+80,
+24
+],
+"k": [
+"dessert"
+],
+"d": 1
+},
+{
+"id": "syrniki",
+"cu": "european",
+"n": "Syrniki",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Eastern European farmer's cheese pancakes, crisp outside and creamy inside.",
+"ing": [
+"1 lb farmer's cheese (tvorog) or well-drained ricotta",
+"1 egg",
+"3 tbsp sugar",
+"1/2 cup flour plus more for dusting",
+"1 tsp vanilla",
+"Pinch of salt",
+"Butter and oil for frying",
+"Sour cream and jam"
+],
+"st": [
+"Mash the cheese with the egg, sugar, vanilla and salt.",
+"Mix in the flour to make a soft, slightly sticky dough.",
+"With floured hands, shape into 12 small patties and dust with flour.",
+"Fry in butter and oil over medium-low heat 3 to 4 minutes per side until golden.",
+"Serve warm with sour cream and jam."
+],
+"te": [],
+"q": "syrniki recipe",
+"src": [],
+"nu": [
+330,
+20,
+32,
+13
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "ribeye",
+"cu": "american",
+"n": "Pan-seared ribeye with garlic-thyme butter",
+"t": "25 min plus resting",
+"sv": 2,
+"lv": 2,
+"b": "The steakhouse method at home: a hard sear in cast iron, then basting with foaming butter.",
+"ing": [
+"2 ribeye steaks, 1.25 to 1.5 inches thick (about 12 oz each)",
+"2 tsp kosher salt",
+"1 tbsp high-heat oil",
+"3 tbsp butter",
+"3 garlic cloves, crushed",
+"4 thyme sprigs",
+"Black pepper",
+"Flaky salt"
+],
+"st": [
+"Salt the steaks and leave at room temperature 30 to 45 minutes. Pat very dry.",
+"Heat a cast-iron skillet over high heat until it just smokes. Add the oil.",
+"Sear the steaks 3 minutes without moving them. Flip and sear 2 minutes.",
+"Lower the heat to medium. Add the butter, garlic and thyme. Tilt the pan and spoon the foaming butter over the steaks for 1 to 2 minutes.",
+"Pull at 125°F for medium-rare (it climbs about 5°F as it rests). Rest 8 minutes, pepper and slice."
+],
+"te": [
+"sear",
+"brine"
+],
+"q": "pan seared ribeye butter basted cast iron",
+"src": [],
+"nu": [
+820,
+52,
+1,
+67
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "reversesear",
+"cu": "american",
+"n": "Reverse-seared thick-cut steak",
+"t": "1 hr 15 min",
+"sv": 2,
+"lv": 2,
+"b": "For steaks 1.5 inches and up: cook gently in a low oven first, then sear. Even pink from edge to edge.",
+"ing": [
+"1 thick-cut steak, 1.5 to 2 inches (ribeye, strip or porterhouse, about 1.5 lb)",
+"2 tsp kosher salt",
+"1 tbsp high-heat oil",
+"2 tbsp butter",
+"2 garlic cloves and a rosemary sprig",
+"Black pepper"
+],
+"st": [
+"Salt the steak and set it on a rack over a baking sheet. For the best crust, refrigerate uncovered overnight.",
+"Heat the oven to 250°F. Roast the steak on the rack until the center reads 115°F for medium-rare, 40 to 55 minutes.",
+"Rest it 10 minutes while a cast-iron skillet heats until smoking.",
+"Sear in the oil 45 to 60 seconds per side, and sear the fat edge too.",
+"Add the butter, garlic and rosemary for the last 30 seconds and baste. Slice and serve at once; it needs no further rest."
+],
+"te": [
+"roast",
+"sear",
+"brine"
+],
+"q": "reverse sear steak method",
+"src": [],
+"nu": [
+760,
+54,
+0,
+60
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "filetmignon",
+"cu": "american",
+"n": "Filet mignon with red wine pan sauce",
+"t": "30 min",
+"sv": 2,
+"lv": 2,
+"b": "Tender beef fillet, seared and finished in the oven, with a glossy shallot and wine reduction.",
+"ing": [
+"2 filet mignon steaks, 2 inches thick (about 6 oz each)",
+"Salt and pepper",
+"1 tbsp oil",
+"2 tbsp cold butter",
+"1 shallot, minced",
+"1/2 cup dry red wine",
+"1/2 cup beef stock",
+"1 thyme sprig"
+],
+"st": [
+"Heat the oven to 400°F. Season the steaks well and tie them with twine if they are uneven.",
+"Sear in the oil in an ovenproof skillet over high heat, 2 minutes per side, then sear the edges.",
+"Move the pan to the oven for 4 to 6 minutes, to 125°F for medium-rare. Rest the steaks on a plate.",
+"Pour off the fat. Soften the shallot in 1 tbsp butter. Add the wine and thyme and reduce by half.",
+"Add the stock and reduce until syrupy. Off the heat, swirl in the remaining cold butter. Spoon over the steaks."
+],
+"te": [
+"sear",
+"pansauce"
+],
+"q": "filet mignon red wine pan sauce",
+"src": [],
+"nu": [
+470,
+38,
+4,
+30
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "nystrip",
+"cu": "american",
+"n": "Grilled New York strip with herb butter",
+"t": "25 min plus resting",
+"sv": 2,
+"lv": 1,
+"b": "Strip steaks grilled over a two-zone fire and topped with a melting slice of compound butter.",
+"ing": [
+"2 New York strip steaks, 1.25 inches thick",
+"2 tsp kosher salt",
+"Black pepper",
+"1 tsp oil",
+"Herb butter: 4 tbsp soft butter, 1 tbsp chopped parsley, 1 tsp chopped chives, 1 small garlic clove, grated, a squeeze of lemon and a pinch of salt"
+],
+"st": [
+"Mash the herb butter together, roll into a log in plastic wrap and chill.",
+"Salt the steaks 45 minutes ahead. Pat dry, pepper them and rub with the oil.",
+"Set up a grill with a hot side and a cooler side. Sear over direct heat 2 to 3 minutes per side.",
+"Move to the cooler side, close the lid and cook to 125°F for medium-rare, 3 to 5 minutes more.",
+"Rest 5 to 8 minutes. Top each steak with a slice of herb butter."
+],
+"te": [
+"grill",
+"brine"
+],
+"q": "grilled new york strip steak compound butter",
+"src": [],
+"nu": [
+690,
+50,
+1,
+54
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "fiorentina",
+"cu": "italian",
+"n": "Bistecca alla fiorentina",
+"t": "30 min plus resting",
+"sv": 4,
+"lv": 2,
+"b": "Florence's giant T-bone: grilled rare over very hot coals with nothing but salt, pepper and olive oil.",
+"ing": [
+"1 porterhouse or T-bone steak, 2 to 2.5 inches thick (about 2.5 lb)",
+"Coarse salt",
+"Black pepper",
+"Extra virgin olive oil",
+"Lemon wedges"
+],
+"st": [
+"Leave the steak at room temperature 1 to 2 hours. Pat it very dry. Do not salt or oil it yet.",
+"Prepare a very hot charcoal or wood fire.",
+"Grill 5 to 7 minutes per side, turning once, until deeply charred.",
+"Stand the steak upright on the bone for 3 to 5 minutes to warm it through. It is traditionally served rare, about 120°F at the center.",
+"Rest 10 minutes. Cut the meat from the bone, slice thickly, and season with coarse salt, pepper and olive oil."
+],
+"te": [
+"grill"
+],
+"q": "bistecca alla fiorentina recipe",
+"src": [],
+"nu": [
+640,
+56,
+0,
+46
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "tagliata",
+"cu": "italian",
+"n": "Tagliata with arugula and Parmesan",
+"t": "25 min",
+"sv": 2,
+"lv": 1,
+"b": "Sliced seared steak over peppery arugula with shaved Parmesan, lemon and olive oil.",
+"ing": [
+"1 sirloin or ribeye steak, about 1 lb and 1.25 inches thick",
+"Salt and pepper",
+"1 tbsp olive oil plus more to finish",
+"1 rosemary sprig and 1 garlic clove",
+"4 cups arugula",
+"Parmesan shavings",
+"1/2 lemon",
+"Balsamic vinegar (optional)"
+],
+"st": [
+"Salt the steak and pat it dry.",
+"Sear in the oil in a very hot pan 3 to 4 minutes per side for medium-rare, adding the rosemary and garlic for the last minute.",
+"Rest 8 minutes on a board.",
+"Spread the arugula on a platter and dress with lemon juice, olive oil and salt.",
+"Slice the steak against the grain and lay it over the arugula. Pour the resting juices over and top with Parmesan and pepper."
+],
+"te": [
+"sear"
+],
+"q": "tagliata di manzo rucola parmigiano",
+"src": [],
+"nu": [
+560,
+48,
+3,
+39
+],
+"k": [
+"meat",
+"salads"
+]
+},
+{
+"id": "diane",
+"cu": "american",
+"n": "Steak Diane",
+"t": "25 min",
+"sv": 2,
+"lv": 2,
+"b": "A dining-room classic: thin steaks in a quick sauce of shallots, mustard, cognac and cream.",
+"ing": [
+"2 beef tenderloin or sirloin steaks, pounded to 1/2 inch",
+"Salt and pepper",
+"1 tbsp oil and 2 tbsp butter",
+"1 shallot, minced",
+"4 oz mushrooms, sliced",
+"1 garlic clove",
+"1/4 cup cognac or brandy",
+"1/2 cup beef stock",
+"1 tbsp Dijon mustard",
+"1 tbsp Worcestershire sauce",
+"1/4 cup heavy cream",
+"Parsley and chives"
+],
+"st": [
+"Season the steaks. Sear in the oil and half the butter over high heat, 1 to 2 minutes per side. Set aside.",
+"Cook the shallot and mushrooms in the remaining butter until browned. Add the garlic.",
+"Take the pan off the heat and add the cognac. Return to the heat and let it bubble away (it may flame, so stand back).",
+"Add the stock, mustard and Worcestershire and reduce by half. Stir in the cream and simmer until it coats a spoon.",
+"Return the steaks and their juices to warm through. Finish with the herbs."
+],
+"te": [
+"sear",
+"pansauce"
+],
+"q": "steak diane recipe",
+"src": [],
+"nu": [
+590,
+40,
+6,
+40
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "bavette",
+"cu": "french",
+"n": "Bavette à l'échalote",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "The Paris bistro steak: quickly seared flank or flap steak under a pile of shallots cooked in butter and vinegar.",
+"ing": [
+"2 bavette (flap) or flank steaks, about 7 oz each",
+"Salt and pepper",
+"1 tbsp oil",
+"3 tbsp butter",
+"4 shallots, thinly sliced",
+"2 tbsp red wine vinegar",
+"1/4 cup beef stock or water",
+"Parsley"
+],
+"st": [
+"Season the steaks and pat dry.",
+"Sear in the oil over very high heat 2 minutes per side for rare to medium-rare. Rest on a warm plate.",
+"Lower the heat. Cook the shallots in 2 tbsp butter 4 to 5 minutes until soft and golden.",
+"Add the vinegar and let it nearly evaporate, then the stock. Reduce briefly and swirl in the last of the butter.",
+"Slice the steak against the grain if you like, and spoon the shallots over."
+],
+"te": [
+"sear",
+"pansauce"
+],
+"q": "bavette a l'echalote recipe",
+"src": [],
+"nu": [
+520,
+40,
+6,
+37
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "churrasco",
+"cu": "latin",
+"n": "Grilled skirt steak with chimichurri",
+"t": "25 min plus marinating",
+"sv": 4,
+"lv": 1,
+"b": "Charred, juicy skirt steak sliced thin and spooned with garlicky parsley sauce.",
+"ing": [
+"2 lb skirt steak, trimmed and cut into manageable lengths",
+"2 tsp kosher salt",
+"1 tbsp oil",
+"Chimichurri: 1 cup chopped parsley, 4 garlic cloves, minced, 2 tsp dried oregano, 1/2 tsp chile flakes, 1/4 cup red wine vinegar, 1/2 cup olive oil, 1 tsp salt"
+],
+"st": [
+"Stir the chimichurri together and let it stand at least 20 minutes.",
+"Salt the steak and leave 30 minutes. Pat dry and rub with the oil.",
+"Grill over the hottest fire you can make, 2 to 3 minutes per side. Skirt is thin, so it wants high heat and a short cook.",
+"Rest 5 minutes.",
+"Slice thinly against the grain, which runs across the width of the steak. Serve with the chimichurri."
+],
+"te": [
+"grill",
+"brine"
+],
+"q": "grilled skirt steak chimichurri churrasco",
+"src": [],
+"nu": [
+560,
+44,
+2,
+42
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "picanha",
+"cu": "latin",
+"n": "Brazilian picanha",
+"t": "45 min plus resting",
+"sv": 6,
+"lv": 2,
+"b": "The churrascaria favorite: beef rump cap with its fat cap on, seasoned only with coarse salt.",
+"ing": [
+"1 picanha (top sirloin cap), about 2.5 lb, fat cap left on",
+"2 tbsp coarse sea salt",
+"Farofa, vinaigrette salsa or chimichurri to serve"
+],
+"st": [
+"Score the fat cap lightly in a crosshatch without cutting into the meat.",
+"Cut the picanha with the grain into steaks about 1.5 inches thick. Salt generously on all sides.",
+"For skewers, bend each steak into a C shape with the fat on the outside and thread onto metal skewers.",
+"Grill over medium-high heat, fat side first so it renders, then turn every few minutes, 12 to 15 minutes in all, to 130°F.",
+"Rest 10 minutes. Slice thinly against the grain."
+],
+"te": [
+"grill"
+],
+"q": "brazilian picanha recipe grill",
+"src": [],
+"nu": [
+580,
+46,
+0,
+43
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "fajitas",
+"cu": "mexican",
+"n": "Steak fajitas",
+"t": "30 min plus marinating",
+"sv": 4,
+"lv": 1,
+"b": "Tex-Mex sizzling skirt steak with charred peppers and onions in warm tortillas.",
+"ing": [
+"1.5 lb skirt or flank steak",
+"Marinade: juice of 2 limes, 2 tbsp oil, 2 tbsp soy sauce, 3 garlic cloves, minced, 1 tsp cumin, 1 tsp chile powder, 1/2 tsp smoked paprika",
+"2 bell peppers and 1 large onion, sliced",
+"1 tbsp oil",
+"8 flour tortillas, warmed",
+"Guacamole, pico de gallo and sour cream"
+],
+"st": [
+"Marinate the steak 1 to 4 hours. Do not go longer; the lime will soften the surface.",
+"Pat the steak dry. Sear in a very hot cast-iron skillet or on a grill, 3 to 4 minutes per side. Rest 8 minutes.",
+"Cook the peppers and onion in the oil in the same hot pan until charred at the edges but still crisp, 5 to 6 minutes. Season.",
+"Slice the steak thinly against the grain.",
+"Serve with the vegetables, tortillas and toppings."
+],
+"te": [
+"brine",
+"sear"
+],
+"q": "steak fajitas recipe skirt steak",
+"src": [],
+"nu": [
+590,
+42,
+48,
+25
+],
+"k": [
+"meat",
+"street"
+]
+},
+{
+"id": "flank",
+"cu": "american",
+"n": "Marinated grilled flank steak",
+"t": "25 min plus marinating",
+"sv": 6,
+"lv": 1,
+"b": "A lean, beefy cut for a crowd: a soy and garlic marinade, a hot grill and thin slices across the grain.",
+"ing": [
+"1 flank steak, about 2 lb",
+"1/3 cup soy sauce",
+"1/4 cup olive oil",
+"2 tbsp red wine vinegar",
+"2 tbsp honey or brown sugar",
+"4 garlic cloves, minced",
+"1 tbsp grated ginger (optional)",
+"Black pepper"
+],
+"st": [
+"Whisk the marinade. Score the steak lightly on both sides and marinate 2 to 8 hours in the fridge.",
+"Pat dry. Grill over high heat 4 to 5 minutes per side, to 130°F for medium-rare.",
+"Or broil 4 inches from the element for the same time.",
+"Rest 10 minutes.",
+"Slice very thinly against the grain, holding the knife at an angle."
+],
+"te": [
+"brine",
+"grill"
+],
+"q": "marinated grilled flank steak",
+"src": [],
+"nu": [
+330,
+40,
+7,
+15
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "steakeggs",
+"cu": "american",
+"n": "Steak and eggs",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "The diner breakfast: a quick-seared steak with butter-fried eggs and crisp potatoes.",
+"ing": [
+"2 thin sirloin or strip steaks, about 6 oz each",
+"Salt and pepper",
+"1 tbsp oil",
+"2 tbsp butter",
+"4 eggs",
+"Hash browns or toast",
+"Hot sauce or steak sauce"
+],
+"st": [
+"Season the steaks and pat dry.",
+"Sear in the oil in a hot skillet 2 minutes per side for medium-rare. Add 1 tbsp butter at the end and baste. Rest on a plate.",
+"Wipe the pan and lower the heat to medium-low. Melt the remaining butter.",
+"Crack in the eggs and cook until the whites are set and the yolks still runny, spooning butter over the whites.",
+"Serve the steaks with the eggs on the side and the resting juices poured over."
+],
+"te": [
+"sear",
+"eggs"
+],
+"q": "steak and eggs breakfast recipe",
+"src": [],
+"nu": [
+560,
+48,
+1,
+40
+],
+"k": [
+"breakfast",
+"meat"
+]
+},
+{
+"id": "steaksandwich",
+"cu": "american",
+"n": "Steak sandwich with caramelized onions",
+"t": "45 min",
+"sv": 2,
+"lv": 1,
+"b": "Sliced seared steak on toasted ciabatta with sweet onions, arugula and horseradish cream.",
+"ing": [
+"1 sirloin or ribeye steak, about 12 oz",
+"Salt and pepper",
+"2 tbsp oil",
+"2 onions, sliced",
+"1 tsp balsamic vinegar",
+"2 ciabatta rolls, split and toasted",
+"Handful of arugula",
+"Horseradish cream: 3 tbsp sour cream, 1 tbsp prepared horseradish, 1 tsp Dijon mustard"
+],
+"st": [
+"Cook the onions in half the oil over medium-low heat 25 minutes, stirring, until deep golden. Add the vinegar and a pinch of salt.",
+"Season the steak. Sear in the remaining oil over high heat 3 minutes per side. Rest 8 minutes.",
+"Stir the horseradish cream together.",
+"Slice the steak thinly against the grain.",
+"Spread the rolls with horseradish cream and fill with steak, onions and arugula."
+],
+"te": [
+"sear",
+"saute"
+],
+"q": "steak sandwich caramelized onions",
+"src": [],
+"nu": [
+690,
+44,
+52,
+33
+],
+"k": [
+"street",
+"meat"
+]
+},
+{
+"id": "lomosaltado",
+"cu": "latin",
+"n": "Lomo saltado",
+"t": "30 min",
+"sv": 4,
+"lv": 2,
+"b": "Peru's Chinese-influenced stir-fry of steak, onion and tomato with soy and vinegar, served with fries and rice.",
+"ing": [
+"1.5 lb sirloin or tenderloin, in strips",
+"Salt, pepper and 1 tsp cumin",
+"3 tbsp oil",
+"1 red onion, in thick wedges",
+"2 tomatoes, in wedges",
+"1 ají amarillo or jalapeño, sliced",
+"3 garlic cloves, minced",
+"3 tbsp soy sauce",
+"2 tbsp red wine vinegar",
+"Cilantro",
+"French fries and white rice"
+],
+"st": [
+"Season the beef with salt, pepper and cumin.",
+"Heat a wok or large skillet until smoking. Sear the beef in the oil in two batches, 1 minute each. Set aside.",
+"Stir-fry the onion and chile 1 minute; they should stay crisp. Add the garlic.",
+"Return the beef with the soy and vinegar and toss 30 seconds. Add the tomatoes and toss just until warm.",
+"Finish with cilantro. Serve at once with fries on top or alongside, and rice."
+],
+"te": [
+"wok"
+],
+"q": "lomo saltado recipe peruvian",
+"src": [],
+"nu": [
+640,
+42,
+56,
+27
+],
+"k": [
+"meat",
+"rice"
+]
+},
+{
+"id": "yamnuea",
+"cu": "asian",
+"n": "Thai beef salad (yam nuea)",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Grilled steak tossed with lime, fish sauce, chile, herbs and crisp vegetables.",
+"ing": [
+"1 lb sirloin or flank steak",
+"Dressing: 3 tbsp lime juice, 2 tbsp fish sauce, 2 tsp sugar, 2 Thai chiles, minced, 1 garlic clove, minced",
+"1 cucumber, sliced",
+"1 cup cherry tomatoes, halved",
+"3 shallots, thinly sliced",
+"Large handful each of mint and cilantro",
+"Lettuce leaves"
+],
+"st": [
+"Salt the steak. Grill or sear over high heat 3 to 4 minutes per side for medium-rare. Rest 10 minutes.",
+"Stir the dressing until the sugar dissolves. Taste: it should be sour, salty and hot.",
+"Slice the steak thinly against the grain.",
+"Toss the beef and its juices with the dressing, cucumber, tomatoes and shallots.",
+"Fold in the herbs and serve on lettuce."
+],
+"te": [
+"grill",
+"seasoning"
+],
+"q": "yam nuea thai beef salad",
+"src": [],
+"nu": [
+260,
+27,
+12,
+11
+],
+"k": [
+"salads",
+"meat"
+]
+},
+{
+"id": "tataki",
+"cu": "asian",
+"n": "Beef tataki",
+"t": "20 min plus chilling",
+"sv": 4,
+"lv": 2,
+"b": "Japanese seared-rare beef, chilled, sliced thin and served with citrus-soy ponzu.",
+"ing": [
+"1 lb beef tenderloin or top sirloin, in one even piece",
+"Salt and pepper",
+"1 tbsp oil",
+"Ponzu: 3 tbsp soy sauce, 2 tbsp lemon or yuzu juice, 1 tbsp rice vinegar, 1 tsp sugar",
+"2 scallions, thinly sliced",
+"1 tbsp grated ginger",
+"Grated daikon and toasted sesame seeds"
+],
+"st": [
+"Season the beef. Sear in the oil in a very hot pan about 45 seconds on every side, until browned all over but raw inside.",
+"Plunge into ice water for 1 minute to stop the cooking. Pat dry, wrap and chill 30 minutes.",
+"Stir the ponzu together.",
+"Slice the beef as thinly as you can against the grain and fan it on a plate.",
+"Spoon the ponzu over and top with scallions, ginger, daikon and sesame. The center is served raw, so use very fresh beef from a butcher you trust."
+],
+"te": [
+"sear"
+],
+"q": "beef tataki recipe ponzu",
+"src": [],
+"nu": [
+220,
+26,
+4,
+11
+],
+"k": [
+"meat"
+]
+},
+{
+"id": "scrambled",
+"cu": "french",
+"n": "Soft scrambled eggs",
+"t": "10 min",
+"sv": 2,
+"lv": 1,
+"b": "Small, creamy curds made over low heat with butter and patience.",
+"ing": [
+"5 eggs",
+"2 tbsp cold butter, cubed",
+"1 tbsp crème fraîche or cream (optional)",
+"Salt and white pepper",
+"Chives",
+"Buttered toast"
+],
+"st": [
+"Beat the eggs until no streaks of white remain. Do not salt them yet.",
+"Put the eggs and half the butter in a cold nonstick pan over medium-low heat.",
+"Stir constantly with a spatula, scraping the bottom and sides. Lift the pan off the heat for a few seconds whenever the curds set too fast.",
+"When the eggs are thick and creamy but still loose, 4 to 6 minutes, take the pan off the heat. They keep cooking.",
+"Stir in the remaining butter, the crème fraîche and salt. Serve at once on toast with chives."
+],
+"te": [
+"eggs"
+],
+"q": "soft scrambled eggs low and slow",
+"src": [],
+"nu": [
+330,
+17,
+2,
+28
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "crepes",
+"cu": "french",
+"n": "Crêpes with lemon and sugar",
+"t": "30 min plus resting",
+"sv": 4,
+"lv": 1,
+"b": "Thin, lacy French pancakes, eaten hot with butter, sugar and lemon.",
+"ing": [
+"1 cup flour",
+"2 eggs",
+"1 1/4 cups milk",
+"2 tbsp melted butter plus more for the pan",
+"1 tbsp sugar",
+"Pinch of salt",
+"Lemon wedges and sugar to serve"
+],
+"st": [
+"Whisk or blend the flour, eggs, milk, melted butter, sugar and salt until smooth. Rest 30 minutes.",
+"Heat a nonstick or crêpe pan over medium heat and brush with butter.",
+"Pour in about 1/4 cup batter and swirl at once to coat the pan thinly.",
+"Cook 1 minute until the edges brown and lift, flip and cook 20 seconds more.",
+"Stack as you go. Serve sprinkled with sugar and lemon juice, folded in quarters."
+],
+"te": [],
+"q": "french crepes recipe",
+"src": [],
+"nu": [
+260,
+9,
+34,
+10
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "breakfastburrito",
+"cu": "american",
+"n": "Breakfast burrito",
+"t": "25 min",
+"sv": 2,
+"lv": 1,
+"b": "Scrambled eggs, crisp potatoes, sausage and cheese wrapped in a warm flour tortilla.",
+"ing": [
+"2 large flour tortillas",
+"4 eggs, beaten",
+"6 oz breakfast sausage or chorizo",
+"1 potato, in small dice",
+"1/2 cup shredded cheddar or Jack",
+"2 tbsp oil",
+"Salsa, avocado and hot sauce",
+"Salt and pepper"
+],
+"st": [
+"Fry the potato in the oil over medium heat until golden and tender, 10 minutes. Season and set aside.",
+"Brown the sausage in the same pan, breaking it up. Set aside and pour off most of the fat.",
+"Scramble the eggs softly over medium-low heat.",
+"Warm the tortillas until pliable. Layer cheese, eggs, sausage, potatoes and salsa down the center.",
+"Fold in the sides and roll up tightly. Toast seam side down in a dry pan 1 minute per side."
+],
+"te": [
+"eggs",
+"saute"
+],
+"q": "breakfast burrito recipe",
+"src": [],
+"nu": [
+690,
+34,
+48,
+40
+],
+"k": [
+"breakfast",
+"street"
+]
+},
+{
+"id": "granola",
+"cu": "american",
+"n": "Homemade granola",
+"t": "45 min",
+"sv": 10,
+"lv": 1,
+"b": "Crisp, clumpy oats and nuts baked with maple syrup and olive oil.",
+"ing": [
+"3 cups rolled oats",
+"1 cup almonds or pecans, roughly chopped",
+"1/2 cup pumpkin or sunflower seeds",
+"1/2 cup unsweetened coconut flakes",
+"1/2 cup maple syrup or honey",
+"1/3 cup olive or coconut oil",
+"1 tsp vanilla",
+"1 tsp cinnamon",
+"3/4 tsp salt",
+"3/4 cup dried fruit"
+],
+"st": [
+"Heat the oven to 325°F and line a baking sheet with parchment.",
+"Toss the oats, nuts, seeds, coconut, cinnamon and salt. Stir in the syrup, oil and vanilla until evenly coated.",
+"Spread on the sheet and press down firmly with a spatula.",
+"Bake 25 to 30 minutes, turning the sheet once but not stirring, until golden.",
+"Cool completely on the sheet; it crisps as it cools. Break into clusters and add the dried fruit. Keeps 2 weeks in a jar."
+],
+"te": [],
+"q": "homemade granola clusters recipe",
+"src": [],
+"nu": [
+310,
+7,
+36,
+16
+],
+"k": [
+"breakfast",
+"baking"
+]
+},
+{
+"id": "bircher",
+"cu": "european",
+"n": "Bircher muesli",
+"t": "10 min plus overnight",
+"sv": 4,
+"lv": 1,
+"b": "The Swiss original overnight oats, soaked with grated apple, yogurt and lemon.",
+"ing": [
+"2 cups rolled oats",
+"1.5 cups milk or apple juice",
+"1 cup plain yogurt",
+"2 apples, grated with the skin",
+"Juice of 1/2 lemon",
+"2 tbsp honey",
+"1/4 cup chopped hazelnuts or almonds",
+"Berries to serve"
+],
+"st": [
+"Stir the oats and milk together. Cover and refrigerate overnight.",
+"In the morning, grate the apples and toss them with the lemon juice so they do not brown.",
+"Fold the apples, yogurt and honey into the oats.",
+"Loosen with a splash of milk if it is too thick.",
+"Top with nuts and berries."
+],
+"te": [],
+"q": "bircher muesli original recipe",
+"src": [],
+"nu": [
+330,
+12,
+54,
+9
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "avocadotoast",
+"cu": "american",
+"n": "Avocado toast with a poached egg",
+"t": "15 min",
+"sv": 2,
+"lv": 1,
+"b": "Thick toast, lime-mashed avocado and a soft egg, finished with chile and flaky salt.",
+"ing": [
+"2 thick slices sourdough bread",
+"1 ripe avocado",
+"Juice of 1/2 lime or lemon",
+"2 very fresh eggs",
+"1 tbsp vinegar for poaching",
+"Chile flakes",
+"Olive oil",
+"Flaky salt and pepper"
+],
+"st": [
+"Toast the bread until deep golden.",
+"Mash the avocado roughly with the lime juice and a pinch of salt. Leave it chunky.",
+"Bring a pan of water with the vinegar to a bare simmer. Crack each egg into a cup, slide it in and poach 3 minutes.",
+"Spread the avocado on the toast.",
+"Drain the eggs on a towel and set on top. Finish with chile flakes, olive oil, flaky salt and pepper."
+],
+"te": [
+"poach"
+],
+"q": "avocado toast poached egg",
+"src": [],
+"nu": [
+380,
+13,
+30,
+24
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "migas",
+"cu": "mexican",
+"n": "Tex-Mex migas",
+"t": "15 min",
+"sv": 2,
+"lv": 1,
+"b": "Eggs scrambled with crisp tortilla strips, chiles, tomato and cheese.",
+"ing": [
+"4 corn tortillas, cut into strips",
+"3 tbsp oil",
+"1/4 onion, chopped",
+"1 jalapeño, chopped",
+"1 tomato, chopped",
+"5 eggs, beaten",
+"1/2 cup shredded Jack or cheddar",
+"Salsa, cilantro and warm tortillas",
+"Salt"
+],
+"st": [
+"Fry the tortilla strips in the oil over medium-high heat until golden and crisp. Leave them in the pan.",
+"Add the onion and jalapeño and cook 2 minutes. Add the tomato for 1 minute.",
+"Lower the heat. Pour in the eggs with a pinch of salt and stir gently until softly set.",
+"Fold in the cheese off the heat.",
+"Serve at once with salsa and cilantro, wrapped in warm tortillas if you like."
+],
+"te": [
+"eggs"
+],
+"q": "tex-mex migas recipe",
+"src": [],
+"nu": [
+520,
+26,
+28,
+35
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "molletes",
+"cu": "mexican",
+"n": "Molletes",
+"t": "15 min",
+"sv": 4,
+"lv": 1,
+"b": "Open-faced rolls spread with refried beans and broiled under melted cheese.",
+"ing": [
+"4 bolillos or crusty rolls, split",
+"2 tbsp butter",
+"1.5 cups refried beans, warm",
+"2 cups shredded Chihuahua, Oaxaca or Monterey Jack cheese",
+"Pico de gallo",
+"Pickled jalapeños"
+],
+"st": [
+"Heat the broiler.",
+"Pull out a little of the soft crumb from each roll half. Butter the cut sides and toast under the broiler until golden.",
+"Spread each half generously with refried beans.",
+"Top with cheese and broil 2 to 3 minutes until bubbling and browned in spots.",
+"Spoon pico de gallo over and serve with jalapeños."
+],
+"te": [],
+"q": "molletes mexicanos recipe",
+"src": [],
+"nu": [
+470,
+22,
+50,
+20
+],
+"k": [
+"breakfast",
+"street"
+]
+},
+{
+"id": "fullenglish",
+"cu": "european",
+"n": "Full English breakfast",
+"t": "35 min",
+"sv": 2,
+"lv": 2,
+"b": "The fry-up: sausages, back bacon, eggs, tomato, mushrooms, baked beans and toast, all hot at once.",
+"ing": [
+"4 pork sausages",
+"4 slices back bacon",
+"2 tomatoes, halved",
+"6 oz mushrooms",
+"2 slices black pudding (optional)",
+"1 can baked beans",
+"2 to 4 eggs",
+"2 slices bread",
+"Oil and butter",
+"Salt and pepper"
+],
+"st": [
+"Start the sausages first: cook over medium-low heat 15 to 20 minutes, turning, until browned and cooked through.",
+"After 10 minutes add the bacon, and the tomatoes cut side down. Fry the mushrooms in butter in a second pan.",
+"Fry the black pudding 2 minutes per side. Warm the beans gently in a small pot.",
+"Keep everything warm in a low oven. Fry the eggs in the bacon fat and toast or fry the bread.",
+"Plate everything together and serve with brown sauce or ketchup."
+],
+"te": [
+"eggs",
+"saute"
+],
+"q": "full english breakfast how to",
+"src": [],
+"nu": [
+980,
+52,
+52,
+62
+],
+"k": [
+"breakfast",
+"meat"
+]
+},
+{
+"id": "kedgeree",
+"cu": "european",
+"n": "Kedgeree",
+"t": "35 min",
+"sv": 4,
+"lv": 2,
+"b": "The Anglo-Indian breakfast of curried rice, smoked haddock and boiled eggs.",
+"ing": [
+"1 lb smoked haddock",
+"2 cups milk and water mixed",
+"1 bay leaf",
+"1.5 cups basmati rice, rinsed",
+"3 tbsp butter",
+"1 onion, chopped",
+"1 tbsp mild curry powder",
+"1/2 tsp turmeric",
+"4 eggs, boiled 7 minutes and quartered",
+"Parsley and lemon wedges"
+],
+"st": [
+"Poach the haddock in the milk and water with the bay leaf 6 to 8 minutes. Lift out and flake, discarding the skin. Keep the liquid.",
+"Soften the onion in the butter. Stir in the curry powder and turmeric for 1 minute.",
+"Add the rice and stir to coat. Add 2 1/4 cups of the poaching liquid, cover and cook on low 12 minutes. Rest 5 minutes.",
+"Fluff the rice and fold in the fish gently.",
+"Top with the eggs and parsley and serve with lemon."
+],
+"te": [
+"poach",
+"rice"
+],
+"q": "kedgeree recipe",
+"src": [],
+"nu": [
+520,
+36,
+58,
+15
+],
+"k": [
+"breakfast",
+"rice",
+"seafood"
+]
+},
+{
+"id": "crumpets",
+"cu": "european",
+"n": "Crumpets",
+"t": "45 min plus rising",
+"sv": 8,
+"lv": 2,
+"b": "Griddled yeast cakes full of holes, made for soaking up butter.",
+"ing": [
+"2 cups flour",
+"1 tsp instant yeast",
+"1 tsp sugar",
+"1 tsp salt",
+"1 cup warm milk",
+"1/2 cup warm water",
+"1/2 tsp baking soda dissolved in 2 tbsp warm water",
+"Butter for the pan and rings"
+],
+"st": [
+"Whisk the flour, yeast, sugar and salt. Beat in the milk and water to make a thick, smooth batter.",
+"Cover and leave 1 hour until bubbly and doubled.",
+"Stir in the baking soda mixture and rest 15 minutes.",
+"Heat a griddle over low heat. Butter 3.5-inch metal rings well and set them on it. Fill each one halfway.",
+"Cook 6 to 8 minutes until the top is set and covered in holes. Lift off the rings, flip and cook 1 minute. Toast and butter to serve."
+],
+"te": [
+"yeast"
+],
+"q": "homemade crumpets recipe",
+"src": [],
+"nu": [
+150,
+5,
+28,
+2,
+"1 crumpet"
+],
+"k": [
+"breakfast",
+"baking"
+]
+},
+{
+"id": "dutchbaby",
+"cu": "american",
+"n": "Dutch baby pancake",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "A giant oven pancake that puffs dramatically in a hot skillet, served with lemon and powdered sugar.",
+"ing": [
+"3 eggs, at room temperature",
+"1/2 cup flour",
+"1/2 cup milk, at room temperature",
+"1 tbsp sugar",
+"1/2 tsp vanilla",
+"Pinch of salt",
+"3 tbsp butter",
+"Powdered sugar, lemon wedges and berries"
+],
+"st": [
+"Put a 10-inch cast-iron skillet in the oven and heat to 425°F.",
+"Blend the eggs, flour, milk, sugar, vanilla and salt until very smooth, about 30 seconds.",
+"Carefully add the butter to the hot skillet and swirl until melted and foaming.",
+"Pour in the batter and return to the oven at once.",
+"Bake 18 to 20 minutes without opening the door, until puffed and deep golden. Dust with powdered sugar and squeeze lemon over. It deflates quickly, so serve right away."
+],
+"te": [],
+"q": "dutch baby pancake recipe",
+"src": [],
+"nu": [
+230,
+8,
+20,
+13
+],
+"k": [
+"breakfast",
+"baking"
+]
+},
+{
+"id": "hashbrowns",
+"cu": "american",
+"n": "Crispy hash browns",
+"t": "25 min",
+"sv": 4,
+"lv": 1,
+"b": "Shredded potatoes fried into a golden, lacy cake. The secret is squeezing them dry.",
+"ing": [
+"1.5 lb russet potatoes, peeled",
+"3 tbsp clarified butter or oil",
+"3/4 tsp salt",
+"Black pepper"
+],
+"st": [
+"Grate the potatoes on the large holes of a box grater into a bowl of cold water.",
+"Drain, then wring them out very hard in a clean towel until no more water comes out.",
+"Toss with the salt and pepper.",
+"Heat the fat in a large skillet over medium-high heat. Spread the potatoes in an even layer, about 1/2 inch thick, and press down.",
+"Cook without stirring 6 to 8 minutes until deep golden underneath. Flip in sections and cook 5 minutes more."
+],
+"te": [
+"saute"
+],
+"q": "crispy hash browns from scratch",
+"src": [],
+"nu": [
+230,
+4,
+34,
+10
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "oatmeal",
+"cu": "american",
+"n": "Steel-cut oatmeal",
+"t": "35 min",
+"sv": 4,
+"lv": 1,
+"b": "Chewy, nutty oats simmered slowly and topped with brown sugar, nuts and fruit.",
+"ing": [
+"1 cup steel-cut oats",
+"1 tbsp butter",
+"3 cups water",
+"1 cup milk",
+"1/4 tsp salt",
+"Brown sugar or maple syrup",
+"Toasted nuts, cinnamon and fruit"
+],
+"st": [
+"Toast the oats in the butter over medium heat 2 minutes until they smell nutty.",
+"Add the water and bring to a boil.",
+"Lower the heat and simmer 20 minutes, stirring now and then.",
+"Add the milk and salt and simmer 8 to 10 minutes more, stirring often, until creamy.",
+"Rest 3 minutes and serve with the toppings."
+],
+"te": [],
+"q": "steel cut oatmeal recipe",
+"src": [],
+"nu": [
+230,
+8,
+36,
+7
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "baconeggcheese",
+"cu": "american",
+"n": "Bacon, egg and cheese sandwich",
+"t": "15 min",
+"sv": 2,
+"lv": 1,
+"b": "The New York deli breakfast on a roll: crisp bacon, a folded egg and melted American cheese.",
+"ing": [
+"2 kaiser or hard rolls, split",
+"6 slices bacon",
+"4 eggs",
+"2 slices American or cheddar cheese",
+"1 tbsp butter",
+"Salt, pepper and ketchup or hot sauce"
+],
+"st": [
+"Cook the bacon in a skillet until crisp. Drain on paper and pour off most of the fat.",
+"Toast the rolls cut side down in the pan.",
+"Melt the butter over medium heat. Beat 2 eggs lightly, pour in and let them spread like a thin omelet. Season.",
+"When nearly set, fold the edges in to make a square the size of the roll. Lay a cheese slice on top and cover 20 seconds to melt.",
+"Slide onto a roll, add 3 slices of bacon and close. Repeat for the second sandwich."
+],
+"te": [
+"eggs"
+],
+"q": "bacon egg and cheese sandwich nyc",
+"src": [],
+"nu": [
+620,
+32,
+34,
+39
+],
+"k": [
+"breakfast",
+"street"
+]
+},
+{
+"id": "menemen",
+"cu": "med",
+"n": "Menemen",
+"t": "20 min",
+"sv": 2,
+"lv": 1,
+"b": "Turkish eggs softly scrambled into a pan of sweet peppers and tomatoes.",
+"ing": [
+"2 tbsp olive oil or butter",
+"2 long green peppers (or 1 green bell pepper), chopped",
+"3 ripe tomatoes, grated or finely chopped",
+"4 eggs",
+"1/2 tsp Aleppo pepper or chile flakes",
+"Salt",
+"Parsley and crusty bread"
+],
+"st": [
+"Soften the peppers in the oil over medium heat 5 minutes.",
+"Add the tomatoes and a pinch of salt and cook 6 to 8 minutes until thick and jammy.",
+"Crack in the eggs. Break the yolks and stir gently, leaving streaks of white and yolk.",
+"Cook 2 minutes until just set but still soft and saucy.",
+"Sprinkle with Aleppo pepper and parsley and eat from the pan with bread."
+],
+"te": [
+"eggs"
+],
+"q": "menemen turkish eggs recipe",
+"src": [],
+"nu": [
+310,
+15,
+12,
+23
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "cilbir",
+"cu": "med",
+"n": "Çılbır (Turkish eggs)",
+"t": "15 min",
+"sv": 2,
+"lv": 2,
+"b": "Poached eggs on garlicky yogurt with a sizzling chile butter.",
+"ing": [
+"1 cup thick Greek yogurt, at room temperature",
+"1 small garlic clove, grated",
+"4 very fresh eggs",
+"1 tbsp vinegar for poaching",
+"3 tbsp butter",
+"1 tsp Aleppo pepper or 1/2 tsp chile flakes plus 1/2 tsp paprika",
+"Dill or mint",
+"Toasted bread",
+"Salt"
+],
+"st": [
+"Stir the garlic and a pinch of salt into the yogurt and spread it in two shallow bowls.",
+"Melt the butter until it foams, take it off the heat and stir in the Aleppo pepper.",
+"Poach the eggs in barely simmering water with the vinegar for 3 minutes.",
+"Drain the eggs on a towel and set them on the yogurt.",
+"Spoon the chile butter over and top with herbs. Serve with bread."
+],
+"te": [
+"poach"
+],
+"q": "cilbir turkish eggs yogurt",
+"src": [],
+"nu": [
+430,
+22,
+8,
+34
+],
+"k": [
+"breakfast",
+"veg"
+]
+},
+{
+"id": "tamagoyaki",
+"cu": "asian",
+"n": "Tamagoyaki",
+"t": "15 min",
+"sv": 2,
+"lv": 2,
+"b": "Japanese rolled omelet: thin layers of lightly sweet, dashi-seasoned egg rolled into a log.",
+"ing": [
+"4 eggs",
+"2 tbsp dashi",
+"2 tsp sugar",
+"1 tsp soy sauce",
+"1 tsp mirin",
+"Pinch of salt",
+"Oil for the pan",
+"Grated daikon to serve"
+],
+"st": [
+"Beat the eggs with the dashi, sugar, soy, mirin and salt without making them frothy.",
+"Heat a rectangular tamagoyaki pan or a small nonstick skillet over medium heat. Wipe it with an oiled paper towel.",
+"Pour in a thin layer of egg. When it is almost set, roll it up toward you.",
+"Push the roll to the far end, oil the pan again and pour in another thin layer, lifting the roll so egg runs underneath. Roll again.",
+"Repeat until the egg is used up. Shape in a bamboo mat if you have one, rest 3 minutes and slice."
+],
+"te": [
+"eggs"
+],
+"q": "tamagoyaki recipe japanese rolled omelette",
+"src": [],
+"nu": [
+190,
+13,
+6,
+12
+],
+"k": [
+"breakfast"
+]
+},
+{
+"id": "poha",
+"cu": "indian",
+"n": "Kanda poha",
+"t": "20 min",
+"sv": 4,
+"lv": 1,
+"b": "Flattened rice from western India, tossed with onion, mustard seeds, turmeric, peanuts and lemon.",
+"ing": [
+"2 cups thick poha (flattened rice)",
+"2 tbsp oil",
+"1 tsp mustard seeds",
+"10 curry leaves",
+"1/4 cup raw peanuts",
+"1 onion, chopped",
+"1 green chile, chopped",
+"1/2 tsp turmeric",
+"1 tsp sugar",
+"Juice of 1/2 lemon",
+"Cilantro and salt"
+],
+"st": [
+"Rinse the poha in a sieve under running water until soft, about 30 seconds. Drain and let stand 10 minutes. Toss with the turmeric, sugar and salt.",
+"Fry the peanuts in the oil until golden. Set aside.",
+"Pop the mustard seeds in the same oil. Add the curry leaves, onion and chile and cook until soft.",
+"Add the poha and toss gently over low heat 2 to 3 minutes. Cover and steam 2 minutes.",
+"Finish with lemon juice, the peanuts and cilantro."
+],
+"te": [
+"wok"
+],
+"q": "kanda poha recipe",
+"src": [],
+"nu": [
+290,
+7,
+46,
+9
+],
+"k": [
+"breakfast",
+"veg",
+"rice"
+]
 }
 ],
 "CU": {
